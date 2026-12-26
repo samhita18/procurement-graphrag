@@ -1,0 +1,30 @@
+{
+ "cases": 300,
+ "chunks": 12274,
+ "setups": {
+  "all contracts": {
+   "hit@1": 0.25,
+   "hit@3": 0.44,
+   "hit@5": 0.547,
+   "hit@8": 0.673
+  },
+  "all contracts + re-ranking": {
+   "hit@1": 0.293,
+   "hit@3": 0.517,
+   "hit@5": 0.667,
+   "hit@8": 0.747
+  },
+  "right contract only": {
+   "hit@1": 0.453,
+   "hit@3": 0.673,
+   "hit@5": 0.747,
+   "hit@8": 0.813
+  },
+  "right contract only + re-ranking": {
+   "hit@1": 0.527,
+   "hit@3": 0.707,
+   "hit@5": 0.767,
+   "hit@8": 0.843
+  }
+ }
+}

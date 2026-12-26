@@ -1,0 +1,300 @@
+[
+ {
+  "id": "facts-01",
+  "kind": "facts",
+  "question": "How many distributor agreements are governed by New York law?",
+  "answer_type": "number",
+  "gold": 2
+ },
+ {
+  "id": "facts-02",
+  "kind": "facts",
+  "question": "Which contracts is International Business Machines Corporation a party to?",
+  "answer_type": "contracts",
+  "gold": [
+   "C027",
+   "C101",
+   "C137"
+  ]
+ },
+ {
+  "id": "facts-03",
+  "kind": "facts",
+  "question": "List the contracts for services that expired in 2005.",
+  "answer_type": "contracts",
+  "gold": [
+   "C118"
+  ]
+ },
+ {
+  "id": "facts-04",
+  "kind": "facts",
+  "question": "How many contracts need more than 60 days' notice to stop them renewing?",
+  "answer_type": "number",
+  "gold": 28
+ },
+ {
+  "id": "facts-05",
+  "kind": "facts",
+  "question": "How many supply or manufacturing agreements were signed in 2015 or later?",
+  "answer_type": "number",
+  "gold": 21
+ },
+ {
+  "id": "facts-06",
+  "kind": "facts",
+  "question": "Which hosting agreements have no end date by design?",
+  "answer_type": "contracts",
+  "gold": [
+   "C027",
+   "C085"
+  ]
+ },
+ {
+  "id": "facts-07",
+  "kind": "facts",
+  "question": "Which contracts involve both ScanSource and Cisco?",
+  "answer_type": "contracts",
+  "gold": [
+   "C161",
+   "C162"
+  ]
+ },
+ {
+  "id": "facts-08",
+  "kind": "facts",
+  "question": "Which contracts is a business partner of Cisco Systems, Inc. a party to? Include the contracts with Cisco itself.",
+  "answer_type": "contracts",
+  "gold": [
+   "C160",
+   "C161",
+   "C162"
+  ]
+ },
+ {
+  "id": "facts-09",
+  "kind": "facts",
+  "question": "How many companies are a party to more than one contract?",
+  "answer_type": "number",
+  "gold": 34
+ },
+ {
+  "id": "facts-10",
+  "kind": "facts",
+  "question": "Which contracts governed by California law expire later than 2010-01-01?",
+  "answer_type": "contracts",
+  "gold": [
+   "C005",
+   "C006",
+   "C031",
+   "C092",
+   "C154",
+   "C164",
+   "C179",
+   "C185"
+  ]
+ },
+ {
+  "id": "text-01",
+  "kind": "text",
+  "question": "Does the hosting agreement between INKTOMI CORPORATION and MICROSOFT CORPORATION give a party rights if the other is sold or changes control?",
+  "answer_type": "yes_no",
+  "gold": true,
+  "contract_id": "C085",
+  "clause": "Change Of Control"
+ },
+ {
+  "id": "text-02",
+  "kind": "text",
+  "question": "Does the service agreement between CURO RECEIVABLES FINANCE II, LLC and CURO MANAGEMENT, LLC set fixed damages or a termination fee for a breach or early exit?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "C043",
+  "clause": "Liquidated Damages"
+ },
+ {
+  "id": "text-03",
+  "kind": "text",
+  "question": "Does the distributor agreement between Electric City Corp. and Electric City of Illinois LLC commit a party to deal exclusively with the other?",
+  "answer_type": "yes_no",
+  "gold": true,
+  "contract_id": "C099",
+  "clause": "Exclusivity"
+ },
+ {
+  "id": "text-04",
+  "kind": "text",
+  "question": "Does the reseller agreement between salesforce.com, inc. and Salesforce.org require a party to carry insurance?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "C159",
+  "clause": "Insurance"
+ },
+ {
+  "id": "text-05",
+  "kind": "text",
+  "question": "Does the reseller agreement between EHAVE, INC. and COMPANION HEALTHCARE TECHNOLOGIES CORP give a party the right to audit the other's records or facilities?",
+  "answer_type": "yes_no",
+  "gold": true,
+  "contract_id": "C062",
+  "clause": "Audit Rights"
+ },
+ {
+  "id": "text-06",
+  "kind": "text",
+  "question": "Does the outsourcing agreement between DGT Corp. and Dolphin Industries Limited require a minimum order or purchase amount?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "C080",
+  "clause": "Minimum Commitment"
+ },
+ {
+  "id": "text-07",
+  "kind": "text",
+  "question": "Does the distributor agreement between IMRS OPERATIONS INC. and Delteq Pte Ltd limit how much a party can be made to pay if something goes wrong?",
+  "answer_type": "yes_no",
+  "gold": true,
+  "contract_id": "C081",
+  "clause": "Cap On Liability"
+ },
+ {
+  "id": "text-08",
+  "kind": "text",
+  "question": "Does the maintenance agreement between SYSTEMS APPLICATIONS PRODUCTS (AFRICA) (PTY) LIMITED and TELKOM SOUTH AFRICA LIMITED leave some liabilities without any limit?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "C167",
+  "clause": "Uncapped Liability"
+ },
+ {
+  "id": "text-09",
+  "kind": "text",
+  "question": "Does the supply agreement between Cremer Oleo GmbH & Co KG and Ultragenyx Pharmaceutical Inc. state how long a product or service warranty lasts?",
+  "answer_type": "yes_no",
+  "gold": true,
+  "contract_id": "C174",
+  "clause": "Warranty Duration"
+ },
+ {
+  "id": "text-10",
+  "kind": "text",
+  "question": "Does the maintenance agreement between Commnet Wireless, LLC and AT&T Mobility LLC let a party end the contract without giving a reason?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "C016",
+  "clause": "Termination For Convenience"
+ },
+ {
+  "id": "both-01",
+  "kind": "both",
+  "question": "Which supply agreements signed in 2020 give a party the right to audit the other's records or facilities?",
+  "answer_type": "contracts",
+  "gold": [
+   "C086",
+   "C191"
+  ],
+  "clause": "Audit Rights",
+  "group_size": 3
+ },
+ {
+  "id": "both-02",
+  "kind": "both",
+  "question": "Which service agreements signed in 2004 let a party end the contract without giving a reason?",
+  "answer_type": "contracts",
+  "gold": [
+   "C165"
+  ],
+  "clause": "Termination For Convenience",
+  "group_size": 3
+ },
+ {
+  "id": "both-03",
+  "kind": "both",
+  "question": "Which service agreements that expire in 2020 limit how much a party can be made to pay if something goes wrong?",
+  "answer_type": "contracts",
+  "gold": [
+   "C125"
+  ],
+  "clause": "Cap On Liability",
+  "group_size": 3
+ },
+ {
+  "id": "both-04",
+  "kind": "both",
+  "question": "Which distributor agreements signed in 2019 let a party end the contract without giving a reason?",
+  "answer_type": "contracts",
+  "gold": [
+   "C193"
+  ],
+  "clause": "Termination For Convenience",
+  "group_size": 4
+ },
+ {
+  "id": "both-05",
+  "kind": "both",
+  "question": "Which contracts with NETGEAR, Inc. require a party to carry insurance?",
+  "answer_type": "contracts",
+  "gold": [
+   "C115"
+  ],
+  "clause": "Insurance",
+  "group_size": 3
+ },
+ {
+  "id": "both-06",
+  "kind": "both",
+  "question": "Which contracts with ScanSource, Inc. require a minimum order or purchase amount?",
+  "answer_type": "contracts",
+  "gold": [
+   "C161"
+  ],
+  "clause": "Minimum Commitment",
+  "group_size": 3
+ },
+ {
+  "id": "both-07",
+  "kind": "both",
+  "question": "Which distributor agreements signed in 1996 give a party the right to audit the other's records or facilities?",
+  "answer_type": "contracts",
+  "gold": [
+   "C112",
+   "C115"
+  ],
+  "clause": "Audit Rights",
+  "group_size": 3
+ },
+ {
+  "id": "both-08",
+  "kind": "both",
+  "question": "Which contracts with International Business Machines Corporation state how long a product or service warranty lasts?",
+  "answer_type": "contracts",
+  "gold": [
+   "C101"
+  ],
+  "clause": "Warranty Duration",
+  "group_size": 3
+ },
+ {
+  "id": "both-09",
+  "kind": "both",
+  "question": "Which hosting agreements governed by New York law require a party to carry insurance?",
+  "answer_type": "contracts",
+  "gold": [
+   "C137"
+  ],
+  "clause": "Insurance",
+  "group_size": 5
+ },
+ {
+  "id": "both-10",
+  "kind": "both",
+  "question": "Which supply agreements governed by New York law leave some liabilities without any limit?",
+  "answer_type": "contracts",
+  "gold": [
+   "C020",
+   "C104"
+  ],
+  "clause": "Uncapped Liability",
+  "group_size": 5
+ }
+]

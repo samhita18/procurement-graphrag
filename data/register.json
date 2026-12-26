@@ -1,0 +1,5154 @@
+[
+ {
+  "contract_id": "C001",
+  "title": "Service agreement: TELCOSTAR PTE, LTD. / Ability Computer & Software Industries Ltd",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2019-10-01",
+  "effective_date": "2019-11-01",
+  "expiration_date": "2020-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Israel",
+  "parties": [
+   {
+    "name": "TELCOSTAR PTE, LTD.",
+    "role": ""
+   },
+   {
+    "name": "Ability Computer & Software Industries Ltd",
+    "role": ""
+   }
+  ],
+  "source_file": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C002",
+  "title": "Distributor agreement: ACCURAY INCORPORATED / SIEMENS AKTIENGESELLSCHAFT",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2010-06-08",
+  "effective_date": "2010-06-08",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Germany",
+  "parties": [
+   {
+    "name": "ACCURAY INCORPORATED",
+    "role": ""
+   },
+   {
+    "name": "SIEMENS AKTIENGESELLSCHAFT",
+    "role": ""
+   }
+  ],
+  "source_file": "ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C003",
+  "title": "Reseller agreement: PivX Corporation / Detto Technologies",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "PivX Corporation",
+    "role": ""
+   },
+   {
+    "name": "Detto Technologies",
+    "role": ""
+   }
+  ],
+  "source_file": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C004",
+  "title": "Manufacturing agreement: ADMA BioManuFacturing, LLC / Sanofi Pasteur S.A",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2017-12-22",
+  "effective_date": "2017-12-21",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "ADMA BioManuFacturing, LLC",
+    "role": ""
+   },
+   {
+    "name": "Sanofi Pasteur S.A",
+    "role": ""
+   }
+  ],
+  "source_file": "ADMA BioManufacturing, LLC -  Amendment #3 to Manufacturing Agreement .PDF"
+ },
+ {
+  "contract_id": "C005",
+  "title": "Consulting agreement: Aduro Biotech, Inc. / IREYA B.V",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2020-06-01",
+  "effective_date": "2020-07-01",
+  "expiration_date": "2020-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Aduro Biotech, Inc.",
+    "role": ""
+   },
+   {
+    "name": "IREYA B.V",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1).PDF"
+ },
+ {
+  "contract_id": "C006",
+  "title": "Consulting agreement: Aduro Biotech, Inc. / IREYA B.V",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2020-06-01",
+  "effective_date": "2020-07-01",
+  "expiration_date": "2020-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Aduro Biotech, Inc.",
+    "role": ""
+   },
+   {
+    "name": "IREYA B.V",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C007",
+  "title": "Distributor agreement: Airspan Networks Incorporated / GLS LLC",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2000-03-31",
+  "effective_date": "2000-03-31",
+  "expiration_date": "2005-03-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "South Dakota",
+  "parties": [
+   {
+    "name": "Airspan Networks Incorporated",
+    "role": ""
+   },
+   {
+    "name": "GLS LLC",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement.PDF"
+ },
+ {
+  "contract_id": "C008",
+  "title": "Hosting agreement: Hanover Direct, Inc. / The Deerskin Companies, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1999-08-09",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 90,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Hanover Direct, Inc.",
+    "role": ""
+   },
+   {
+    "name": "The Deerskin Companies, Inc.",
+    "role": "Company"
+   }
+  ],
+  "source_file": "AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C009",
+  "title": "Reseller agreement: 695014 B.C. Ltd. dba Galaxy Telecom / Galaxy Telnet SRL",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2004-06-01",
+  "effective_date": "2004-06-01",
+  "expiration_date": "2006-06-01",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 60,
+  "governing_law": "British Columbia, Canada",
+  "parties": [
+   {
+    "name": "695014 B.C. Ltd. dba Galaxy Telecom",
+    "role": ""
+   },
+   {
+    "name": "Galaxy Telnet SRL",
+    "role": ""
+   }
+  ],
+  "source_file": "ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement.PDF"
+ },
+ {
+  "contract_id": "C010",
+  "title": "Outsourcing agreement: Twin Cities Power Holdings, LLC / Redwater LLC",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Minnesota",
+  "parties": [
+   {
+    "name": "Twin Cities Power Holdings, LLC",
+    "role": "Company"
+   },
+   {
+    "name": "Redwater LLC",
+    "role": "Contractor"
+   }
+  ],
+  "source_file": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C011",
+  "title": "Transportation agreement: Arkansas Western Pipeline Company / Associated Natural Gas Company",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "1992-05-20",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "successive 1 month",
+  "notice_days": 60,
+  "governing_law": "Arkansas",
+  "parties": [
+   {
+    "name": "Arkansas Western Pipeline Company",
+    "role": "Transporter"
+   },
+   {
+    "name": "Associated Natural Gas Company",
+    "role": "Shipper"
+   }
+  ],
+  "source_file": "ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C012",
+  "title": "Service agreement: Nationwide Fund Management LLC / American United Life Insurance Company",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "Nationwide Fund Management LLC",
+    "role": ""
+   },
+   {
+    "name": "American United Life Insurance Company",
+    "role": ""
+   },
+   {
+    "name": "OneAmerica Securities, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C013",
+  "title": "Supply agreement: ORGANIC PREPARATIONS INC. / AGAPE ATP INTERNATIONAL HOLDING LIMITED",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2018-01-15",
+  "effective_date": "2018-01-15",
+  "expiration_date": "2028-01-15",
+  "perpetual": 0,
+  "renewal_term": "successive 10 years",
+  "notice_days": 180,
+  "governing_law": "England",
+  "parties": [
+   {
+    "name": "ORGANIC PREPARATIONS INC.",
+    "role": "Manufacturer"
+   },
+   {
+    "name": "AGAPE ATP INTERNATIONAL HOLDING LIMITED",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement.pdf"
+ },
+ {
+  "contract_id": "C014",
+  "title": "Manufacturing agreement: Antares Pharma, Inc. / AMAG Pharmaceuticals, Inc.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2018-03-20",
+  "effective_date": "2018-03-20",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Antares Pharma, Inc.",
+    "role": ""
+   },
+   {
+    "name": "AMAG Pharmaceuticals, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "Antares Pharma, Inc. - Manufacturing Agreement.PDF"
+ },
+ {
+  "contract_id": "C015",
+  "title": "Manufacturing agreement: Apollo Endosurgery / Establishment Labs, S.A",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2014-12-05",
+  "effective_date": "2014-12-05",
+  "expiration_date": "2019-12-05",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 365,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Apollo Endosurgery",
+    "role": ""
+   },
+   {
+    "name": "Establishment Labs, S.A",
+    "role": ""
+   }
+  ],
+  "source_file": "Apollo Endosurgery - Manufacturing and Supply Agreement.PDF"
+ },
+ {
+  "contract_id": "C016",
+  "title": "Maintenance agreement: Commnet Wireless, LLC / AT&T Mobility LLC",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2019-07-31",
+  "effective_date": "2019-07-31",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Commnet Wireless, LLC",
+    "role": "Vendor"
+   },
+   {
+    "name": "AT&T Mobility LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement.pdf"
+ },
+ {
+  "contract_id": "C017",
+  "title": "Maintenance agreement: AZUL LINHAS AÉREAS BRASILEIRAS S/A / AVIONS DE TRANSPORT REGIONAL, G.I.E.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2015-03-09",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "AZUL LINHAS AÉREAS BRASILEIRAS S/A",
+    "role": "Company"
+   },
+   {
+    "name": "AVIONS DE TRANSPORT REGIONAL, G.I.E.",
+    "role": ""
+   }
+  ],
+  "source_file": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1.pdf"
+ },
+ {
+  "contract_id": "C018",
+  "title": "Maintenance agreement: AZUL LINHAS AÉREAS BRASILEIRAS S/A / AVIONS DE TRANSPORT REGIONAL, G.I.E.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2016-01-06",
+  "effective_date": "2016-01-06",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "AZUL LINHAS AÉREAS BRASILEIRAS S/A",
+    "role": "Company"
+   },
+   {
+    "name": "AVIONS DE TRANSPORT REGIONAL, G.I.E.",
+    "role": ""
+   }
+  ],
+  "source_file": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2.pdf"
+ },
+ {
+  "contract_id": "C019",
+  "title": "Hosting agreement: AstroNutrition.com / deep systems",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2005-03-01",
+  "effective_date": "2005-03-01",
+  "expiration_date": "2006-02-28",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "AstroNutrition.com",
+    "role": ""
+   },
+   {
+    "name": "deep systems",
+    "role": ""
+   }
+  ],
+  "source_file": "BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement.PDF"
+ },
+ {
+  "contract_id": "C020",
+  "title": "Supply agreement: Miltenyi Biotec GmbH / Bellicum Phamaceuticals, Inc.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2019-03-27",
+  "effective_date": "2019-03-27",
+  "expiration_date": "2029-03-27",
+  "perpetual": 0,
+  "renewal_term": "successive 5 years",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Miltenyi Biotec GmbH",
+    "role": ""
+   },
+   {
+    "name": "Bellicum Phamaceuticals, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Miltenyi and Bellicum",
+    "role": ""
+   }
+  ],
+  "source_file": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement.PDF"
+ },
+ {
+  "contract_id": "C021",
+  "title": "Supply agreement: Premier Nutrition Company, LLC / Fonterra (USA) Inc.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2019-10-31",
+  "effective_date": "2019-10-31",
+  "expiration_date": "2024-10-31",
+  "perpetual": 0,
+  "renewal_term": "5 years",
+  "notice_days": 360,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "Premier Nutrition Company, LLC",
+    "role": "Buyer"
+   },
+   {
+    "name": "Fonterra (USA) Inc.",
+    "role": "Supplier"
+   }
+  ],
+  "source_file": "BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C022",
+  "title": "Hosting agreement: NETWORKS ASSOCIATES, INC. / SOFTWARE.NET CORPORATION",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1998-09-21",
+  "effective_date": "1998-09-21",
+  "expiration_date": "2001-09-21",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "NETWORKS ASSOCIATES, INC.",
+    "role": ""
+   },
+   {
+    "name": "SOFTWARE.NET CORPORATION",
+    "role": ""
+   }
+  ],
+  "source_file": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C023",
+  "title": "Service agreement: BICYCLETX LIMITED / NIGEL CROCKETT",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2019-09-26",
+  "effective_date": "2019-09-26",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "England",
+  "parties": [
+   {
+    "name": "BICYCLETX LIMITED",
+    "role": "Company"
+   },
+   {
+    "name": "NIGEL CROCKETT",
+    "role": ""
+   }
+  ],
+  "source_file": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C024",
+  "title": "Supply agreement: Cutanea Life Sciences, Inc. / Ferrer Internacional, S.A.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Cutanea Life Sciences, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Ferrer Internacional, S.A.",
+    "role": "Supplier"
+   }
+  ],
+  "source_file": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C025",
+  "title": "Distributor agreement: Snotarator LLC / SMSA Ballinger Acquisition Corp.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2013-08-01",
+  "effective_date": "2013-08-01",
+  "expiration_date": "2015-05-31",
+  "perpetual": 0,
+  "renewal_term": "2 years",
+  "notice_days": null,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Snotarator LLC",
+    "role": "Company"
+   },
+   {
+    "name": "SMSA Ballinger Acquisition Corp.",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C026",
+  "title": "Service agreement: Blackstone / GSO Long-Short Credit Income Fund / Mellon Investor Services LLC operating with the service name BNY Mellon Shareowner Services",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2011-01-26",
+  "effective_date": "",
+  "expiration_date": "2014-01-26",
+  "perpetual": 0,
+  "renewal_term": "successive 3 years",
+  "notice_days": 60,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Blackstone / GSO Long-Short Credit Income Fund",
+    "role": "Client"
+   },
+   {
+    "name": "Mellon Investor Services LLC operating with the service name BNY Mellon Shareowner Services",
+    "role": "Agent"
+   }
+  ],
+  "source_file": "BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C027",
+  "title": "Hosting agreement: International Business Machines Corporation / Bluefly, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2002-01-14",
+  "effective_date": "2002-01-15",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "International Business Machines Corporation",
+    "role": ""
+   },
+   {
+    "name": "Bluefly, Inc.",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement.PDF"
+ },
+ {
+  "contract_id": "C028",
+  "title": "Hosting agreement: Mortgage Logic.com, Inc. / TrueLink, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1999-02-26",
+  "effective_date": "1999-02-26",
+  "expiration_date": "2000-02-26",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 30,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Mortgage Logic.com, Inc.",
+    "role": "Client"
+   },
+   {
+    "name": "TrueLink, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C029",
+  "title": "Outsourcing agreement: Virtual Item Processing Systems, Inc. / Brokers National Life Assurance Company",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2006-05-01",
+  "effective_date": "2006-05-01",
+  "expiration_date": "2007-05-01",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 180,
+  "governing_law": "Oklahoma",
+  "parties": [
+   {
+    "name": "Virtual Item Processing Systems, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Brokers National Life Assurance Company",
+    "role": ""
+   }
+  ],
+  "source_file": "BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C030",
+  "title": "Hosting agreement: YourNetPlus.com, Inc. / Kingdom Connect, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2003-05-12",
+  "effective_date": "",
+  "expiration_date": "2008-05-12",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 90,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "YourNetPlus.com, Inc.",
+    "role": "Provider"
+   },
+   {
+    "name": "Kingdom Connect, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C031",
+  "title": "Manufacturing agreement: Stremicks Heritage Foods, LLC / Premier Nutrition Company, LLC",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2017-07-01",
+  "effective_date": "2017-07-01",
+  "expiration_date": "2022-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Stremicks Heritage Foods, LLC",
+    "role": ""
+   },
+   {
+    "name": "Premier Nutrition Company, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement1.pdf"
+ },
+ {
+  "contract_id": "C032",
+  "title": "Manufacturing agreement: Stremick's Heritage Foods, LLC / Premier Nutrition Company, LLC",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2018-06-11",
+  "effective_date": "2018-06-11",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Stremick's Heritage Foods, LLC",
+    "role": ""
+   },
+   {
+    "name": "Premier Nutrition Company, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement2.pdf"
+ },
+ {
+  "contract_id": "C033",
+  "title": "Manufacturing agreement: Stremick's Heritage Foods, LLC / Premier Nutrition Company, LLC",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2018-10-01",
+  "effective_date": "2018-10-01",
+  "expiration_date": "2021-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Stremick's Heritage Foods, LLC",
+    "role": ""
+   },
+   {
+    "name": "Premier Nutrition Company, LLC",
+    "role": ""
+   },
+   {
+    "name": "Heritage and Premier",
+    "role": ""
+   }
+  ],
+  "source_file": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3.pdf"
+ },
+ {
+  "contract_id": "C034",
+  "title": "Manufacturing agreement: Stremicks Heritage Foods, LLC / Premier Nutrition Company, LLC",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2019-07-03",
+  "effective_date": "2019-07-03",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Stremicks Heritage Foods, LLC",
+    "role": ""
+   },
+   {
+    "name": "Premier Nutrition Company, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement4.pdf"
+ },
+ {
+  "contract_id": "C035",
+  "title": "Maintenance agreement: BLOOM ENERGY CORPORATION / DIAMOND STATE GENERATION PARTNERS, LLC",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2012-04-13",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "BLOOM ENERGY CORPORATION",
+    "role": "Operator"
+   },
+   {
+    "name": "DIAMOND STATE GENERATION PARTNERS, LLC",
+    "role": "Owner"
+   }
+  ],
+  "source_file": "BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement.pdf"
+ },
+ {
+  "contract_id": "C036",
+  "title": "Reseller agreement: i3 Integrative Creative Solutions, LLC / Bravatek Solutions, Inc.",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2017-04-07",
+  "effective_date": "2017-04-07",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "1 year",
+  "notice_days": null,
+  "governing_law": "Virginia",
+  "parties": [
+   {
+    "name": "i3 Integrative Creative Solutions, LLC",
+    "role": "Reseller"
+   },
+   {
+    "name": "Bravatek Solutions, Inc.",
+    "role": "Company"
+   }
+  ],
+  "source_file": "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement.pdf"
+ },
+ {
+  "contract_id": "C037",
+  "title": "Outsourcing agreement: CCA Industries, Inc. / Emerson HealthCare, LLC",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2014-01-20",
+  "effective_date": "2014-01-20",
+  "expiration_date": "2014-07-20",
+  "perpetual": 0,
+  "renewal_term": "successive 6 months",
+  "notice_days": 180,
+  "governing_law": "New Jersey",
+  "parties": [
+   {
+    "name": "CCA Industries, Inc.",
+    "role": "Company"
+   },
+   {
+    "name": "Emerson HealthCare, LLC",
+    "role": "Contractor"
+   }
+  ],
+  "source_file": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C038",
+  "title": "Hosting agreement: Centrack International Inc. / i-on interactive Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1999-04-06",
+  "effective_date": "1999-04-01",
+  "expiration_date": "1999-10-01",
+  "perpetual": 0,
+  "renewal_term": "successive 1 month",
+  "notice_days": 15,
+  "governing_law": "Florida",
+  "parties": [
+   {
+    "name": "Centrack International Inc.",
+    "role": "Customer"
+   },
+   {
+    "name": "i-on interactive Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C039",
+  "title": "Hosting agreement: Corio Inc. / Changepoint, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1999-12-13",
+  "effective_date": "1999-12-13",
+  "expiration_date": "2004-12-13",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 30,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Corio Inc.",
+    "role": ""
+   },
+   {
+    "name": "Changepoint, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C040",
+  "title": "Transportation agreement: JSC NOC KazakhOil / JSC Karakudukmunay",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2000-01-03",
+  "effective_date": "",
+  "expiration_date": "2004-11-30",
+  "perpetual": 0,
+  "renewal_term": "successive 12 months",
+  "notice_days": 65,
+  "governing_law": "Republic of Kazakhstan",
+  "parties": [
+   {
+    "name": "JSC NOC KazakhOil",
+    "role": "Company"
+   },
+   {
+    "name": "JSC Karakudukmunay",
+    "role": "Principal"
+   }
+  ],
+  "source_file": "CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT.PDF"
+ },
+ {
+  "contract_id": "C041",
+  "title": "Consulting agreement: CORAL GOLD RESOURCED LTD. / INTERMARK CAPITAL CORP.",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2020-02-01",
+  "effective_date": "2020-02-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "British Columbia, Canada",
+  "parties": [
+   {
+    "name": "CORAL GOLD RESOURCED LTD.",
+    "role": "Company"
+   },
+   {
+    "name": "INTERMARK CAPITAL CORP.",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "CORALGOLDRESOURCES,LTD_05_28_2020-EX-4.1-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C042",
+  "title": "Hosting agreement: Corio Inc. / Commerce One, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1999-10-29",
+  "effective_date": "1999-10-29",
+  "expiration_date": "2004-10-29",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 30,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Corio Inc.",
+    "role": ""
+   },
+   {
+    "name": "Commerce One, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C043",
+  "title": "Service agreement: CURO RECEIVABLES FINANCE II, LLC / CURO MANAGEMENT, LLC",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2020-04-08",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "CURO RECEIVABLES FINANCE II, LLC",
+    "role": "Owner"
+   },
+   {
+    "name": "CURO MANAGEMENT, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C044",
+  "title": "Maintenance agreement: Cardlytics, Inc. / Bank of America, N.A.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2010-11-04",
+  "effective_date": "2010-11-04",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "North Carolina",
+  "parties": [
+   {
+    "name": "Cardlytics, Inc.",
+    "role": "Supplier"
+   },
+   {
+    "name": "Bank of America, N.A.",
+    "role": ""
+   }
+  ],
+  "source_file": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1.pdf"
+ },
+ {
+  "contract_id": "C045",
+  "title": "Maintenance agreement: Cardlytics, Inc. / Bank of America, N.A.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2011-03-04",
+  "effective_date": "2011-03-03",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Cardlytics, Inc.",
+    "role": "Supplier"
+   },
+   {
+    "name": "Bank of America, N.A.",
+    "role": ""
+   }
+  ],
+  "source_file": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement3.pdf"
+ },
+ {
+  "contract_id": "C046",
+  "title": "Maintenance agreement: Bank of America, N.A. / Cardlytics, Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "successive 12 months",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Bank of America, N.A.",
+    "role": ""
+   },
+   {
+    "name": "Cardlytics, Inc.",
+    "role": "Supplier"
+   }
+  ],
+  "source_file": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4.pdf"
+ },
+ {
+  "contract_id": "C047",
+  "title": "Manufacturing agreement: Cerus Corporation / Porex Corporation",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2018-06-22",
+  "effective_date": "2018-04-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Cerus Corporation",
+    "role": ""
+   },
+   {
+    "name": "Porex Corporation",
+    "role": ""
+   }
+  ],
+  "source_file": "Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C048",
+  "title": "Manufacturing agreement: Columbia Laboratories, (Bermuda) Ltd. / Fleet Laboratories Limited",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "2024-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "England",
+  "parties": [
+   {
+    "name": "Columbia Laboratories, (Bermuda) Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Fleet Laboratories Limited",
+    "role": ""
+   }
+  ],
+  "source_file": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C049",
+  "title": "Reseller agreement: Diversinet Corp. / 2205925 Ontario Limited",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2011-01-11",
+  "effective_date": "2011-01-11",
+  "expiration_date": "2016-01-11",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 60,
+  "governing_law": "Ontario, Canada",
+  "parties": [
+   {
+    "name": "Diversinet Corp.",
+    "role": ""
+   },
+   {
+    "name": "2205925 Ontario Limited",
+    "role": "Reseller"
+   }
+  ],
+  "source_file": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C050",
+  "title": "Outsourcing agreement: Dragon Systems, Inc. / Modus Media International",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "1998-01-19",
+  "effective_date": "1998-01-19",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Dragon Systems, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Modus Media International",
+    "role": ""
+   }
+  ],
+  "source_file": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C051",
+  "title": "Consulting agreement: Driven Deliveries, Inc / TruckThat LLC",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2019-05-01",
+  "effective_date": "2019-05-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Driven Deliveries, Inc",
+    "role": "Company"
+   },
+   {
+    "name": "TruckThat LLC",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C052",
+  "title": "Transportation agreement: Purolator Courier Ltd. / Parcelway Courier Systems Canada Ltd. a subsidiary of Dynamex Inc.",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "1995-11-20",
+  "effective_date": "1995-11-20",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Province of Ontario, Canada",
+  "parties": [
+   {
+    "name": "Purolator Courier Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Parcelway Courier Systems Canada Ltd. a subsidiary of Dynamex Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C053",
+  "title": "Hosting agreement: Diplomat Direct Marketing Corporation / Tadeo E-Commerce Corp.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1999-06-01",
+  "effective_date": "1999-06-01",
+  "expiration_date": "2000-06-01",
+  "perpetual": 0,
+  "renewal_term": "1 year",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Diplomat Direct Marketing Corporation",
+    "role": ""
+   },
+   {
+    "name": "Tadeo E-Commerce Corp.",
+    "role": ""
+   }
+  ],
+  "source_file": "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C054",
+  "title": "Outsourcing agreement: BANK OF SOUTH PACIFIC LIMITED / DATEC (PNG) LIMITED",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2004-06-16",
+  "effective_date": "2004-06-16",
+  "expiration_date": "2009-06-16",
+  "perpetual": 0,
+  "renewal_term": "5 years",
+  "notice_days": null,
+  "governing_law": "Papua New Guinea",
+  "parties": [
+   {
+    "name": "BANK OF SOUTH PACIFIC LIMITED",
+    "role": ""
+   },
+   {
+    "name": "DATEC (PNG) LIMITED",
+    "role": ""
+   }
+  ],
+  "source_file": "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement.PDF"
+ },
+ {
+  "contract_id": "C055",
+  "title": "Manufacturing agreement: Electrameccanica Vehicles Corp / Chongqing Zongshen Automobile Industry Co., LTD.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Hong Kong",
+  "parties": [
+   {
+    "name": "Electrameccanica Vehicles Corp",
+    "role": ""
+   },
+   {
+    "name": "Chongqing Zongshen Automobile Industry Co., LTD.",
+    "role": "Manufacturer"
+   }
+  ],
+  "source_file": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement .PDF"
+ },
+ {
+  "contract_id": "C056",
+  "title": "Consulting agreement: EMERALD HEALTH NATURALS, INC / DR. GAETANO MORELLO N.D. INC",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2019-01-10",
+  "effective_date": "2019-01-10",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "British Columbia, Canada",
+  "parties": [
+   {
+    "name": "EMERALD HEALTH NATURALS, INC",
+    "role": "Company"
+   },
+   {
+    "name": "DR. GAETANO MORELLO N.D. INC",
+    "role": "Contractor"
+   }
+  ],
+  "source_file": "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC..PDF"
+ },
+ {
+  "contract_id": "C057",
+  "title": "Transportation agreement: Energy XXI Gulf Coast, Inc. / Energy XXI USA, Inc.",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2015-03-11",
+  "effective_date": "2015-03-11",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "perpetual",
+  "notice_days": 30,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Energy XXI Gulf Coast, Inc.",
+    "role": "Shipper"
+   },
+   {
+    "name": "Energy XXI USA, Inc.",
+    "role": "Transporter"
+   },
+   {
+    "name": "Shipper and Transporter",
+    "role": ""
+   }
+  ],
+  "source_file": "ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C058",
+  "title": "Transportation agreement: Enterprise Transportation Company / Enterprise Products Operating L.P.",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "1998-06-01",
+  "effective_date": "1998-06-01",
+  "expiration_date": "1999-06-01",
+  "perpetual": 0,
+  "renewal_term": "perpetual",
+  "notice_days": 30,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Enterprise Transportation Company",
+    "role": "Carrier"
+   },
+   {
+    "name": "Enterprise Products Operating L.P.",
+    "role": "Shipper"
+   }
+  ],
+  "source_file": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT.PDF"
+ },
+ {
+  "contract_id": "C059",
+  "title": "Distributor agreement: VendingData Corporation / Technical Casino Supplies Ltd.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2005-01-21",
+  "effective_date": "2005-01-21",
+  "expiration_date": "2010-01-21",
+  "perpetual": 0,
+  "renewal_term": "successive 3 years",
+  "notice_days": 90,
+  "governing_law": "Ontario, Canada",
+  "parties": [
+   {
+    "name": "VendingData Corporation",
+    "role": "Vendor"
+   },
+   {
+    "name": "Technical Casino Supplies Ltd.",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C060",
+  "title": "Distributor agreement: Tripath Technology, Inc. / Uniquest Corporation",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1998-07-07",
+  "effective_date": "1998-07-01",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "successive 1 year",
+  "notice_days": 30,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Tripath Technology, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Uniquest Corporation",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C061",
+  "title": "Distributor agreement: WatchGuard Technologies, Inc. / European Micro",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1997-11-05",
+  "effective_date": "1997-11-05",
+  "expiration_date": "1997-09-30",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 30,
+  "governing_law": "Washington",
+  "parties": [
+   {
+    "name": "WatchGuard Technologies, Inc.",
+    "role": ""
+   },
+   {
+    "name": "European Micro",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C062",
+  "title": "Reseller agreement: EHAVE, INC. / COMPANION HEALTHCARE TECHNOLOGIES CORP",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2018-10-30",
+  "effective_date": "2018-10-30",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Ontario, Canada",
+  "parties": [
+   {
+    "name": "EHAVE, INC.",
+    "role": ""
+   },
+   {
+    "name": "COMPANION HEALTHCARE TECHNOLOGIES CORP",
+    "role": ""
+   }
+  ],
+  "source_file": "EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement.pdf"
+ },
+ {
+  "contract_id": "C063",
+  "title": "Service agreement: FEDERATED INVESTMENT MANAGEMENT COMPANY / FEDERATED ADVISORY SERVICES COMPANY",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2004-01-01",
+  "effective_date": "2004-01-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "perpetual",
+  "notice_days": null,
+  "governing_law": "Pennsylvania",
+  "parties": [
+   {
+    "name": "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+    "role": ""
+   },
+   {
+    "name": "FEDERATED ADVISORY SERVICES COMPANY",
+    "role": ""
+   }
+  ],
+  "source_file": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C064",
+  "title": "Service agreement: FEDERATED INVESTMENT MANAGEMENT COMPANY / FEDERATED ADVISORY SERVICES COMPANY",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2009-03-30",
+  "effective_date": "2009-03-30",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Pennsylvania",
+  "parties": [
+   {
+    "name": "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+    "role": ""
+   },
+   {
+    "name": "FEDERATED ADVISORY SERVICES COMPANY",
+    "role": ""
+   }
+  ],
+  "source_file": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_AMENDMENT.pdf"
+ },
+ {
+  "contract_id": "C065",
+  "title": "Service agreement: FEDERATED INVESTMENT MANAGEMENT COMPANY / FEDERATED ADVISORY SERVICES COMPANY",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2004-01-01",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Pennsylvania",
+  "parties": [
+   {
+    "name": "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+    "role": ""
+   },
+   {
+    "name": "FEDERATED ADVISORY SERVICES COMPANY",
+    "role": ""
+   }
+  ],
+  "source_file": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF.pdf"
+ },
+ {
+  "contract_id": "C066",
+  "title": "Service agreement: FEDERATED INVESTMENT MANAGEMENT COMPANY / FEDERATED ADVISORY SERVICES COMPANY",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2016-03-01",
+  "effective_date": "2016-03-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Pennsylvania",
+  "parties": [
+   {
+    "name": "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+    "role": ""
+   },
+   {
+    "name": "FEDERATED ADVISORY SERVICES COMPANY",
+    "role": ""
+   }
+  ],
+  "source_file": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT.pdf"
+ },
+ {
+  "contract_id": "C067",
+  "title": "Supply agreement: Florida Chemical Company, LLC / Flotek Chemistry LLC",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2019-02-28",
+  "effective_date": "2019-02-28",
+  "expiration_date": "2023-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "Florida Chemical Company, LLC",
+    "role": ""
+   },
+   {
+    "name": "Flotek Chemistry LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C068",
+  "title": "Supply agreement: Centre for Probe Development and Commercialization / FUSION Pharmaceuticals Inc.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Centre for Probe Development and Commercialization",
+    "role": ""
+   },
+   {
+    "name": "FUSION Pharmaceuticals Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION.PDF"
+ },
+ {
+  "contract_id": "C069",
+  "title": "Outsourcing agreement: SLICON SMELTERS PTY LTD / ESPACIO INFORMATION TECHNOLOGY, SA.",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2009-01-01",
+  "effective_date": "2009-01-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 90,
+  "governing_law": "Spain",
+  "parties": [
+   {
+    "name": "SLICON SMELTERS PTY LTD",
+    "role": "Customer"
+   },
+   {
+    "name": "ESPACIO INFORMATION TECHNOLOGY, SA.",
+    "role": ""
+   }
+  ],
+  "source_file": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement.pdf"
+ },
+ {
+  "contract_id": "C070",
+  "title": "Hosting agreement: FreeCook / Mitchell's Web Advance, PLC",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2018-01-11",
+  "effective_date": "",
+  "expiration_date": "2018-05-03",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "FreeCook",
+    "role": "Client"
+   },
+   {
+    "name": "Mitchell's Web Advance, PLC",
+    "role": "Company"
+   }
+  ],
+  "source_file": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement.pdf"
+ },
+ {
+  "contract_id": "C071",
+  "title": "Distributor agreement: Signature Orthopaedics Pty Ltd / CPM Medical Consultants, LLC",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2018-03-29",
+  "effective_date": "",
+  "expiration_date": "2019-03-29",
+  "perpetual": 0,
+  "renewal_term": "perpetual",
+  "notice_days": 360,
+  "governing_law": "Ohio",
+  "parties": [
+   {
+    "name": "Signature Orthopaedics Pty Ltd",
+    "role": ""
+   },
+   {
+    "name": "CPM Medical Consultants, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C072",
+  "title": "Hosting agreement: Galacticomm / Horst Entertainment Inc",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1997-09-09",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Galacticomm",
+    "role": ""
+   },
+   {
+    "name": "Horst Entertainment Inc",
+    "role": ""
+   }
+  ],
+  "source_file": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C073",
+  "title": "Consulting agreement: Global Technologies, Ltd / Timothy Cabrera",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2020-01-02",
+  "effective_date": "2020-01-02",
+  "expiration_date": "2021-01-02",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Florida",
+  "parties": [
+   {
+    "name": "Global Technologies, Ltd",
+    "role": "Company"
+   },
+   {
+    "name": "Timothy Cabrera",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C074",
+  "title": "Transportation agreement: SOLANA PETROLEUM EXPLORATION COLOMBIA LIMITED / ECOPETROL S.A.",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2012-01-30",
+  "effective_date": "2012-01-30",
+  "expiration_date": "2012-07-29",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Colombia",
+  "parties": [
+   {
+    "name": "SOLANA PETROLEUM EXPLORATION COLOMBIA LIMITED",
+    "role": ""
+   },
+   {
+    "name": "ECOPETROL S.A.",
+    "role": "Shipper"
+   }
+  ],
+  "source_file": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT.PDF"
+ },
+ {
+  "contract_id": "C075",
+  "title": "Supply agreement: EWSD 1, LLC, d/b/a SHI FARMS / Gridiron BioNutrients",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2020-01-27",
+  "effective_date": "2020-01-27",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Colorado",
+  "parties": [
+   {
+    "name": "EWSD 1, LLC, d/b/a SHI FARMS",
+    "role": ""
+   },
+   {
+    "name": "Gridiron BioNutrients",
+    "role": ""
+   }
+  ],
+  "source_file": "GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C076",
+  "title": "Distributor agreement: B & C General Warehouse Corporation LLC / XXXXXXXXXXXXXXXXXXXXX",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2019-08-01",
+  "effective_date": "2019-08-01",
+  "expiration_date": "2022-08-01",
+  "perpetual": 0,
+  "renewal_term": "3 years",
+  "notice_days": null,
+  "governing_law": "Florida",
+  "parties": [
+   {
+    "name": "B & C General Warehouse Corporation LLC",
+    "role": "Company"
+   },
+   {
+    "name": "XXXXXXXXXXXXXXXXXXXXX",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "GentechHoldingsInc_20190808_1-A_EX1A-6 MAT CTRCT_11776814_EX1A-6 MAT CTRCT_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C077",
+  "title": "Service agreement: HOF Village, LLC / National Football Museum, Inc. d/b/a Pro Football Hall of Fame",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2018-12-19",
+  "effective_date": "",
+  "expiration_date": "2028-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Ohio",
+  "parties": [
+   {
+    "name": "HOF Village, LLC",
+    "role": ""
+   },
+   {
+    "name": "National Football Museum, Inc. d/b/a Pro Football Hall of Fame",
+    "role": ""
+   },
+   {
+    "name": "Constellation NewEnergy, Inc., on behalf of itself and its retail affiliates and subsidiaries",
+    "role": ""
+   },
+   {
+    "name": "HOFV and/or PFHOF, and Constellation",
+    "role": ""
+   }
+  ],
+  "source_file": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement.pdf"
+ },
+ {
+  "contract_id": "C078",
+  "title": "Hosting agreement: HealthGate Data Corp. / Blackwell Science Limited",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "1998-03-20",
+  "effective_date": "1998-01-01",
+  "expiration_date": "2000-02-28",
+  "perpetual": 0,
+  "renewal_term": "1 year",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "HealthGate Data Corp.",
+    "role": ""
+   },
+   {
+    "name": "Blackwell Science Limited",
+    "role": ""
+   },
+   {
+    "name": "Munksgaard A/S",
+    "role": ""
+   }
+  ],
+  "source_file": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1).pdf"
+ },
+ {
+  "contract_id": "C079",
+  "title": "Supply agreement: HEMISPHERX BIOPHARMA, INC / Scientific Products Pharmaceutical Co. LTD",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2016-03-31",
+  "effective_date": "",
+  "expiration_date": "2019-03-31",
+  "perpetual": 0,
+  "renewal_term": "successive 2 years",
+  "notice_days": null,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "HEMISPHERX BIOPHARMA, INC",
+    "role": ""
+   },
+   {
+    "name": "Scientific Products Pharmaceutical Co. LTD",
+    "role": ""
+   }
+  ],
+  "source_file": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement.PDF"
+ },
+ {
+  "contract_id": "C080",
+  "title": "Outsourcing agreement: DGT Corp. / Dolphin Industries Limited",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2006-06-01",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Nevada",
+  "parties": [
+   {
+    "name": "DGT Corp.",
+    "role": ""
+   },
+   {
+    "name": "Dolphin Industries Limited",
+    "role": ""
+   }
+  ],
+  "source_file": "HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C081",
+  "title": "Distributor agreement: IMRS OPERATIONS INC. / Delteq Pte Ltd",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1994-04-15",
+  "effective_date": "1994-04-15",
+  "expiration_date": "1995-04-15",
+  "perpetual": 0,
+  "renewal_term": "successive 2 years",
+  "notice_days": null,
+  "governing_law": "Connecticut",
+  "parties": [
+   {
+    "name": "IMRS OPERATIONS INC.",
+    "role": ""
+   },
+   {
+    "name": "Delteq Pte Ltd",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C082",
+  "title": "Reseller agreement: Vayyar Imaging Ltd. / IndeLiving Holdings, Inc.",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2019-07-31",
+  "effective_date": "2019-07-31",
+  "expiration_date": "2020-07-31",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 90,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Vayyar Imaging Ltd.",
+    "role": "Supplier"
+   },
+   {
+    "name": "IndeLiving Holdings, Inc.",
+    "role": "Reseller"
+   }
+  ],
+  "source_file": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.pdf"
+ },
+ {
+  "contract_id": "C083",
+  "title": "Maintenance agreement: Leader Act Ltd / EZJR, Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2016-10-13",
+  "effective_date": "",
+  "expiration_date": "2021-10-13",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Nevada",
+  "parties": [
+   {
+    "name": "Leader Act Ltd",
+    "role": ""
+   },
+   {
+    "name": "EZJR, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement.pdf"
+ },
+ {
+  "contract_id": "C084",
+  "title": "Maintenance agreement: SAGEM S.A. / XIMAGE corporation",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "1994-01-31",
+  "effective_date": "1993-12-10",
+  "expiration_date": "1994-12-10",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 60,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "SAGEM S.A.",
+    "role": ""
+   },
+   {
+    "name": "XIMAGE corporation",
+    "role": ""
+   }
+  ],
+  "source_file": "IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C085",
+  "title": "Hosting agreement: INKTOMI CORPORATION / MICROSOFT CORPORATION",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "1997-07-27",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Washington",
+  "parties": [
+   {
+    "name": "INKTOMI CORPORATION",
+    "role": ""
+   },
+   {
+    "name": "MICROSOFT CORPORATION",
+    "role": ""
+   }
+  ],
+  "source_file": "INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C086",
+  "title": "Supply agreement: HOVIONE INTER AG / INTERSECT ENT, Inc.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2020-01-20",
+  "effective_date": "2020-01-20",
+  "expiration_date": "2025-01-20",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "HOVIONE INTER AG",
+    "role": ""
+   },
+   {
+    "name": "INTERSECT ENT, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C087",
+  "title": "Distributor agreement: iMine Corporation / SUNWAI Technology",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2018-07-19",
+  "effective_date": "2018-07-19",
+  "expiration_date": "2020-07-19",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Indiana",
+  "parties": [
+   {
+    "name": "iMine Corporation",
+    "role": ""
+   },
+   {
+    "name": "SUNWAI Technology",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C088",
+  "title": "Outsourcing agreement: The HUANG JIA Country CLUB and Recreation Inc. / Chang Chen-Bin Architects Office",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2015-10-29",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Taiwan",
+  "parties": [
+   {
+    "name": "The HUANG JIA Country CLUB and Recreation Inc.",
+    "role": ""
+   },
+   {
+    "name": "Chang Chen-Bin Architects Office",
+    "role": ""
+   }
+  ],
+  "source_file": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement.pdf"
+ },
+ {
+  "contract_id": "C089",
+  "title": "Manufacturing agreement: INVASIX LTD. / FLEXTRONICS ISRAEL LTD.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "2011-04-01",
+  "expiration_date": "2012-04-01",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 90,
+  "governing_law": "Israel",
+  "parties": [
+   {
+    "name": "INVASIX LTD.",
+    "role": "Customer"
+   },
+   {
+    "name": "FLEXTRONICS ISRAEL LTD.",
+    "role": "Contractor"
+   }
+  ],
+  "source_file": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement.pdf"
+ },
+ {
+  "contract_id": "C090",
+  "title": "Distributor agreement: Erchonia Corporation / InnerScope Hearing Technologies Inc",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "3 years",
+  "notice_days": null,
+  "governing_law": "Florida",
+  "parties": [
+   {
+    "name": "Erchonia Corporation",
+    "role": ""
+   },
+   {
+    "name": "InnerScope Hearing Technologies Inc",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "InnerscopeHearingTechnologiesInc_20181109_8-K_EX-10.6_11419704_EX-10.6_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C091",
+  "title": "Service agreement: Integrity Short Term Government Fund / The Integrity Funds, Integrity Funds Distributor, LLC",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2020-01-18",
+  "effective_date": "",
+  "expiration_date": "2022-01-18",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Kansas",
+  "parties": [
+   {
+    "name": "Integrity Short Term Government Fund",
+    "role": ""
+   },
+   {
+    "name": "The Integrity Funds, Integrity Funds Distributor, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement.pdf"
+ },
+ {
+  "contract_id": "C092",
+  "title": "Reseller agreement: IPASS INC. / Pareteum Corporation",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2018-04-25",
+  "effective_date": "2018-04-25",
+  "expiration_date": "2019-04-25",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 60,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "IPASS INC.",
+    "role": ""
+   },
+   {
+    "name": "Pareteum Corporation",
+    "role": ""
+   }
+  ],
+  "source_file": "IpassInc_20181203_8-K_EX-99.1_11445874_EX-99.1_Reseller Agreement.pdf"
+ },
+ {
+  "contract_id": "C093",
+  "title": "Transportation agreement: TENNESSEE GAS PIPELINE COMPANY / LOUISVILLE GAS AND ELECTRIC COMPANY",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2002-11-01",
+  "effective_date": "2002-11-01",
+  "expiration_date": "2012-10-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "TENNESSEE GAS PIPELINE COMPANY",
+    "role": "Transporter"
+   },
+   {
+    "name": "LOUISVILLE GAS AND ELECTRIC COMPANY",
+    "role": "Shipper"
+   }
+  ],
+  "source_file": "KENTUCKYUTILITIESCO_03_25_2003-EX-10.65-TRANSPORTATION AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C094",
+  "title": "Consulting agreement: Kriomic, Inc / Gianluca Rotino",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2018-07-20",
+  "effective_date": "2018-07-01",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Kriomic, Inc",
+    "role": "Company"
+   },
+   {
+    "name": "Gianluca Rotino",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C095",
+  "title": "Service agreement: Kubient Inc. / The Associated Press",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2020-02-05",
+  "effective_date": "",
+  "expiration_date": "2021-02-05",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "Kubient Inc.",
+    "role": ""
+   },
+   {
+    "name": "The Associated Press",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1.pdf"
+ },
+ {
+  "contract_id": "C096",
+  "title": "Service agreement: Kubient Inc. / The Associated Press",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2020-03-26",
+  "effective_date": "2020-02-05",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Kubient Inc.",
+    "role": ""
+   },
+   {
+    "name": "The Associated Press",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2.pdf"
+ },
+ {
+  "contract_id": "C097",
+  "title": "Manufacturing agreement: DEXCEL LTD. / KITOV Pharma Ltd.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Israel",
+  "parties": [
+   {
+    "name": "DEXCEL LTD.",
+    "role": ""
+   },
+   {
+    "name": "KITOV Pharma Ltd.",
+    "role": ""
+   }
+  ],
+  "source_file": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement.pdf"
+ },
+ {
+  "contract_id": "C098",
+  "title": "Distributor agreement: LifeUSA/ Envision Health, Inc. / Sierra Mountain Minerals, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2005-12-08",
+  "effective_date": "2005-12-08",
+  "expiration_date": "2007-12-08",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Colorado",
+  "parties": [
+   {
+    "name": "LifeUSA/ Envision Health, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Sierra Mountain Minerals, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C099",
+  "title": "Distributor agreement: Electric City Corp. / Electric City of Illinois LLC",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1999-07-07",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "10 1 years",
+  "notice_days": null,
+  "governing_law": "Illinois",
+  "parties": [
+   {
+    "name": "Electric City Corp.",
+    "role": "Company"
+   },
+   {
+    "name": "Electric City of Illinois LLC",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C100",
+  "title": "Reseller agreement: American Express Incentive Services, L.L.C. / Schoolpop, Inc.",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "2004-08-01",
+  "expiration_date": "2009-07-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Missouri",
+  "parties": [
+   {
+    "name": "American Express Incentive Services, L.L.C.",
+    "role": ""
+   },
+   {
+    "name": "Schoolpop, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C101",
+  "title": "Outsourcing agreement: International Business Machines Corporation / Manufacturers' Services Western US Operations, Inc.",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "1998-05-05",
+  "effective_date": "1998-06-01",
+  "expiration_date": "2001-06-01",
+  "perpetual": 0,
+  "renewal_term": "successive 12 months; successive 6 months;",
+  "notice_days": 180,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "International Business Machines Corporation",
+    "role": ""
+   },
+   {
+    "name": "Manufacturers' Services Western US Operations, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C102",
+  "title": "Transportation agreement: Martin Operating Partnership L.P. / Midstream Fuel Service LLC",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2003-12-23",
+  "effective_date": "2003-12-23",
+  "expiration_date": "2006-12-23",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 30,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Martin Operating Partnership L.P.",
+    "role": "Owner"
+   },
+   {
+    "name": "Midstream Fuel Service LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C103",
+  "title": "Consulting agreement: Gunston Consulting, LLC / Medalist Diversified REIT, Inc.",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2020-03-01",
+  "effective_date": "2020-03-01",
+  "expiration_date": "2021-03-01",
+  "perpetual": 0,
+  "renewal_term": "12 months",
+  "notice_days": null,
+  "governing_law": "Virginia",
+  "parties": [
+   {
+    "name": "Gunston Consulting, LLC",
+    "role": "Consultant"
+   },
+   {
+    "name": "Medalist Diversified REIT, Inc.",
+    "role": "Company"
+   },
+   {
+    "name": "CONSULTANT and Company",
+    "role": ""
+   }
+  ],
+  "source_file": "MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C104",
+  "title": "Supply agreement: MediWound Ltd. / Challenge Bioproducts Corporation Ltd.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2001-01-11",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "MediWound Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Challenge Bioproducts Corporation Ltd.",
+    "role": ""
+   }
+  ],
+  "source_file": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C105",
+  "title": "Service agreement: Clear Capital / Radial Spark, LLC",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2018-09-24",
+  "effective_date": "2018-09-24",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Arizona",
+  "parties": [
+   {
+    "name": "Clear Capital",
+    "role": "Company"
+   },
+   {
+    "name": "Radial Spark, LLC",
+    "role": "Contractor"
+   }
+  ],
+  "source_file": "MERITLIFEINSURANCECO_06_19_2020-EX-10.(XIV)-MASTER SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C106",
+  "title": "Transportation agreement: Marathon Petroleum Company LP / Marathon Pipe Line LLC",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2015-06-11",
+  "effective_date": "2015-06-11",
+  "expiration_date": "2030-06-11",
+  "perpetual": 0,
+  "renewal_term": "2 5 years",
+  "notice_days": 180,
+  "governing_law": "Ohio",
+  "parties": [
+   {
+    "name": "Marathon Petroleum Company LP",
+    "role": "Shipper"
+   },
+   {
+    "name": "Marathon Pipe Line LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C107",
+  "title": "Reseller agreement: McDATA Corporation / MTI Technology Corporation",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2004-09-29",
+  "effective_date": "2004-09-29",
+  "expiration_date": "2005-09-29",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Colorado",
+  "parties": [
+   {
+    "name": "McDATA Corporation",
+    "role": ""
+   },
+   {
+    "name": "MTI Technology Corporation",
+    "role": "Reseller"
+   }
+  ],
+  "source_file": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.PDF"
+ },
+ {
+  "contract_id": "C108",
+  "title": "Manufacturing agreement: Magenta Therapeutics, Inc. / Bachem Americas, Inc.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2018-02-13",
+  "effective_date": "2018-02-13",
+  "expiration_date": "2023-02-13",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Magenta Therapeutics, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Bachem Americas, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement.PDF"
+ },
+ {
+  "contract_id": "C109",
+  "title": "Distributor agreement: JOHNSON MATTHEY CATALOG COMPANY, INC. d/b/a ALFA AESAR / Nanophase Technologies Corporation",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2005-10-24",
+  "effective_date": "",
+  "expiration_date": "2010-10-24",
+  "perpetual": 0,
+  "renewal_term": "2 years",
+  "notice_days": 180,
+  "governing_law": "Delaware, Illinois",
+  "parties": [
+   {
+    "name": "JOHNSON MATTHEY CATALOG COMPANY, INC. d/b/a ALFA AESAR",
+    "role": ""
+   },
+   {
+    "name": "Nanophase Technologies Corporation",
+    "role": ""
+   }
+  ],
+  "source_file": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C110",
+  "title": "Distributor agreement: PPG Paints Trading (Shanghai) Co Ltd / NeoMedia Micro Paint Repair",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "2006-12-31",
+  "perpetual": 0,
+  "renewal_term": "30 days",
+  "notice_days": null,
+  "governing_law": "People's Republic of China",
+  "parties": [
+   {
+    "name": "PPG Paints Trading (Shanghai) Co Ltd",
+    "role": ""
+   },
+   {
+    "name": "NeoMedia Micro Paint Repair",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "NEOMEDIATECHNOLOGIESINC_12_15_2005-EX-16.1-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C111",
+  "title": "Distributor agreement: Peregrine/Bridge Transfer Corporation / Neon Systems, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1999-01-01",
+  "effective_date": "",
+  "expiration_date": "2004-03-31",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 60,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Peregrine/Bridge Transfer Corporation",
+    "role": "Licensor"
+   },
+   {
+    "name": "Neon Systems, Inc.",
+    "role": "Licensee"
+   }
+  ],
+  "source_file": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment.pdf"
+ },
+ {
+  "contract_id": "C112",
+  "title": "Distributor agreement: Peregrine/Bridge Transfer Corporation / Neon Systems, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1996-01-01",
+  "effective_date": "",
+  "expiration_date": "1998-01-01",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 60,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Peregrine/Bridge Transfer Corporation",
+    "role": "Licensor"
+   },
+   {
+    "name": "Neon Systems, Inc.",
+    "role": "Licensee"
+   }
+  ],
+  "source_file": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New.pdf"
+ },
+ {
+  "contract_id": "C113",
+  "title": "Distributor agreement: Ingram Micro / NETGEAR, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1998-07-15",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Ingram Micro",
+    "role": "Distributor"
+   },
+   {
+    "name": "NETGEAR, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT.pdf"
+ },
+ {
+  "contract_id": "C114",
+  "title": "Distributor agreement: Ingram Micro / NETGEAR, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1996-10-01",
+  "effective_date": "1996-10-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Ingram Micro",
+    "role": "Distributor"
+   },
+   {
+    "name": "NETGEAR, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-.pdf"
+ },
+ {
+  "contract_id": "C115",
+  "title": "Distributor agreement: Ingram Micro / NETGEAR, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "1996-11-05",
+  "effective_date": "1996-03-01",
+  "expiration_date": "1997-03-01",
+  "perpetual": 0,
+  "renewal_term": "succesive 1 year",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Ingram Micro",
+    "role": "Distributor"
+   },
+   {
+    "name": "NETGEAR, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT.pdf"
+ },
+ {
+  "contract_id": "C116",
+  "title": "Maintenance agreement: Netzee, inc. / The Bankers Bank",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "2001-03-01",
+  "expiration_date": "2002-03-01",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Netzee, inc.",
+    "role": ""
+   },
+   {
+    "name": "The Bankers Bank",
+    "role": ""
+   }
+  ],
+  "source_file": "NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C117",
+  "title": "Outsourcing agreement: WYZZ, Inc. / WYZZ Licensee, Inc.",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2001-11-28",
+  "effective_date": "2001-12-01",
+  "expiration_date": "2008-11-28",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Maryland",
+  "parties": [
+   {
+    "name": "WYZZ, Inc.",
+    "role": ""
+   },
+   {
+    "name": "WYZZ Licensee, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Peoria, L.L.C.",
+    "role": ""
+   }
+  ],
+  "source_file": "NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C118",
+  "title": "Outsourcing agreement: Nice Systems Ltc. / FLEXTRONICS ISRAEL LTD.",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2002-01-21",
+  "effective_date": "2002-01-21",
+  "expiration_date": "2005-01-21",
+  "perpetual": 0,
+  "renewal_term": "3 years",
+  "notice_days": 180,
+  "governing_law": "Israel",
+  "parties": [
+   {
+    "name": "Nice Systems Ltc.",
+    "role": ""
+   },
+   {
+    "name": "FLEXTRONICS ISRAEL LTD.",
+    "role": "Contractor"
+   }
+  ],
+  "source_file": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C119",
+  "title": "Service agreement: Fidelity Investments Institutional Operations Company, Inc. / New York Life Insurance and Annuity Corporation",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "1998-01-01",
+  "effective_date": "1998-01-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Massachusetts",
+  "parties": [
+   {
+    "name": "Fidelity Investments Institutional Operations Company, Inc.",
+    "role": ""
+   },
+   {
+    "name": "New York Life Insurance and Annuity Corporation",
+    "role": "Company"
+   }
+  ],
+  "source_file": "NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C120",
+  "title": "Manufacturing agreement: Dong-A ST Co., Ltd. / NeuroBo Pharmaceuticals, Inc.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2018-09-28",
+  "effective_date": "2018-09-28",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Dong-A ST Co., Ltd.",
+    "role": ""
+   },
+   {
+    "name": "NeuroBo Pharmaceuticals, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement.pdf"
+ },
+ {
+  "contract_id": "C121",
+  "title": "Outsourcing agreement: E.PIPHANY, INC. / HIGH SPEED NET SOLUTIONS, INC.",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "E.PIPHANY, INC.",
+    "role": ""
+   },
+   {
+    "name": "HIGH SPEED NET SOLUTIONS, INC.",
+    "role": ""
+   }
+  ],
+  "source_file": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C122",
+  "title": "Outsourcing agreement: Oriental Financial Group Inc. / Melavante Corporation",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2007-01-26",
+  "effective_date": "2007-01-26",
+  "expiration_date": "2014-11-30",
+  "perpetual": 0,
+  "renewal_term": "12 months",
+  "notice_days": 90,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Oriental Financial Group Inc.",
+    "role": "Customer"
+   },
+   {
+    "name": "Melavante Corporation",
+    "role": ""
+   }
+  ],
+  "source_file": "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C123",
+  "title": "Reseller agreement: MediaNet Group Technologies, Inc. / International Direct Response, Inc.",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "2004-03-19",
+  "effective_date": "2004-03-19",
+  "expiration_date": "2005-03-19",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Florida",
+  "parties": [
+   {
+    "name": "MediaNet Group Technologies, Inc.",
+    "role": ""
+   },
+   {
+    "name": "International Direct Response, Inc.",
+    "role": "Reseller"
+   }
+  ],
+  "source_file": "OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C124",
+  "title": "Maintenance agreement: On2 Technologies, Inc. / Wildform, Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "On2 Technologies, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Wildform, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C125",
+  "title": "Service agreement: PC Financial Services Private Limited / Mobimagic Co., Ltd.",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2019-04-01",
+  "effective_date": "2019-04-01",
+  "expiration_date": "2020-03-30",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "India",
+  "parties": [
+   {
+    "name": "PC Financial Services Private Limited",
+    "role": ""
+   },
+   {
+    "name": "Mobimagic Co., Ltd.",
+    "role": ""
+   }
+  ],
+  "source_file": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C126",
+  "title": "Distributor agreement: COMWARE TECHNICAL SERVICES / INTERNATIONAL TEST SYSTEMS, INC.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "2000-10-15",
+  "perpetual": 0,
+  "renewal_term": "6 months",
+  "notice_days": null,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "COMWARE TECHNICAL SERVICES",
+    "role": ""
+   },
+   {
+    "name": "INTERNATIONAL TEST SYSTEMS, INC.",
+    "role": ""
+   }
+  ],
+  "source_file": "OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C127",
+  "title": "Consulting agreement: Immunotolerance, Inc. / Alan Crane",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2017-03-27",
+  "effective_date": "",
+  "expiration_date": "2021-03-27",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 90,
+  "governing_law": "Massachusetts",
+  "parties": [
+   {
+    "name": "Immunotolerance, Inc.",
+    "role": "Company"
+   },
+   {
+    "name": "Alan Crane",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "PANDIONTHERAPEUTICSHOLDCOLLC_05_22_2020-EX-10.17-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C128",
+  "title": "Service agreement: CRO Consultiong (Pty) Limited / Purinis Pharmaceuticals LLC",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2008-05-25",
+  "effective_date": "2018-05-25",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Connecticut",
+  "parties": [
+   {
+    "name": "CRO Consultiong (Pty) Limited",
+    "role": ""
+   },
+   {
+    "name": "Purinis Pharmaceuticals LLC",
+    "role": "Client"
+   }
+  ],
+  "source_file": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement.PDF"
+ },
+ {
+  "contract_id": "C129",
+  "title": "Service agreement: PFS Funds / Potomac Fund Management, Inc.",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2020-06-24",
+  "effective_date": "2020-06-24",
+  "expiration_date": "2022-06-24",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Massachusetts",
+  "parties": [
+   {
+    "name": "PFS Funds",
+    "role": ""
+   },
+   {
+    "name": "Potomac Fund Management, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C130",
+  "title": "Maintenance agreement: PRIMEEVERGY CORPORATION / GUARANTY BANK",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2006-06-29",
+  "effective_date": "2006-06-29",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "PRIMEEVERGY CORPORATION",
+    "role": ""
+   },
+   {
+    "name": "GUARANTY BANK",
+    "role": ""
+   },
+   {
+    "name": "PRIME OFFSHORE L.L.C.",
+    "role": ""
+   }
+  ],
+  "source_file": "PRIMEENERGYRESOURCESCORP_04_02_2007-EX-10.28-COMPLETION AND LIQUIDITY MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C131",
+  "title": "Supply agreement: Profound Medical Inc. / Philips Medical Systems Nederland B.V.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2017-07-31",
+  "effective_date": "2017-07-31",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Netherlands",
+  "parties": [
+   {
+    "name": "Profound Medical Inc.",
+    "role": "Customer"
+   },
+   {
+    "name": "Philips Medical Systems Nederland B.V.",
+    "role": ""
+   }
+  ],
+  "source_file": "PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C132",
+  "title": "Outsourcing agreement: Paratek Pharmaceuticals, Inc. / CARBOGEN AMCIS AG",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2016-12-30",
+  "effective_date": "2016-12-30",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Paratek Pharmaceuticals, Inc.",
+    "role": "Customer"
+   },
+   {
+    "name": "CARBOGEN AMCIS AG",
+    "role": "Supplier"
+   }
+  ],
+  "source_file": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement.pdf"
+ },
+ {
+  "contract_id": "C133",
+  "title": "Hosting agreement: Elephant Talk Communication Holding AG / T-Mobile Netherlands B.V.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2008-09-18",
+  "effective_date": "2008-09-18",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Netherlands",
+  "parties": [
+   {
+    "name": "Elephant Talk Communication Holding AG",
+    "role": ""
+   },
+   {
+    "name": "T-Mobile Netherlands B.V.",
+    "role": ""
+   }
+  ],
+  "source_file": "PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement.pdf"
+ },
+ {
+  "contract_id": "C134",
+  "title": "Transportation agreement: PennTex North Louisiana Operating, LLC / MRD Operating LLC",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2015-04-14",
+  "effective_date": "2015-04-14",
+  "expiration_date": "2030-12-31",
+  "perpetual": 0,
+  "renewal_term": "perpetual",
+  "notice_days": 30,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "PennTex North Louisiana Operating, LLC",
+    "role": "Transporter"
+   },
+   {
+    "name": "MRD Operating LLC",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.pdf"
+ },
+ {
+  "contract_id": "C135",
+  "title": "Outsourcing agreement: Photronics, Inc. / Dai Nippon Printing Co., Ltd.",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "2017-05-16",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Photronics, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Dai Nippon Printing Co., Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Photronics DNP Photomask Corporation",
+    "role": ""
+   },
+   {
+    "name": "Xiamen American Japan Photronics Mask Co., Ltd.",
+    "role": "Company"
+   },
+   {
+    "name": "Phototronics and DNP",
+    "role": ""
+   },
+   {
+    "name": "Shareholder and PDMC",
+    "role": "Supplier"
+   }
+  ],
+  "source_file": "PhotronicsInc_20171219_10-QA_EX-10.28_10982650_EX-10.28_Outsourcing Agreement.pdf"
+ },
+ {
+  "contract_id": "C136",
+  "title": "Distributor agreement: Co-Diagnostics, Inc. / PreCheck Health Services, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2020-03-19",
+  "effective_date": "",
+  "expiration_date": "2021-03-18",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Co-Diagnostics, Inc.",
+    "role": "Principal"
+   },
+   {
+    "name": "PreCheck Health Services, Inc.",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C137",
+  "title": "Hosting agreement: International Business Machines Corporation / The Quantum Group Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2008-12-02",
+  "effective_date": "2008-12-03",
+  "expiration_date": "2011-12-03",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "International Business Machines Corporation",
+    "role": ""
+   },
+   {
+    "name": "The Quantum Group Inc.",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement.pdf"
+ },
+ {
+  "contract_id": "C138",
+  "title": "Hosting agreement: Transaction Applications Group, Inc. / Legacy Marketing Group, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2007-10-17",
+  "effective_date": "2007-10-17",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Georgia",
+  "parties": [
+   {
+    "name": "Transaction Applications Group, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Legacy Marketing Group, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C139",
+  "title": "Transportation agreement: PennTex North Louisiana Operating, LLC / MRD Operating LLC",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2015-04-14",
+  "effective_date": "2015-04-14",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "perpetual",
+  "notice_days": 30,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "PennTex North Louisiana Operating, LLC",
+    "role": "Carrier"
+   },
+   {
+    "name": "MRD Operating LLC",
+    "role": "Shipper"
+   }
+  ],
+  "source_file": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement.pdf"
+ },
+ {
+  "contract_id": "C140",
+  "title": "Supply agreement: REYNOLDS CONSUMER PRODUCTS LLC / PACTIV LLC",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2019-11-01",
+  "effective_date": "2019-11-01",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Illinois",
+  "parties": [
+   {
+    "name": "REYNOLDS CONSUMER PRODUCTS LLC",
+    "role": "Seller"
+   },
+   {
+    "name": "PACTIV LLC",
+    "role": "Buyer"
+   }
+  ],
+  "source_file": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement.pdf"
+ },
+ {
+  "contract_id": "C141",
+  "title": "Service agreement: Reynolds Group Holdings Inc. / REYNOLDS CONSUMER PRODUCTS LLC",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Illinois",
+  "parties": [
+   {
+    "name": "Reynolds Group Holdings Inc.",
+    "role": ""
+   },
+   {
+    "name": "REYNOLDS CONSUMER PRODUCTS LLC",
+    "role": "Company"
+   }
+  ],
+  "source_file": "ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement.pdf"
+ },
+ {
+  "contract_id": "C142",
+  "title": "Maintenance agreement: Piñon Gathering Company, LLC / SandRidge Midstream, Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2009-06-30",
+  "effective_date": "2009-06-30",
+  "expiration_date": "2029-06-30",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "Piñon Gathering Company, LLC",
+    "role": "Owner"
+   },
+   {
+    "name": "SandRidge Midstream, Inc.",
+    "role": "Operator"
+   }
+  ],
+  "source_file": "SANDRIDGEENERGYINC_08_06_2009-EX-10.6-OPERATIONS AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C143",
+  "title": "Service agreement: Idan Maimon / Intellisense Solutions Inc.",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2019-04-01",
+  "effective_date": "2019-04-01",
+  "expiration_date": "2020-04-01",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Idan Maimon",
+    "role": ""
+   },
+   {
+    "name": "Intellisense Solutions Inc.",
+    "role": "Company"
+   }
+  ],
+  "source_file": "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C144",
+  "title": "Supply agreement: Integra LifeSciences Corporation / PcoMed, LLC",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2013-05-15",
+  "effective_date": "2013-05-15",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New Jersey",
+  "parties": [
+   {
+    "name": "Integra LifeSciences Corporation",
+    "role": ""
+   },
+   {
+    "name": "PcoMed, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C145",
+  "title": "Maintenance agreement: Advantus Capital Management, Inc. / Securian Financial Services, Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2012-05-01",
+  "effective_date": "2012-05-01",
+  "expiration_date": "2013-05-01",
+  "perpetual": 0,
+  "renewal_term": "sucessive 1 year",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Advantus Capital Management, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Securian Financial Services, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Securian Funds Trust",
+    "role": ""
+   },
+   {
+    "name": "Trust's Advantus Money Market Fund",
+    "role": ""
+   }
+  ],
+  "source_file": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C146",
+  "title": "Maintenance agreement: American International Group, Inc. / American General Life Insurance Company",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2011-03-30",
+  "effective_date": "2011-03-30",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "American International Group, Inc.",
+    "role": ""
+   },
+   {
+    "name": "American General Life Insurance Company",
+    "role": "Company"
+   }
+  ],
+  "source_file": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C147",
+  "title": "Maintenance agreement: SFG Financial Corp / 551 FX IB Associates, LLC",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2009-04-27",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "7 years",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "SFG Financial Corp",
+    "role": "Licensor"
+   },
+   {
+    "name": "551 FX IB Associates, LLC",
+    "role": "Licensee"
+   }
+  ],
+  "source_file": "SFGFINANCIALCORP_05_12_2009-EX-10.1-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C148",
+  "title": "Consulting agreement: Slinger Bag Inc. / Aitan Zacharin",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Slinger Bag Inc.",
+    "role": "Company"
+   },
+   {
+    "name": "Aitan Zacharin",
+    "role": "Consultant"
+   }
+  ],
+  "source_file": "SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C149",
+  "title": "Maintenance agreement: EuroTel / Sicap Ltd",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "2000-10-06",
+  "expiration_date": "2002-10-06",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 42,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "EuroTel",
+    "role": ""
+   },
+   {
+    "name": "Sicap Ltd",
+    "role": ""
+   }
+  ],
+  "source_file": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules.PDF"
+ },
+ {
+  "contract_id": "C150",
+  "title": "Maintenance agreement: DAIRY CREST LIMITED / SEV GROUP LIMITED",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2005-10-13",
+  "effective_date": "2005-10-16",
+  "expiration_date": "2010-10-16",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "DAIRY CREST LIMITED",
+    "role": ""
+   },
+   {
+    "name": "SEV GROUP LIMITED",
+    "role": ""
+   }
+  ],
+  "source_file": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C151",
+  "title": "Service agreement: StartEngine Crowdfunding, Inc. / Solutions Vending International, Inc",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2019-08-19",
+  "effective_date": "2019-08-19",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "StartEngine Crowdfunding, Inc.",
+    "role": "Company"
+   },
+   {
+    "name": "Solutions Vending International, Inc",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C152",
+  "title": "Maintenance agreement: GARMAN ROUTING SYSTEMS, INC. / SPARKLING SPRING WATER GROUP LIMITED",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Nova Scotia, Canada",
+  "parties": [
+   {
+    "name": "GARMAN ROUTING SYSTEMS, INC.",
+    "role": ""
+   },
+   {
+    "name": "SPARKLING SPRING WATER GROUP LIMITED",
+    "role": ""
+   }
+  ],
+  "source_file": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C153",
+  "title": "Consulting agreement: GROUPE PARAMEUS CORP / Sphere 3D Corp.",
+  "type": "Consulting",
+  "kind": "Services",
+  "agreement_date": "2020-06-01",
+  "effective_date": "2020-06-01",
+  "expiration_date": "2021-06-01",
+  "perpetual": 0,
+  "renewal_term": "1 month",
+  "notice_days": 5,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "GROUPE PARAMEUS CORP",
+    "role": "Consultant"
+   },
+   {
+    "name": "Sphere 3D Corp.",
+    "role": "Company"
+   }
+  ],
+  "source_file": "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C154",
+  "title": "Maintenance agreement: Solar Tax Partners 1, LLC / Solar Power, Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2009-12-11",
+  "effective_date": "2009-12-11",
+  "expiration_date": "2019-12-11",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 30,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Solar Tax Partners 1, LLC",
+    "role": "Owner"
+   },
+   {
+    "name": "Solar Power, Inc.",
+    "role": "Service Provider"
+   }
+  ],
+  "source_file": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C155",
+  "title": "Maintenance agreement: ABS Telecom plc / AT&T Corp.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "1998-09-02",
+  "effective_date": "1998-09-02",
+  "expiration_date": "2023-09-02",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Switzerland",
+  "parties": [
+   {
+    "name": "ABS Telecom plc",
+    "role": ""
+   },
+   {
+    "name": "AT&T Corp.",
+    "role": ""
+   },
+   {
+    "name": "BARAK I.T.C",
+    "role": ""
+   },
+   {
+    "name": "BC TEL",
+    "role": ""
+   },
+   {
+    "name": "Belgacom S.A.",
+    "role": ""
+   },
+   {
+    "name": "BellSouth International, Inc.",
+    "role": ""
+   },
+   {
+    "name": "British Telecommunications pIc",
+    "role": ""
+   },
+   {
+    "name": "Cable & Wireless Global Network Organisation Limited",
+    "role": ""
+   },
+   {
+    "name": "Cable & Wireless, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Carrier 1 AG",
+    "role": ""
+   },
+   {
+    "name": "COMPANHIA PORTUGUESA RADIO MARCONI, SA.",
+    "role": ""
+   },
+   {
+    "name": "Com Tech International Corporation",
+    "role": ""
+   },
+   {
+    "name": "CYPRUS TELECOMMUNICATIONS AUTHORITY",
+    "role": ""
+   },
+   {
+    "name": "Deutsche Telekom AG",
+    "role": ""
+   },
+   {
+    "name": "Energis Communications Limited",
+    "role": ""
+   },
+   {
+    "name": "Emirates Telecommunications Corporation - ETISALAT",
+    "role": ""
+   },
+   {
+    "name": "France Telecom",
+    "role": ""
+   },
+   {
+    "name": "GTE Intelligent Network Services Incorporated",
+    "role": ""
+   },
+   {
+    "name": "Hellenic Telecommunications Organisation S.A.",
+    "role": ""
+   },
+   {
+    "name": "IXC Communications, Inc.",
+    "role": ""
+   },
+   {
+    "name": "IXNET Limited",
+    "role": ""
+   },
+   {
+    "name": "Japan Telecom Co., Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Kokusai Denshin Denwa Americas Inc.",
+    "role": ""
+   },
+   {
+    "name": "KPN Telecom B.V",
+    "role": ""
+   },
+   {
+    "name": "MCI International Inc.",
+    "role": ""
+   },
+   {
+    "name": "NTT Worldwide Network Corporation",
+    "role": ""
+   },
+   {
+    "name": "OY FINNET International AB",
+    "role": ""
+   },
+   {
+    "name": "Pacific Gateway Exchange",
+    "role": ""
+   },
+   {
+    "name": "Rostelecom",
+    "role": ""
+   },
+   {
+    "name": "RSL Communications Limited",
+    "role": ""
+   },
+   {
+    "name": "Singapore Telecommunications Limited",
+    "role": ""
+   },
+   {
+    "name": "Slovenske Telecomunicatie s.e.",
+    "role": ""
+   },
+   {
+    "name": "Sonera Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Sprint Communications Company L.P.",
+    "role": ""
+   },
+   {
+    "name": "STAR Telecommunications Inc.",
+    "role": ""
+   },
+   {
+    "name": "StarHub",
+    "role": ""
+   },
+   {
+    "name": "STARTEC GLOBAL COMMUNICATIONS CORPORATION",
+    "role": ""
+   },
+   {
+    "name": "Swisscom Ltd",
+    "role": ""
+   },
+   {
+    "name": "Swisscom North America Inc.",
+    "role": ""
+   },
+   {
+    "name": "Tele 2 AB",
+    "role": ""
+   },
+   {
+    "name": "TeleBermuda International Limited",
+    "role": ""
+   },
+   {
+    "name": "Tele Danmark A/S",
+    "role": ""
+   },
+   {
+    "name": "Telef6nica de Espana, S.A.",
+    "role": ""
+   },
+   {
+    "name": "Teleglobe USA",
+    "role": ""
+   },
+   {
+    "name": "Telenor Global Services AS",
+    "role": ""
+   },
+   {
+    "name": "Telesur",
+    "role": ""
+   },
+   {
+    "name": "TELIA AB",
+    "role": ""
+   },
+   {
+    "name": "Telia North America Inc.",
+    "role": ""
+   },
+   {
+    "name": "Transoceanic Communications Incorporated",
+    "role": ""
+   },
+   {
+    "name": "Turk Telekomunikasyon A.S.",
+    "role": ""
+   },
+   {
+    "name": "Ultrallne (Bermuda) Limited",
+    "role": ""
+   },
+   {
+    "name": "VIATEL",
+    "role": ""
+   },
+   {
+    "name": "Videsh Sanchar Nigam Limited",
+    "role": ""
+   }
+  ],
+  "source_file": "STARTECGLOBALCOMMUNICATIONSCORP_11_16_1998-EX-10.30-CONSTRUCTION AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C156",
+  "title": "Maintenance agreement: D2 Technologies, Inc. / Summa Four Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "1997-08-04",
+  "effective_date": "1997-08-04",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "D2 Technologies, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Summa Four Inc.",
+    "role": "Licensee"
+   }
+  ],
+  "source_file": "SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C157",
+  "title": "Maintenance agreement: THAYER EQUITY INVESTORS IV, L.P. / U.S. Bank National ASSOCIATION",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2006-03-28",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Minnesota",
+  "parties": [
+   {
+    "name": "THAYER EQUITY INVESTORS IV, L.P.",
+    "role": ""
+   },
+   {
+    "name": "U.S. Bank National ASSOCIATION",
+    "role": "Agent"
+   },
+   {
+    "name": "SUNTRON CORPORATION",
+    "role": ""
+   },
+   {
+    "name": "K*TEC OPERATING CORP., SUNCTRON GCO L.P.",
+    "role": ""
+   },
+   {
+    "name": "EFTC OPERATING CORP.",
+    "role": ""
+   },
+   {
+    "name": "SUNTRON-IOWA, INC.",
+    "role": ""
+   },
+   {
+    "name": "CURRENT ELECTRONICS, INC.",
+    "role": ""
+   },
+   {
+    "name": "RM ELECTRONICS, INC.",
+    "role": ""
+   },
+   {
+    "name": "SUNTRON-KANSAS, INC.",
+    "role": ""
+   }
+  ],
+  "source_file": "SUNTRONCORP_05_17_2006-EX-10.22-MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C158",
+  "title": "Outsourcing agreement: Sykes HealthPlan Services, Inc. / HealthPlan Services, Inc.",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "1998-01-01",
+  "effective_date": "1998-01-01",
+  "expiration_date": "1998-12-31",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 90,
+  "governing_law": "Florida",
+  "parties": [
+   {
+    "name": "Sykes HealthPlan Services, Inc.",
+    "role": ""
+   },
+   {
+    "name": "HealthPlan Services, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C159",
+  "title": "Reseller agreement: salesforce.com, inc. / Salesforce.org",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "salesforce.com, inc.",
+    "role": ""
+   },
+   {
+    "name": "Salesforce.org",
+    "role": "Reseller"
+   }
+  ],
+  "source_file": "SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement.pdf"
+ },
+ {
+  "contract_id": "C160",
+  "title": "Distributor agreement: Zebra Technologies International, LLC / ScanSource, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2019-02-04",
+  "effective_date": "2019-02-04",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Zebra Technologies International, LLC",
+    "role": ""
+   },
+   {
+    "name": "ScanSource, Inc.",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C161",
+  "title": "Distributor agreement: ScanSource, Inc. / Cisco Systems, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2007-01-22",
+  "effective_date": "2007-01-22",
+  "expiration_date": "2009-01-22",
+  "perpetual": 0,
+  "renewal_term": "1 year",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "ScanSource, Inc.",
+    "role": "Distributor"
+   },
+   {
+    "name": "Cisco Systems, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1.pdf"
+ },
+ {
+  "contract_id": "C162",
+  "title": "Distributor agreement: Cisco Systems, Inc. / ScanSource, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2010-08-04",
+  "effective_date": "",
+  "expiration_date": "2012-01-20",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Cisco Systems, Inc.",
+    "role": ""
+   },
+   {
+    "name": "ScanSource, Inc.",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "ScansourceInc_20190822_10-K_EX-10.39_11793959_EX-10.39_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C163",
+  "title": "Distributor agreement: SMART RX SYSTEMS, INC. / A3 DEVELOPMENT GROUP, LLC",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2017-05-17",
+  "effective_date": "",
+  "expiration_date": "2022-05-17",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 180,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "SMART RX SYSTEMS, INC.",
+    "role": "Company"
+   },
+   {
+    "name": "A3 DEVELOPMENT GROUP, LLC",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C164",
+  "title": "Manufacturing agreement: Sonos, Inc. / Inventec Appliances Corporation",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2014-09-04",
+  "effective_date": "2014-09-04",
+  "expiration_date": "2017-09-04",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 180,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "Sonos, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Inventec Appliances Corporation",
+    "role": ""
+   }
+  ],
+  "source_file": "Sonos, Inc. - Manufacturing Agreement .PDF"
+ },
+ {
+  "contract_id": "C165",
+  "title": "Service agreement: The Victory Portfolios / Hartford Life Insurance Co., Inc.",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2004-09-28",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Ohio",
+  "parties": [
+   {
+    "name": "The Victory Portfolios",
+    "role": ""
+   },
+   {
+    "name": "Hartford Life Insurance Co., Inc.",
+    "role": "Administrator"
+   }
+  ],
+  "source_file": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C166",
+  "title": "Maintenance agreement: Advantage Telecommunications Ltd. / Cable & Wireless Global Network Limited",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2000-04-18",
+  "effective_date": "2000-04-18",
+  "expiration_date": "2025-04-18",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Advantage Telecommunications Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Cable & Wireless Global Network Limited",
+    "role": ""
+   },
+   {
+    "name": "Cable & Wireless HKT international Limited",
+    "role": ""
+   },
+   {
+    "name": "China Telecom",
+    "role": ""
+   },
+   {
+    "name": "China United Telecommunications Corporation",
+    "role": ""
+   },
+   {
+    "name": "Chunghwa Telecom Co., Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Concert Global Network Services, Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Global One Communications Network, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Japan Telecom Co., Ltd.",
+    "role": ""
+   },
+   {
+    "name": "KDD Corporation",
+    "role": ""
+   },
+   {
+    "name": "Korea Telecom",
+    "role": ""
+   },
+   {
+    "name": "KPN Telecom B.V",
+    "role": ""
+   },
+   {
+    "name": "Layer 2 Communications Group Ltd.",
+    "role": ""
+   },
+   {
+    "name": "MCI International Telecommunications. Inc.",
+    "role": ""
+   },
+   {
+    "name": "Metromedia Fiber Network Services, Inc.",
+    "role": ""
+   },
+   {
+    "name": "New Century InfoComm Ltd., Preparatory Office",
+    "role": ""
+   },
+   {
+    "name": "NTT Communications Corporation",
+    "role": ""
+   },
+   {
+    "name": "Onelink Cable Network Limited",
+    "role": ""
+   },
+   {
+    "name": "Philippine Long Distance Telephone Company",
+    "role": ""
+   },
+   {
+    "name": "Singapore Telecommunications Limited",
+    "role": ""
+   },
+   {
+    "name": "StarHub",
+    "role": ""
+   },
+   {
+    "name": "Taiwan Fixed Network Co., Ltd. Preparatory Office",
+    "role": ""
+   },
+   {
+    "name": "Teleglobe USA",
+    "role": ""
+   },
+   {
+    "name": "Telekom Malaysia Berhad (128740-P)",
+    "role": ""
+   },
+   {
+    "name": "Telstra Global Networks Limited",
+    "role": ""
+   },
+   {
+    "name": "Williams Communications, Inc.",
+    "role": ""
+   },
+   {
+    "name": "APT Satellite Telecommunications Limited",
+    "role": ""
+   },
+   {
+    "name": "Bayan Telecommunications, Inc.",
+    "role": ""
+   },
+   {
+    "name": "China Netcom Corporation Ltd.",
+    "role": ""
+   },
+   {
+    "name": "The Communications Authority of Thailand",
+    "role": ""
+   },
+   {
+    "name": "CTI International Limited",
+    "role": ""
+   },
+   {
+    "name": "Dacom Corporation",
+    "role": ""
+   },
+   {
+    "name": "edge2net Inc.",
+    "role": ""
+   },
+   {
+    "name": "Eastern Telecommunications Philippines, Incorporated",
+    "role": ""
+   },
+   {
+    "name": "Global Access Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Globe Telecom, Inc.",
+    "role": ""
+   },
+   {
+    "name": "GNG Networks. Inc.",
+    "role": ""
+   },
+   {
+    "name": "GTE Intelligent Network Service Incorporated",
+    "role": ""
+   },
+   {
+    "name": "PT Indosat (Persero) Tbk",
+    "role": ""
+   },
+   {
+    "name": "Maxis International Sdn. Bhd",
+    "role": ""
+   },
+   {
+    "name": "New World Telephone Limited",
+    "role": ""
+   },
+   {
+    "name": "NTT Com Asia Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Onse Telecom Corporation",
+    "role": ""
+   },
+   {
+    "name": "TELIA AB",
+    "role": ""
+   },
+   {
+    "name": "TT dotCom Sdn Bhd",
+    "role": ""
+   }
+  ],
+  "source_file": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C167",
+  "title": "Maintenance agreement: SYSTEMS APPLICATIONS PRODUCTS (AFRICA) (PTY) LIMITED / TELKOM SOUTH AFRICA LIMITED",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2001-03-31",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Republic of South Africa",
+  "parties": [
+   {
+    "name": "SYSTEMS APPLICATIONS PRODUCTS (AFRICA) (PTY) LIMITED",
+    "role": ""
+   },
+   {
+    "name": "TELKOM SOUTH AFRICA LIMITED",
+    "role": ""
+   }
+  ],
+  "source_file": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C168",
+  "title": "Service agreement: Theravance Biopharma UK Limited / Brett Haumann",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2020-04-01",
+  "effective_date": "2020-04-01",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "England",
+  "parties": [
+   {
+    "name": "Theravance Biopharma UK Limited",
+    "role": ""
+   },
+   {
+    "name": "Brett Haumann",
+    "role": ""
+   }
+  ],
+  "source_file": "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C169",
+  "title": "Service agreement: TransMontaigne Management Company, LLC / TLP Management Services, LLC",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Colorado",
+  "parties": [
+   {
+    "name": "TransMontaigne Management Company, LLC",
+    "role": ""
+   },
+   {
+    "name": "TLP Management Services, LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C170",
+  "title": "Outsourcing agreement: Tri City National Bank / Marshall & Ilsley Corporation",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "1998-02-16",
+  "effective_date": "1998-02-16",
+  "expiration_date": "2006-11-16",
+  "perpetual": 0,
+  "renewal_term": "12 months",
+  "notice_days": null,
+  "governing_law": "Wisconsin",
+  "parties": [
+   {
+    "name": "Tri City National Bank",
+    "role": "Customer"
+   },
+   {
+    "name": "Marshall & Ilsley Corporation",
+    "role": ""
+   }
+  ],
+  "source_file": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C171",
+  "title": "Maintenance agreement: MEDICAL MANAGER MIDWEST, INC. / MTS, INC.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "1998-03-01",
+  "effective_date": "1998-03-05",
+  "expiration_date": "1999-03-05",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": 30,
+  "governing_law": "Indiana",
+  "parties": [
+   {
+    "name": "MEDICAL MANAGER MIDWEST, INC.",
+    "role": ""
+   },
+   {
+    "name": "MTS, INC.",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C172",
+  "title": "Transportation agreement: Great Lakes Gas Transmission Limited Partnership / ANR PIPELINE COMPANY",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2015-12-14",
+  "effective_date": "2016-11-01",
+  "expiration_date": "2017-10-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Michigan",
+  "parties": [
+   {
+    "name": "Great Lakes Gas Transmission Limited Partnership",
+    "role": "Transporter"
+   },
+   {
+    "name": "ANR PIPELINE COMPANY",
+    "role": "Shipper"
+   }
+  ],
+  "source_file": "TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement.pdf"
+ },
+ {
+  "contract_id": "C173",
+  "title": "Maintenance agreement: Universal Access, Inc. / CityNet Telecommunications, Inc.",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2003-07-23",
+  "effective_date": "2003-07-23",
+  "expiration_date": "2008-07-23",
+  "perpetual": 0,
+  "renewal_term": "successive 1 month",
+  "notice_days": 30,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "Universal Access, Inc.",
+    "role": "Company"
+   },
+   {
+    "name": "CityNet Telecommunications, Inc.",
+    "role": "Provider"
+   }
+  ],
+  "source_file": "UAGHINC_04_14_2004-EX-10.18-MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C174",
+  "title": "Supply agreement: Cremer Oleo GmbH & Co KG / Ultragenyx Pharmaceutical Inc.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2012-11-19",
+  "effective_date": "",
+  "expiration_date": "2015-11-19",
+  "perpetual": 0,
+  "renewal_term": "2 years",
+  "notice_days": 90,
+  "governing_law": "Federal Republic of Germany",
+  "parties": [
+   {
+    "name": "Cremer Oleo GmbH & Co KG",
+    "role": ""
+   },
+   {
+    "name": "Ultragenyx Pharmaceutical Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C175",
+  "title": "Outsourcing agreement: United National Bancorp / United National Bank",
+  "type": "Outsourcing",
+  "kind": "Services",
+  "agreement_date": "1999-02-18",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "United National Bancorp",
+    "role": ""
+   },
+   {
+    "name": "United National Bank",
+    "role": ""
+   },
+   {
+    "name": "BISYS Group, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc..PDF"
+ },
+ {
+  "contract_id": "C176",
+  "title": "Manufacturing agreement: Pifzer Inc. / Upjohn Inc.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "3 successive 1 year",
+  "notice_days": 360,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "Pifzer Inc.",
+    "role": "Manufacturer"
+   },
+   {
+    "name": "Upjohn Inc.",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement.pdf"
+ },
+ {
+  "contract_id": "C177",
+  "title": "Manufacturing agreement: VAPOTHERM, INC / MEDICA S.p.A.",
+  "type": "Manufacturing",
+  "kind": "Goods",
+  "agreement_date": "2013-01-01",
+  "effective_date": "",
+  "expiration_date": "2016-01-01",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "VAPOTHERM, INC",
+    "role": ""
+   },
+   {
+    "name": "MEDICA S.p.A.",
+    "role": ""
+   }
+  ],
+  "source_file": "VAPOTHERM, INC. - Manufacturing and Supply Agreement.PDF"
+ },
+ {
+  "contract_id": "C178",
+  "title": "Maintenance agreement: American International Group, Inc. / American General Life Insurance Company",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2014-02-18",
+  "effective_date": "2014-02-18",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": 30,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "American International Group, Inc.",
+    "role": ""
+   },
+   {
+    "name": "American General Life Insurance Company",
+    "role": "Company"
+   }
+  ],
+  "source_file": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C179",
+  "title": "Supply agreement: SutroVax, Inc. / Sutro Biopharma, Inc.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2018-05-29",
+  "effective_date": "2018-05-29",
+  "expiration_date": "2021-07-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "SutroVax, Inc.",
+    "role": ""
+   },
+   {
+    "name": "Sutro Biopharma, Inc.",
+    "role": ""
+   },
+   {
+    "name": "SutroVax and Sutro",
+    "role": ""
+   }
+  ],
+  "source_file": "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C180",
+  "title": "Supply agreement: Vericel Corporation / MediWound Ltd.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2019-05-06",
+  "effective_date": "2019-05-06",
+  "expiration_date": "2024-05-06",
+  "perpetual": 0,
+  "renewal_term": "10 successive 1 year",
+  "notice_days": 360,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Vericel Corporation",
+    "role": ""
+   },
+   {
+    "name": "MediWound Ltd.",
+    "role": ""
+   }
+  ],
+  "source_file": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C181",
+  "title": "Maintenance agreement: MAGELLAN TERMINALS HOLDINGS, L.P. / OMEGA REFINING , LLC",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2010-11-03",
+  "effective_date": "2010-11-03",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Delaware",
+  "parties": [
+   {
+    "name": "MAGELLAN TERMINALS HOLDINGS, L.P.",
+    "role": "Owner"
+   },
+   {
+    "name": "OMEGA REFINING , LLC",
+    "role": ""
+   }
+  ],
+  "source_file": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C182",
+  "title": "Maintenance agreement: VerticalNet,Inc / Vertical Enterprises LLC formerly known as Tradeum, Inc. which d/b/a VerticalNet Solutions",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2001-10-09",
+  "effective_date": "2001-10-01",
+  "expiration_date": "2003-03-31",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": null,
+  "governing_law": "Pennsylvania",
+  "parties": [
+   {
+    "name": "VerticalNet,Inc",
+    "role": ""
+   },
+   {
+    "name": "Vertical Enterprises LLC formerly known as Tradeum, Inc. which d/b/a VerticalNet Solutions",
+    "role": ""
+   },
+   {
+    "name": "Converge, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C183",
+  "title": "Distributor agreement: Wireless Links Inc / Jaguar Investments, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2003-04-07",
+  "effective_date": "2003-04-07",
+  "expiration_date": "2006-04-07",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 120,
+  "governing_law": "New Jersey",
+  "parties": [
+   {
+    "name": "Wireless Links Inc",
+    "role": ""
+   },
+   {
+    "name": "Jaguar Investments, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C184",
+  "title": "Service agreement: VERIZON OWNER TRUST / VERIZON ABS LLC",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2020-01-29",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "VERIZON OWNER TRUST",
+    "role": ""
+   },
+   {
+    "name": "VERIZON ABS LLC",
+    "role": ""
+   },
+   {
+    "name": "Cellco Partnership d/b/a Verizon Wireless",
+    "role": ""
+   }
+  ],
+  "source_file": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement.pdf"
+ },
+ {
+  "contract_id": "C185",
+  "title": "Hosting agreement: VITALIBIS INC / VOTOCAST, Inc.",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "2018-03-14",
+  "effective_date": "2018-03-14",
+  "expiration_date": "2019-03-14",
+  "perpetual": 0,
+  "renewal_term": "successive 1 year",
+  "notice_days": 180,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "VITALIBIS INC",
+    "role": "Licensee"
+   },
+   {
+    "name": "VOTOCAST, Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "VitalibisInc_20180316_8-K_EX-10.2_11100168_EX-10.2_Hosting Agreement.pdf"
+ },
+ {
+  "contract_id": "C186",
+  "title": "Hosting agreement: eGain Communications Corporation / Eliance Corporation",
+  "type": "Hosting",
+  "kind": "Services",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "successine 1 year",
+  "notice_days": 30,
+  "governing_law": "California",
+  "parties": [
+   {
+    "name": "eGain Communications Corporation",
+    "role": ""
+   },
+   {
+    "name": "Eliance Corporation",
+    "role": "Customer"
+   }
+  ],
+  "source_file": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C187",
+  "title": "Maintenance agreement: Wells Fargo Bank on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust / UBS AG",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "2006-04-27",
+  "effective_date": "2006-04-01",
+  "expiration_date": "2009-04-01",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "Wells Fargo Bank on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust",
+    "role": ""
+   },
+   {
+    "name": "UBS AG",
+    "role": ""
+   }
+  ],
+  "source_file": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.PDF"
+ },
+ {
+  "contract_id": "C188",
+  "title": "Reseller agreement: Touchstar Software Corporation / Worldwide Strategies",
+  "type": "Reseller",
+  "kind": "Goods",
+  "agreement_date": "",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "Colorado",
+  "parties": [
+   {
+    "name": "Touchstar Software Corporation",
+    "role": ""
+   },
+   {
+    "name": "Worldwide Strategies",
+    "role": "Reseller"
+   }
+  ],
+  "source_file": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C189",
+  "title": "Service agreement: WPP 2005 LIMITED / JOHN ROGERS",
+  "type": "Service",
+  "kind": "Services",
+  "agreement_date": "2019-10-01",
+  "effective_date": "2020-01-27",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "England",
+  "parties": [
+   {
+    "name": "WPP 2005 LIMITED",
+    "role": "Company"
+   },
+   {
+    "name": "JOHN ROGERS",
+    "role": ""
+   }
+  ],
+  "source_file": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C190",
+  "title": "Distributor agreement: WATER NOW, INC. / Hydraspin USA, Inc.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2019-11-12",
+  "effective_date": "2019-11-12",
+  "expiration_date": "2024-11-12",
+  "perpetual": 0,
+  "renewal_term": "successive 5 year",
+  "notice_days": 120,
+  "governing_law": "Texas",
+  "parties": [
+   {
+    "name": "WATER NOW, INC.",
+    "role": ""
+   },
+   {
+    "name": "Hydraspin USA, Inc.",
+    "role": ""
+   },
+   {
+    "name": "BESTEV MANAGEMENT, LLC",
+    "role": "Distributor"
+   },
+   {
+    "name": "Hydraspin and Distributor",
+    "role": ""
+   }
+  ],
+  "source_file": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C191",
+  "title": "Supply agreement: ExxonMobil Chemical Company / West Pharmaceutical Services, Inc.",
+  "type": "Supply",
+  "kind": "Goods",
+  "agreement_date": "2020-01-10",
+  "effective_date": "2019-01-01",
+  "expiration_date": "2023-12-31",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "ExxonMobil Chemical Company",
+    "role": "Seller"
+   },
+   {
+    "name": "West Pharmaceutical Services, Inc.",
+    "role": "Buyer"
+   }
+  ],
+  "source_file": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement.pdf"
+ },
+ {
+  "contract_id": "C192",
+  "title": "Maintenance agreement: Sagebrush / Sagebrush partners",
+  "type": "Maintenance",
+  "kind": "Services",
+  "agreement_date": "1990-12-01",
+  "effective_date": "",
+  "expiration_date": "",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "",
+  "parties": [
+   {
+    "name": "Sagebrush",
+    "role": ""
+   },
+   {
+    "name": "Sagebrush partners",
+    "role": ""
+   },
+   {
+    "name": "ToyoWest Management Inc.",
+    "role": ""
+   }
+  ],
+  "source_file": "ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT.PDF"
+ },
+ {
+  "contract_id": "C193",
+  "title": "Distributor agreement: ZOGENIX, INC. / Nippon Shinyaku Company, Ltd.",
+  "type": "Distributor",
+  "kind": "Goods",
+  "agreement_date": "2019-03-18",
+  "effective_date": "2019-03-18",
+  "expiration_date": "2045-09-01",
+  "perpetual": 0,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "New York",
+  "parties": [
+   {
+    "name": "ZOGENIX, INC.",
+    "role": ""
+   },
+   {
+    "name": "Nippon Shinyaku Company, Ltd.",
+    "role": "Distributor"
+   }
+  ],
+  "source_file": "ZogenixInc_20190509_10-Q_EX-10.2_11663313_EX-10.2_Distributor Agreement.pdf"
+ },
+ {
+  "contract_id": "C194",
+  "title": "Transportation agreement: ZTO Express Co., Ltd. / Tonglu Tongze Logistics Ltd.",
+  "type": "Transportation",
+  "kind": "Services",
+  "agreement_date": "2014-12-22",
+  "effective_date": "2014-12-22",
+  "expiration_date": "",
+  "perpetual": 1,
+  "renewal_term": "",
+  "notice_days": null,
+  "governing_law": "People's Republic of China",
+  "parties": [
+   {
+    "name": "ZTO Express Co., Ltd.",
+    "role": ""
+   },
+   {
+    "name": "Tonglu Tongze Logistics Ltd.",
+    "role": ""
+   }
+  ],
+  "source_file": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.pdf"
+ }
+]

@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.venv/
+.pytest_cache/
+data/raw/
+data/contracts/
+data/index/
+data/*.sqlite
+eval/cache/
+results/*_partial.*
