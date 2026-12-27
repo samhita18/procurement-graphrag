@@ -28,5 +28,5 @@ jobs:
           python-version: "3.12"
           cache: pip
       # the tests use a fake embedder and model, so torch and API keys are not needed
-      - run: pip install numpy neo4j python-dotenv groq pytest
+      - run: pip install numpy neo4j python-dotenv groq pinecone pytest
       - run: python -m pytest -q
