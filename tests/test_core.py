@@ -199,6 +199,18 @@ def test_no_evidence_means_no_model_call(searcher):
     assert vector("?", Model(), searcher).abstained
 
 
+def test_a_shortened_quote_needs_every_piece_in_order():
+    chunks = [{"contract_id": "C001", "text": "NETGEAR, at its expense, agrees to maintain insurance coverage. The limit is 180 days."},
+              {"contract_id": "C001", "text": "Either party may end this agreement."}]
+    real = lambda text: quote_is_real({"contract_id": "C001", "text": text}, chunks)  # noqa: E731
+    assert real("NETGEAR ... agrees to maintain insurance coverage")
+    assert real("agrees to maintain\u2026 The limit is 180 days")
+    assert not real("agrees to maintain ... the limit is 90 days"), "a changed number is not a quote"
+    assert not real("the limit is 180 days ... agrees to maintain insurance"), "wrong order"
+    assert not real("agrees to maintain insurance ... either party may end"), "pieces from two passages"
+    assert not real("...") and not real("at ... its")
+
+
 def test_quotes_must_come_from_the_right_contract():
     chunks = [{"contract_id": "C001", "text": "Supplier shall  maintain\ninsurance."}]
     assert quote_is_real({"contract_id": "C001", "text": "supplier shall maintain insurance"}, chunks)

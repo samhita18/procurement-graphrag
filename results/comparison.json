@@ -1,0 +1,3108 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "vector_index": "local",
+ "questions": 30,
+ "summary": {
+  "sql": {
+   "facts": {
+    "n": 10,
+    "correct": 9,
+    "wrong": 1,
+    "abstained": 0,
+    "errors": 0,
+    "mean_f1": 0.98
+   },
+   "text": {
+    "n": 10,
+    "correct": 0,
+    "wrong": 0,
+    "abstained": 10,
+    "errors": 0,
+    "mean_f1": 0.0
+   },
+   "both": {
+    "n": 10,
+    "correct": 0,
+    "wrong": 0,
+    "abstained": 10,
+    "errors": 0,
+    "mean_f1": 0.0
+   },
+   "all": {
+    "n": 30,
+    "correct": 9,
+    "wrong": 1,
+    "abstained": 20,
+    "errors": 0,
+    "mean_f1": 0.327
+   }
+  },
+  "graph": {
+   "facts": {
+    "n": 10,
+    "correct": 9,
+    "wrong": 1,
+    "abstained": 0,
+    "errors": 0,
+    "mean_f1": 0.98
+   },
+   "text": {
+    "n": 10,
+    "correct": 0,
+    "wrong": 0,
+    "abstained": 10,
+    "errors": 0,
+    "mean_f1": 0.0
+   },
+   "both": {
+    "n": 10,
+    "correct": 0,
+    "wrong": 2,
+    "abstained": 8,
+    "errors": 0,
+    "mean_f1": 0.09
+   },
+   "all": {
+    "n": 30,
+    "correct": 9,
+    "wrong": 3,
+    "abstained": 18,
+    "errors": 0,
+    "mean_f1": 0.357
+   }
+  },
+  "vector": {
+   "facts": {
+    "n": 10,
+    "correct": 0,
+    "wrong": 7,
+    "abstained": 3,
+    "errors": 0,
+    "mean_f1": 0.227
+   },
+   "text": {
+    "n": 10,
+    "correct": 7,
+    "wrong": 2,
+    "abstained": 1,
+    "errors": 0,
+    "mean_f1": 0.7
+   },
+   "both": {
+    "n": 10,
+    "correct": 2,
+    "wrong": 2,
+    "abstained": 6,
+    "errors": 0,
+    "mean_f1": 0.2
+   },
+   "all": {
+    "n": 30,
+    "correct": 9,
+    "wrong": 11,
+    "abstained": 10,
+    "errors": 0,
+    "mean_f1": 0.376
+   }
+  },
+  "hybrid": {
+   "facts": {
+    "n": 10,
+    "correct": 9,
+    "wrong": 1,
+    "abstained": 0,
+    "errors": 0,
+    "mean_f1": 0.98
+   },
+   "text": {
+    "n": 10,
+    "correct": 6,
+    "wrong": 4,
+    "abstained": 0,
+    "errors": 0,
+    "mean_f1": 0.6
+   },
+   "both": {
+    "n": 10,
+    "correct": 2,
+    "wrong": 4,
+    "abstained": 4,
+    "errors": 0,
+    "mean_f1": 0.2
+   },
+   "all": {
+    "n": 30,
+    "correct": 17,
+    "wrong": 9,
+    "abstained": 4,
+    "errors": 0,
+    "mean_f1": 0.593
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 2,
+   "answer": "2",
+   "contract_ids": null,
+   "number": 2,
+   "yes_no": null,
+   "query": "SELECT COUNT(*) AS n FROM contracts WHERE type = 'Distributor' AND governing_law LIKE '%New York%' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 2,
+   "answer": "2",
+   "contract_ids": null,
+   "number": 2,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType {name:'Distributor'}) MATCH (c)-[:GOVERNED_BY]->(j:Jurisdiction) WHERE toLower(j.name) CONTAINS toLower('New York') RETURN count(c) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": 2,
+   "answer": "Only one distributor agreement is governed by New York law.",
+   "contract_ids": null,
+   "number": 1,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C161-0066",
+    "C014-0125",
+    "C024-0072",
+    "C136-0003",
+    "C002-0020",
+    "C086-0043",
+    "C109-0042",
+    "C076-0025"
+   ]
+  },
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 2,
+   "answer": "2",
+   "contract_ids": null,
+   "number": 2,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType {name:'Distributor'}), (c)-[:GOVERNED_BY]->(j:Jurisdiction {name:'New York'}) RETURN count(c) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C027",
+    "C101",
+    "C137"
+   ],
+   "answer": "3 contracts found.",
+   "contract_ids": [
+    "C027",
+    "C101",
+    "C137"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT c.contract_id, c.title FROM contracts c JOIN contract_parties cp ON c.contract_id=cp.contract_id JOIN companies co ON cp.company_id=co.company_id WHERE LOWER(co.name) LIKE '%international business machines corporation%' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C027",
+    "C101",
+    "C137"
+   ],
+   "answer": "3 contracts found.",
+   "contract_ids": [
+    "C027",
+    "C101",
+    "C137"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company) WHERE toLower(c.name) CONTAINS toLower('International Business Machines Corporation') MATCH (c)-[:PARTY_TO]->(co:Contract) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.8,
+   "outcome": "wrong",
+   "gold": [
+    "C027",
+    "C101",
+    "C137"
+   ],
+   "answer": "International Business Machines Corporation is a party to contracts C101 (Outsourcing agreement) and C137 (Hosting agreement).",
+   "contract_ids": [
+    "C101",
+    "C137"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C101",
+     "text": "International Business Machines Corporation (\"IBM\") and Manufacture's Services Western U.S. Operations, Incorporated (\"MSL\")"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C101-0100",
+    "C101-0003",
+    "C137-0040",
+    "C101-0347",
+    "C101-0233",
+    "C101-0059",
+    "C101-0109",
+    "C101-0349"
+   ]
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C027",
+    "C101",
+    "C137"
+   ],
+   "answer": "3 contracts found.",
+   "contract_ids": [
+    "C027",
+    "C101",
+    "C137"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company) WHERE toLower(c.name) CONTAINS toLower('International Business Machines Corporation') MATCH (c)-[:PARTY_TO]->(co:Contract) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C118"
+   ],
+   "answer": "1 contracts found.",
+   "contract_ids": [
+    "C118"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT contract_id, title FROM contracts WHERE kind='Services' AND expiration_date LIKE '2005-%' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C118"
+   ],
+   "answer": "1 contracts found.",
+   "contract_ids": [
+    "C118"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType) WHERE t.kind = 'Services' AND c.expiration_date STARTS WITH '2005-' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C118"
+   ],
+   "answer": "No contracts with service expiration in 2005 are identified in the provided evidence.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C161-0105",
+    "C117-0151",
+    "C161-0104",
+    "C182-0063",
+    "C149-0025",
+    "C137-0144",
+    "C170-0066",
+    "C173-0002"
+   ]
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C118"
+   ],
+   "answer": "1 contracts found.",
+   "contract_ids": [
+    "C118"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType) WHERE t.kind = 'Services' AND c.expiration_date IS NOT NULL AND c.expiration_date STARTS WITH '2005-' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 28,
+   "answer": "28",
+   "contract_ids": null,
+   "number": 28,
+   "yes_no": null,
+   "query": "SELECT COUNT(*) AS n FROM contracts WHERE notice_days > 60 LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 28,
+   "answer": "28",
+   "contract_ids": null,
+   "number": 28,
+   "yes_no": null,
+   "query": "MATCH (c:Contract) WHERE c.notice_days IS NOT NULL AND toInteger(c.notice_days) > 60 RETURN count(*) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": 28,
+   "answer": "One contract requires more than 60 days' notice to stop renewal.",
+   "contract_ids": [
+    "C185"
+   ],
+   "number": 1,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C185",
+     "text": "written notice of termination at least one hundred eighty (180) days prior to the expiration of the Initial Term or the then-current Renewal Term"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C149-0025",
+    "C039-0065",
+    "C144-0032",
+    "C038-0013",
+    "C056-0017",
+    "C056-0008",
+    "C042-0041",
+    "C185-0032"
+   ]
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 28,
+   "answer": "28",
+   "contract_ids": null,
+   "number": 28,
+   "yes_no": null,
+   "query": "MATCH (c:Contract) WHERE c.notice_days IS NOT NULL AND toInteger(c.notice_days) > 60 RETURN count(c) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 21,
+   "answer": "21",
+   "contract_ids": null,
+   "number": 21,
+   "yes_no": null,
+   "query": "SELECT COUNT(*) AS n FROM contracts WHERE type IN ('Supply','Manufacturing') AND agreement_date IS NOT NULL AND agreement_date >= '2015-01-01' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 21,
+   "answer": "21",
+   "contract_ids": null,
+   "number": 21,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType) WHERE t.name IN ['Supply','Manufacturing'] AND c.agreement_date IS NOT NULL AND c.agreement_date >= '2015-01-01' RETURN count(c) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": 21,
+   "answer": "The evidence does not provide signing dates for the listed agreements, so the number cannot be determined.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C176-0229",
+    "C004-0003",
+    "C140-0006",
+    "C176-0245",
+    "C176-0244",
+    "C068-0000",
+    "C176-0004",
+    "C191-0015"
+   ]
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 21,
+   "answer": "21",
+   "contract_ids": null,
+   "number": 21,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType) WHERE t.name IN ['Supply','Manufacturing'] AND c.agreement_date IS NOT NULL AND c.agreement_date >= '2015-01-01' RETURN count(c) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C027",
+    "C085"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C027",
+    "C085"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT contract_id, title FROM contracts WHERE type = 'Hosting' AND perpetual = 1 LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C027",
+    "C085"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C027",
+    "C085"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType {name:'Hosting'}) WHERE c.perpetual = 1 RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": [
+    "C027",
+    "C085"
+   ],
+   "answer": "The Hosting agreement C028 renews automatically for successive one‑year periods and has no fixed end date by design.",
+   "contract_ids": [
+    "C028"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C028",
+     "text": "This Agreement shall renew automatically thereafter for successive one year periods until terminated pursuant to Section 12"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C022-0036",
+    "C008-0008",
+    "C022-0016",
+    "C042-0041",
+    "C137-0014",
+    "C022-0017",
+    "C028-0030",
+    "C022-0018"
+   ]
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C027",
+    "C085"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C027",
+    "C085"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract)-[:OF_TYPE]->(ct:ContractType) WHERE ct.name = 'Hosting' AND co.perpetual = 1 RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C161",
+    "C162"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT c.contract_id, c.title FROM contracts c JOIN contract_parties cp1 ON c.contract_id=cp1.contract_id JOIN contract_parties cp2 ON c.contract_id=cp2.contract_id JOIN companies co1 ON cp1.company_id=co1.company_id JOIN companies co2 ON cp2.company_id=co2.company_id WHERE LOWER(co1.name) LIKE '%scansource%' AND LOWER(co2.name) LIKE '%cisco%' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C161",
+    "C162"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c1:Company) WHERE toLower(c1.name) CONTAINS toLower('ScanSource') MATCH (c2:Company) WHERE toLower(c2.name) CONTAINS toLower('Cisco') MATCH (c1)-[:PARTY_TO]->(contract:Contract)<-[:PARTY_TO]-(c2) RETURN contract.contract_id AS contract_id, contract.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.667,
+   "outcome": "wrong",
+   "gold": [
+    "C161",
+    "C162"
+   ],
+   "answer": "The Distributor agreement C161 between ScanSource, Inc. and Cisco Systems, Inc. involves both parties.",
+   "contract_ids": [
+    "C161"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C161-0093",
+    "C161-0107",
+    "C161-0020",
+    "C161-0099",
+    "C161-0098",
+    "C161-0104",
+    "C161-0000",
+    "C161-0092"
+   ]
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C161",
+    "C162"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c1:Company) WHERE toLower(c1.name) CONTAINS 'scansource' MATCH (c2:Company) WHERE toLower(c2.name) CONTAINS 'cisco' MATCH (c1)-[:PARTY_TO]->(ctr:Contract)<-[:PARTY_TO]-(c2) RETURN ctr.contract_id AS contract_id, ctr.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.8,
+   "outcome": "wrong",
+   "gold": [
+    "C160",
+    "C161",
+    "C162"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT c.contract_id, c.title FROM contracts c JOIN contract_parties cp ON c.contract_id=cp.contract_id JOIN companies co ON cp.company_id=co.company_id WHERE LOWER(co.name) LIKE '%cisco systems, inc.%' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.8,
+   "outcome": "wrong",
+   "gold": [
+    "C160",
+    "C161",
+    "C162"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company) WHERE toLower(c.name) CONTAINS toLower('Cisco Systems, Inc.') MATCH (c)-[:PARTY_TO]->(co:Contract) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.8,
+   "outcome": "wrong",
+   "gold": [
+    "C160",
+    "C161",
+    "C162"
+   ],
+   "answer": "The business partner ScanSource, Inc. is a party to the Distributor agreements C161 and C162, both of which also involve Cisco Systems, Inc.",
+   "contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C161-0070",
+    "C161-0010",
+    "C162-0007",
+    "C162-0010",
+    "C161-0003",
+    "C141-0085",
+    "C138-0070",
+    "C073-0022"
+   ]
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.8,
+   "outcome": "wrong",
+   "gold": [
+    "C160",
+    "C161",
+    "C162"
+   ],
+   "answer": "2 contracts found.",
+   "contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company) WHERE toLower(c.name) CONTAINS toLower('Cisco Systems, Inc.') MATCH (c)-[:PARTY_TO]->(co:Contract) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 34,
+   "answer": "34",
+   "contract_ids": null,
+   "number": 34,
+   "yes_no": null,
+   "query": "SELECT COUNT(*) AS n FROM (SELECT company_id FROM contract_parties GROUP BY company_id HAVING COUNT(DISTINCT contract_id) > 1) sub LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 34,
+   "answer": "34",
+   "contract_ids": null,
+   "number": 34,
+   "yes_no": null,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract) WITH c, count(DISTINCT co) AS cnt WHERE cnt > 1 RETURN count(c) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": 34,
+   "answer": "No company is a party to more than one distinct contract in the provided evidence.",
+   "contract_ids": null,
+   "number": 0,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C141-0085",
+    "C141-0006",
+    "C138-0070",
+    "C189-0060",
+    "C085-0054",
+    "C086-0046",
+    "C177-0094",
+    "C138-0071"
+   ]
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": 34,
+   "answer": "34",
+   "contract_ids": null,
+   "number": 34,
+   "yes_no": null,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract) WITH c, count(DISTINCT co) AS cnt WHERE cnt > 1 RETURN count(c) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "sql",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C005",
+    "C006",
+    "C031",
+    "C092",
+    "C154",
+    "C164",
+    "C179",
+    "C185"
+   ],
+   "answer": "8 contracts found.",
+   "contract_ids": [
+    "C005",
+    "C006",
+    "C031",
+    "C092",
+    "C154",
+    "C164",
+    "C179",
+    "C185"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT contract_id, title FROM contracts WHERE governing_law LIKE '%California%' AND expiration_date IS NOT NULL AND expiration_date > '2010-01-01' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "graph",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C005",
+    "C006",
+    "C031",
+    "C092",
+    "C154",
+    "C164",
+    "C179",
+    "C185"
+   ],
+   "answer": "8 contracts found.",
+   "contract_ids": [
+    "C005",
+    "C006",
+    "C031",
+    "C092",
+    "C154",
+    "C164",
+    "C179",
+    "C185"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:GOVERNED_BY]->(j:Jurisdiction) WHERE toLower(j.name) CONTAINS toLower('California') AND c.expiration_date IS NOT NULL AND c.expiration_date > '2010-01-01' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C005",
+    "C006",
+    "C031",
+    "C092",
+    "C154",
+    "C164",
+    "C179",
+    "C185"
+   ],
+   "answer": "The provided excerpts do not include any expiration dates, so it cannot be determined which California‑governed contracts expire after 2010‑01‑01.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C179",
+     "text": "This Supply Agreement shall be governed by, and construed and enforced in accordance with, the laws of the State of California"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C179-0124",
+    "C164-0112",
+    "C121-0042",
+    "C003-0032",
+    "C042-0055",
+    "C154-0041",
+    "C185-0041",
+    "C039-0079"
+   ]
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C005",
+    "C006",
+    "C031",
+    "C092",
+    "C154",
+    "C164",
+    "C179",
+    "C185"
+   ],
+   "answer": "8 contracts found.",
+   "contract_ids": [
+    "C005",
+    "C006",
+    "C031",
+    "C092",
+    "C154",
+    "C164",
+    "C179",
+    "C185"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:GOVERNED_BY]->(j:Jurisdiction {name: 'California'}) WHERE c.expiration_date IS NOT NULL AND date(c.expiration_date) > date('2010-01-01') RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. The database does not store contract clause details such as rights upon sale or change of control",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. The stored fields do not contain clause details about rights on sale or change of control",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the agreement provides that a party may not unreasonably withhold consent to a transfer, including a sale or change of control, and requires consent for such transfers.",
+   "contract_ids": [
+    "C085"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C085-0060",
+    "C085-0059",
+    "C085-0012",
+    "C085-0081",
+    "C085-0016",
+    "C085-0037",
+    "C085-0052",
+    "C085-0061"
+   ]
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the agreement provides that a party may not unreasonably withhold consent to a transfer, assignment or sublicense, which includes changes of control or sale of the other party.",
+   "contract_ids": [
+    "C085"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "MATCH (c:Company) WHERE toLower(c.name) CONTAINS toLower('INKTOMI CORPORATION') WITH c MATCH (c2:Company) WHERE toLower(c2.name) CONTAINS toLower('MICROSOFT CORPORATION') WITH c,c2 MATCH (c)-[:PARTY_TO]->(ctr:Contract)<-[:PARTY_TO]-(c2) WHERE (ctr)-[:OF_TYPE]->(:ContractType {name:'Hosting'}) RETURN ctr.contract_id AS contract_id, ctr.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C085-0060",
+    "C085-0008",
+    "C085-0059",
+    "C085-0054",
+    "C085-0020",
+    "C085-0081",
+    "C085-0007",
+    "C085-0015"
+   ]
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. The database does not store contract wording about damages or termination fees.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Contract wording details like damages or termination fees are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The agreement does not specify any fixed damages or a termination fee; it only provides that the Servicer is paid all fees and reimbursable expenses accrued to the termination date.",
+   "contract_ids": [
+    "C043"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C043",
+     "text": "the Servicer shall be entitled to be paid all fees and reimbursable expenses, including any reasonable out-of-pocket attorneys' fees, accruing to it to the date of such termination"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C043-0018",
+    "C043-0016",
+    "C043-0017",
+    "C043-0013",
+    "C043-0000",
+    "C043-0020",
+    "C043-0007",
+    "C043-0015"
+   ]
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The agreement does not specify a fixed damage amount or a termination fee; it only provides that the Servicer is paid all accrued fees and reimbursable expenses upon termination.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (c1:Company)-[:PARTY_TO]->(co:Contract)<-[:PARTY_TO]-(c2:Company) WHERE toLower(c1.name) CONTAINS toLower('CURO RECEIVABLES FINANCE II, LLC') AND toLower(c2.name) CONTAINS toLower('CURO MANAGEMENT, LLC') RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C043",
+     "text": "Promptly upon the effective date of termination ... the Servicer shall be entitled to be paid all fees and reimbursable expenses ... accruing to it to the date of such termination"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C043-0017",
+    "C043-0043",
+    "C043-0018",
+    "C043-0036",
+    "C043-0007",
+    "C043-0020",
+    "C043-0016",
+    "C043-0008"
+   ]
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Exclusivity clauses are not stored in the database",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Exclusivity clauses are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the agreement obligates the Distributor to purchase products only from the Company, creating an exclusive dealing obligation.",
+   "contract_ids": [
+    "C099"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C099",
+     "text": "The Distributor shall not order or purchase Products from any source other than the Company."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C099-0011",
+    "C099-0012",
+    "C099-0031",
+    "C099-0003",
+    "C099-0010",
+    "C099-0000",
+    "C099-0040",
+    "C099-0030"
+   ]
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": true,
+   "answer": "The agreement does not contain any provision requiring either party to deal exclusively with the other.",
+   "contract_ids": [
+    "C099"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (c1:Company)-[r1:PARTY_TO]->(ct:Contract)<-[r2:PARTY_TO]-(c2:Company) WHERE toLower(c1.name) CONTAINS toLower('Electric City Corp.') AND toLower(c2.name) CONTAINS toLower('Electric City of Illinois LLC') WITH ct MATCH (ct)-[:OF_TYPE]->(t:ContractType) WHERE t.name = 'Distributor' RETURN ct.contract_id AS contract_id, ct.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C099",
+     "text": "the Company may, at its option ... repurchase any Products in the possession of the Distributor"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C099-0032",
+    "C099-0044",
+    "C099-0025",
+    "C099-0031",
+    "C099-0043",
+    "C099-0033",
+    "C099-0030",
+    "C099-0028"
+   ]
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Insurance requirements are not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Insurance requirement is not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The provided excerpt of the Salesforce reseller agreement does not contain any clause requiring a party to carry insurance.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C159",
+     "text": "Reseller must ensure that Sub-Reseller complies with the terms of the Agreement..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C159-0002",
+    "C159-0003",
+    "C062-0094",
+    "C159-0000",
+    "C062-0093",
+    "C188-0036",
+    "C062-0110",
+    "C036-0013"
+   ]
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The agreement does not contain any clause requiring a party to carry insurance.",
+   "contract_ids": [
+    "C159"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract)-[:OF_TYPE]->(ct:ContractType) WHERE toLower(c.name) CONTAINS 'salesforce.com, inc.' AND EXISTS{ MATCH (c2:Company)-[:PARTY_TO]->(co) WHERE toLower(c2.name) CONTAINS 'salesforce.org' } AND ct.name = 'Reseller' RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C159-0002",
+    "C159-0001",
+    "C159-0000",
+    "C159-0003"
+   ]
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Audit rights are not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Audit rights are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the agreement grants audit rights allowing a party to access the other party’s facilities, systems, and records.",
+   "contract_ids": [
+    "C062"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C062",
+     "text": "Ehave Right to Audit CHT will provide Ehave and its representatives, auditors and inspectors ... reasonable access, during business hours, to all facilities, systems and assets used by CHT, to CHT personnel and subcontractors and to all relevant CHT books and records"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C062-0059",
+    "C062-0057",
+    "C062-0005",
+    "C062-0055",
+    "C062-0056",
+    "C062-0058",
+    "C062-0085",
+    "C062-0042"
+   ]
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the agreement grants audit rights allowing a party to access the other’s facilities, systems, and records for audits.",
+   "contract_ids": [
+    "C062"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "MATCH (c1:Company)-[:PARTY_TO]->(co:Contract)<-[:PARTY_TO]-(c2:Company) WHERE toLower(c1.name) CONTAINS toLower('EHAVE, INC.') AND toLower(c2.name) CONTAINS toLower('COMPANION HEALTHCARE TECHNOLOGIES CORP') AND (co)-[:OF_TYPE]->(:ContractType {name:'Reseller'}) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C062-0056",
+    "C062-0058",
+    "C062-0055",
+    "C062-0059",
+    "C062-0057",
+    "C062-0005",
+    "C062-0086",
+    "C062-0085"
+   ]
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. The database does not store contract terms such as minimum order or purchase amounts.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. The required information about minimum order or purchase amount is not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": false,
+   "answer": "Yes, the agreement includes a minimum purchase amount of 3,300 pictures per 30‑day period and a threshold of 50,000 photos per year.",
+   "contract_ids": [
+    "C080"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C080",
+     "text": "or (2) a minimum of 3,300 pictures to be edited for each 30 day period for a total of 90 days at USD1.50 per finished digital photo"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C080-0001",
+    "C080-0000",
+    "C080-0002",
+    "C080-0004",
+    "C080-0008",
+    "C080-0005",
+    "C080-0010",
+    "C080-0003"
+   ]
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": false,
+   "answer": "Yes, the agreement includes a minimum purchase amount of at least 3,300 pictures per 30‑day period (or a guaranteed USD5,000 payment).",
+   "contract_ids": [
+    "C080"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "MATCH (c1:Company)-[r:PARTY_TO]->(c:Contract)<-[:PARTY_TO]-(c2:Company), (c)-[:OF_TYPE]->(t:ContractType) WHERE toLower(c1.name) CONTAINS toLower('DGT Corp') AND toLower(c2.name) CONTAINS toLower('Dolphin Industries Limited') AND t.name = 'Outsourcing' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C080",
+     "text": "Dolphin the greater of: (1) USD5,000 for each 30 day period ... or (2) a minimum of 3,300 pictures to be edited for each 30 day period ..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C080-0001",
+    "C080-0002",
+    "C080-0004",
+    "C080-0009",
+    "C080-0000",
+    "C080-0008",
+    "C080-0012",
+    "C080-0005"
+   ]
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Liability limits are not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Liability limits are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the agreement limits liability to the lesser of the amount paid in the prior six months or $500,000.",
+   "contract_ids": [
+    "C081"
+   ],
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C081",
+     "text": "DEVELOPER'S MAXIMUM LIABILITY HEREUNDER IS EXPRESSLY LIMITED TO THE LESSER OF: THE AMOUNT PAID UNDER THIS AGREEMENT BY DISTRIBUTOR TO DEVELOPER WITHIN THE SIX (6) MONTH PERIOD ... OR FIVE HUNDRED THOUSAND DOLLARS ($5OO,000)."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C081-0030",
+    "C081-0014",
+    "C081-0016",
+    "C081-0022",
+    "C081-0017",
+    "C081-0027",
+    "C081-0029",
+    "C081-0042"
+   ]
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": true,
+   "answer": "No contracts match those facts.",
+   "contract_ids": [],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company) WHERE toLower(c.name) CONTAINS toLower('IMRS OPERATIONS INC.') WITH collect(c) AS comps MATCH (c2:Company) WHERE toLower(c2.name) CONTAINS toLower('Delteq Pte Ltd') WITH comps + c2 AS allComps UNWIND allComps AS comp MATCH (comp)-[:PARTY_TO {role:'*'}]->(ctr:Contract)-[:OF_TYPE]->(ct:ContractType) WHERE ct.name='Distributor' RETURN ctr.contract_id AS contract_id, ctr.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Liability limits are not stored in the database",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Liability limits are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The agreement limits SAP Africa’s liability to the aggregate license fees paid and excludes liability for consequential loss except for wilful acts, so it does not leave liabilities without limit.",
+   "contract_ids": [
+    "C167"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C167",
+     "text": "AFRICA'S liability ... shall be limited to the aggregate of all License Fees paid ..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C167-0110",
+    "C167-0034",
+    "C167-0079",
+    "C167-0061",
+    "C167-0035",
+    "C167-0085",
+    "C167-0078",
+    "C167-0051"
+   ]
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": false,
+   "answer": "No, the agreement caps SAP AFRICA's liability to the aggregate of license fees and excludes many types of loss, so no liability is left without limit.",
+   "contract_ids": [
+    "C167"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract)<-[:PARTY_TO]-(c2:Company) WHERE toLower(c.name) CONTAINS toLower('SYSTEMS APPLICATIONS PRODUCTS (AFRICA) (PTY) LIMITED') AND toLower(c2.name) CONTAINS toLower('TELKOM SOUTH AFRICA LIMITED') RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C167-0062",
+    "C167-0058",
+    "C167-0090",
+    "C167-0061",
+    "C167-0091",
+    "C167-0060",
+    "C167-0068",
+    "C167-0083"
+   ]
+  },
+  {
+   "id": "text-09",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Warranty duration is not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-09",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Warranty duration is not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-09",
+   "kind": "text",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": true,
+   "answer": "The agreement does not specify any duration for a product or service warranty.",
+   "contract_ids": [
+    "C174"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C174",
+     "text": "6) Cremer does not warrant or represent that the Product is effective... Cremer does not warrant or represent that the Product is safe..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C174-0008",
+    "C174-0012",
+    "C174-0005",
+    "C174-0007",
+    "C174-0011",
+    "C174-0003",
+    "C174-0000",
+    "C174-0010"
+   ]
+  },
+  {
+   "id": "text-09",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": true,
+   "answer": "The agreement does not specify a duration for any product or service warranty.",
+   "contract_ids": [
+    "C174"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (c1:Company)-[r:PARTY_TO]->(c:Contract)<-[r2:PARTY_TO]-(c2:Company) WHERE toLower(c1.name) CONTAINS toLower('Cremer Oleo GmbH & Co KG') AND toLower(c2.name) CONTAINS toLower('Ultragenyx Pharmaceutical Inc.') RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C174",
+     "text": "Cremer does not warrant or represent that the Product is effective... Cremer does not warrant or represent that the Product is safe..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C174-0012",
+    "C174-0008",
+    "C174-0011",
+    "C174-0007",
+    "C174-0005",
+    "C174-0006",
+    "C174-0004",
+    "C174-0016"
+   ]
+  },
+  {
+   "id": "text-10",
+   "kind": "text",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Termination reason clause not stored in the database",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-10",
+   "kind": "text",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Clause details not stored in graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-10",
+   "kind": "text",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The agreement does not allow a party to terminate without cause; termination is limited to specified events such as breach, insolvency, or change of control.",
+   "contract_ids": [
+    "C016"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C016",
+     "text": "If, following Location Acceptance of all Cell Sites, Vendor consummates any Change of Control... then AT&T shall have the right..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C016-0049",
+    "C016-0047",
+    "C016-0212",
+    "C016-0151",
+    "C016-0177",
+    "C016-0176",
+    "C016-0134",
+    "C016-0203"
+   ]
+  },
+  {
+   "id": "text-10",
+   "kind": "text",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": false,
+   "answer": "No, the agreement does not allow a party to terminate without cause.",
+   "contract_ids": [
+    "C016"
+   ],
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (c1:Company) WHERE toLower(c1.name) CONTAINS toLower('Commnet Wireless, LLC') MATCH (c2:Company) WHERE toLower(c2.name) CONTAINS toLower('AT&T Mobility LLC') MATCH (c1)-[:PARTY_TO]->(co:Contract)<-[:PARTY_TO]-(c2) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C016",
+     "text": "Termination for Convenience - This Agreement ... may not be terminated by either Party at any time for its own convenience."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C016-0174",
+    "C016-0042",
+    "C016-0050",
+    "C016-0067",
+    "C016-0177",
+    "C016-0041",
+    "C016-0183",
+    "C016-0182"
+   ]
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C086",
+    "C191"
+   ],
+   "answer": "The register cannot answer this. Audit rights are not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C086",
+    "C191"
+   ],
+   "answer": "The register cannot answer this. Audit rights are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C086",
+    "C191"
+   ],
+   "answer": "The evidence does not provide enough information to determine which supply agreements signed in 2020 contain audit rights.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C024-0067",
+    "C193-0075",
+    "C180-0057",
+    "C191-0083",
+    "C191-0014",
+    "C044-0135",
+    "C132-0116",
+    "C075-0006"
+   ]
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C086",
+    "C191"
+   ],
+   "answer": "The supply agreements C086 (HOVIONE INTER AG / INTERSECT ENT, Inc.) and C191 (ExxonMobil Chemical Company / West Pharmaceutical Services, Inc.) each contain provisions granting a party the right to audit the other’s records or facilities.",
+   "contract_ids": [
+    "C086",
+    "C191"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract)-[:OF_TYPE]->(ct:ContractType {name:'Supply'}) WHERE co.agreement_date STARTS WITH '2020-' RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C086",
+     "text": "5.2. Right of Audit. See Quality Agreement."
+    },
+    {
+     "contract_id": "C191",
+     "text": "On request of Buyer, Buyer is allowed to carry out on-site manufacturing and quality audits in manufacturing units where Products are produced."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C075-0006",
+    "C075-0003",
+    "C075-0000",
+    "C086-0011",
+    "C086-0003",
+    "C086-0021",
+    "C191-0014",
+    "C191-0025",
+    "C191-0099"
+   ]
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C165"
+   ],
+   "answer": "The register cannot answer this. The stored fields do not indicate whether a contract allows termination without cause",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.4,
+   "outcome": "wrong",
+   "gold": [
+    "C165"
+   ],
+   "answer": "4 contracts found.",
+   "contract_ids": [
+    "C054",
+    "C063",
+    "C065",
+    "C165"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType) WHERE t.kind='Services' AND c.agreement_date STARTS WITH '2004' AND coalesce(c.notice_days,0)=0 RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C165"
+   ],
+   "answer": "The evidence shows that Service Agreement C001 includes a clause allowing either party to terminate at any time without cause, but the provided text does not indicate the signing year, so it cannot be confirmed that it was signed in 2004.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C001",
+     "text": "Each of the Recipient and the Provider may, in their sole discretion, terminate this Agreement in whole or in part, at any time without cause"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C001-0013",
+    "C054-0084",
+    "C125-0021",
+    "C001-0012",
+    "C001-0015",
+    "C095-0030",
+    "C022-0018",
+    "C125-0022"
+   ]
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": [
+    "C165"
+   ],
+   "answer": "Contract C063 allows a party to terminate at any time without cause by giving 60 days' written notice.",
+   "contract_ids": [
+    "C063"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract)-[:OF_TYPE]->(ct:ContractType) WHERE co.agreement_date STARTS WITH '2004' AND ct.kind = 'Services' RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C063",
+     "text": "may be terminated at any time without the payment of any penalty by the Board ... on 60 days' written notice to the Adviser"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C054-0067",
+    "C054-0054",
+    "C054-0068",
+    "C063-0008",
+    "C063-0009",
+    "C063-0007",
+    "C065-0010",
+    "C065-0009",
+    "C065-0005",
+    "C165-0024",
+    "C165-0026",
+    "C165-0023"
+   ]
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C125"
+   ],
+   "answer": "The register cannot answer this. Liability limits are not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C125"
+   ],
+   "answer": "The register cannot answer this. Liability caps are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C125"
+   ],
+   "answer": "The provided excerpts do not indicate any service agreement that both expires in 2020 and includes a limitation on how much a party may be required to pay if something goes wrong.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C141-0046",
+    "C125-0022",
+    "C001-0013",
+    "C151-0006",
+    "C158-0003",
+    "C012-0013",
+    "C095-0005",
+    "C125-0021"
+   ]
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C125"
+   ],
+   "answer": "No contract can be identified that both expires in 2020 and limits liability for a party if something goes wrong.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType) WHERE t.kind='Services' AND c.expiration_date STARTS WITH '2020' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C001-0019",
+    "C001-0013",
+    "C001-0008",
+    "C005-0010",
+    "C005-0009",
+    "C005-0006",
+    "C006-0010",
+    "C006-0009",
+    "C006-0006",
+    "C125-0007",
+    "C125-0024",
+    "C125-0010",
+    "C143-0005",
+    "C143-0006",
+    "C143-0004"
+   ]
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C193"
+   ],
+   "answer": "The register cannot answer this. The stored fields do not indicate whether a contract can be ended without reason",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.5,
+   "outcome": "wrong",
+   "gold": [
+    "C193"
+   ],
+   "answer": "3 contracts found.",
+   "contract_ids": [
+    "C076",
+    "C160",
+    "C193"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType {name: 'Distributor'})\nWHERE c.agreement_date STARTS WITH '2019' AND (c.notice_days = 0 OR c.notice_days IS NULL)\nRETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": [
+    "C193"
+   ],
+   "answer": "None of the listed distributor agreements signed in 2019 contain a provision allowing a party to end the contract without giving a reason.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C071",
+     "text": "Termination of this agreement for any reason shall not affect any rights or liabilities accrued at the date of termination."
+    },
+    {
+     "contract_id": "C076",
+     "text": "Either Party may terminate this Agreement prior to its expiration upon the occurrence of either of the following: ..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C071-0030",
+    "C076-0021",
+    "C076-0018",
+    "C076-0020",
+    "C163-0040",
+    "C110-0034",
+    "C076-0019",
+    "C059-0002"
+   ]
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": [
+    "C193"
+   ],
+   "answer": "The 2019 distributor agreement C190 permits either party to terminate without giving a reason when the parties mutually determine the arrangement is no longer in their best interests.",
+   "contract_ids": [
+    "C190"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)<-[:PARTY_TO]-(co:Company) WHERE c.agreement_date STARTS WITH '2019' MATCH (c)-[:OF_TYPE]->(t:ContractType) WHERE t.name = 'Distributor' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "C190",
+     "text": "(a) In the event that the Parties mutually determine that the arrangements contemplated by this Agreement are no longer in the best interests of the Parties ... the Parties may"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C076-0021",
+    "C076-0020",
+    "C076-0019",
+    "C160-0008",
+    "C160-0007",
+    "C160-0011",
+    "C190-0040",
+    "C190-0041",
+    "C190-0045",
+    "C193-0172",
+    "C193-0179",
+    "C193-0191"
+   ]
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C115"
+   ],
+   "answer": "The register cannot answer this. Insurance requirements are not stored in the database",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C115"
+   ],
+   "answer": "The register cannot answer this. Insurance requirements are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C115"
+   ],
+   "answer": "Contract C115 requires NETGEAR to maintain insurance coverage.",
+   "contract_ids": [
+    "C115"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C115",
+     "text": "NETGEAR, at its expense, agrees to maintain insurance coverage ... This insurance will include (a) worker's compensation insurance, (b) comprehensive general liability insurance, including coverage for product liability, bodily injury and property damage, and (c) automobile liability insurance."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C115-0042",
+    "C115-0041",
+    "C115-0013",
+    "C115-0032",
+    "C115-0001",
+    "C115-0040",
+    "C115-0030",
+    "C115-0031"
+   ]
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C115"
+   ],
+   "answer": "The Ingram Micro / NETGEAR distributor agreement (C115) requires NETGEAR to maintain insurance coverage.",
+   "contract_ids": [
+    "C115"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C115",
+     "text": "NETGEAR, at its expense, agrees to maintain insurance coverage ... This insurance will include (a) worker's compensation insurance, (b) comprehensive general liability insurance, including coverage for product liability, bodily injury and property damage, and (c) automobile liability insurance."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C115-0042",
+    "C115-0041",
+    "C062-0093",
+    "C161-0065",
+    "C115-0013",
+    "C115-0032",
+    "C140-0029",
+    "C140-0031"
+   ]
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C161"
+   ],
+   "answer": "The register cannot answer this. Minimum order amount not stored in the database",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C161"
+   ],
+   "answer": "The register cannot answer this. The graph does not store minimum order or purchase amount information.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C161"
+   ],
+   "answer": "The provided contract excerpts do not contain any clause that imposes a minimum order or purchase amount on ScanSource, Inc.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C161-0022",
+    "C161-0016",
+    "C161-0020",
+    "C161-0017",
+    "C161-0086",
+    "C161-0079",
+    "C161-0013",
+    "C161-0093"
+   ]
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C161"
+   ],
+   "answer": "The provided excerpts do not contain any clause that imposes a minimum order or purchase amount for ScanSource, Inc. contracts.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C161-0022",
+    "C161-0020",
+    "C161-0016",
+    "C161-0017",
+    "C161-0086",
+    "C161-0079",
+    "C161-0005",
+    "C176-0063"
+   ]
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C112",
+    "C115"
+   ],
+   "answer": "The register cannot answer this. Audit rights are not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C112",
+    "C115"
+   ],
+   "answer": "The register cannot answer this. Audit rights are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C112",
+    "C115"
+   ],
+   "answer": "The provided excerpts do not indicate any distributor agreements that were signed in 1996, so we cannot identify any such agreements that grant audit rights.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C193-0075",
+    "C163-0017",
+    "C112-0050",
+    "C112-0051",
+    "C025-0016",
+    "C161-0043",
+    "C162-0009",
+    "C132-0116"
+   ]
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C112",
+    "C115"
+   ],
+   "answer": "The evidence does not indicate which distributor agreements were signed in 1996, so the question cannot be answered.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType {name:'Distributor'}) WHERE c.agreement_date STARTS WITH '1996' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C112-0050",
+    "C112-0051",
+    "C112-0052",
+    "C114-0005",
+    "C114-0000",
+    "C114-0002",
+    "C115-0032",
+    "C115-0046",
+    "C115-0031"
+   ]
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C101"
+   ],
+   "answer": "The register cannot answer this. Warranty duration is not stored in the available fields",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C101"
+   ],
+   "answer": "The register cannot answer this. Warranty duration is not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "vector",
+   "correct": true,
+   "f1": 1.0,
+   "outcome": "correct",
+   "gold": [
+    "C101"
+   ],
+   "answer": "Contract C101 specifies that MSL will warrant its workmanship and MSL‑procured parts for a period of [*] months, unless otherwise stated in the applicable Product Attachment.",
+   "contract_ids": [
+    "C101"
+   ],
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "C101",
+     "text": "MSL will warrant its workmanship for [*] months unless other stated in the applicable Product Attachment."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "C101-0012",
+    "C101-0224",
+    "C101-0223",
+    "C101-0318",
+    "C101-0030",
+    "C101-0068",
+    "C101-0226",
+    "C101-0331"
+   ]
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": [
+    "C101"
+   ],
+   "answer": "None of the listed contracts specify a duration for a product or service warranty.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company) WHERE toLower(c.name) CONTAINS toLower('International Business Machines Corporation') MATCH (c)-[:PARTY_TO]->(co:Contract) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C027-0013",
+    "C027-0011",
+    "C027-0010",
+    "C101-0222",
+    "C101-0228",
+    "C101-0227",
+    "C137-0017",
+    "C137-0019",
+    "C137-0028"
+   ]
+  },
+  {
+   "id": "both-09",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C137"
+   ],
+   "answer": "The register cannot answer this. Insurance requirements are not stored in the database",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-09",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C137"
+   ],
+   "answer": "The register cannot answer this. Insurance requirements are not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-09",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": [
+    "C137"
+   ],
+   "answer": "No hosting agreements governed by New York law require a party to carry insurance.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C053-0023",
+    "C030-0011",
+    "C008-0021",
+    "C184-0201",
+    "C052-0024",
+    "C014-0125",
+    "C053-0025",
+    "C018-0014"
+   ]
+  },
+  {
+   "id": "both-09",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "wrong",
+   "gold": [
+    "C137"
+   ],
+   "answer": "No contracts match those facts.",
+   "contract_ids": [],
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Contract)-[:OF_TYPE]->(t:ContractType {name:'Hosting'})-[:OF_TYPE]->(:ContractType {kind:'Services'}), (c)-[:GOVERNED_BY]->(j:Jurisdiction {name:'New York'}) RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-10",
+   "kind": "both",
+   "path": "sql",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C020",
+    "C104"
+   ],
+   "answer": "The register cannot answer this. Liability limit information is not stored in the database",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-10",
+   "kind": "both",
+   "path": "graph",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C020",
+    "C104"
+   ],
+   "answer": "The register cannot answer this. Liability limit information is not stored in the graph",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-10",
+   "kind": "both",
+   "path": "vector",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C020",
+    "C104"
+   ],
+   "answer": "The provided excerpts do not contain any clause indicating that liabilities are unlimited under any of the listed New York‑governed supply agreements.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C193-0197",
+    "C180-0119",
+    "C024-0072",
+    "C086-0043",
+    "C020-0220",
+    "C086-0044",
+    "C014-0125",
+    "C024-0073"
+   ]
+  },
+  {
+   "id": "both-10",
+   "kind": "both",
+   "path": "hybrid",
+   "correct": false,
+   "f1": 0.0,
+   "outcome": "abstained",
+   "gold": [
+    "C020",
+    "C104"
+   ],
+   "answer": "The provided excerpts do not indicate any of the listed supply agreements are governed by New York law, nor do they show unlimited liability provisions under New York law.",
+   "contract_ids": null,
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:Company)-[:PARTY_TO]->(co:Contract)-[:OF_TYPE]->(ct:ContractType {name:'Supply'}), (co)-[:GOVERNED_BY]->(j:Jurisdiction {name:'New York'}) RETURN co.contract_id AS contract_id, co.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "C020-0181",
+    "C020-0182",
+    "C020-0212",
+    "C024-0036",
+    "C024-0059",
+    "C024-0058",
+    "C086-0029",
+    "C086-0030",
+    "C086-0028",
+    "C104-0045",
+    "C104-0042",
+    "C104-0044",
+    "C180-0097",
+    "C180-0090",
+    "C180-0098"
+   ]
+  }
+ ]
+}

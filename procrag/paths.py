@@ -8,6 +8,7 @@
 Every path returns the same shape, so they can be scored with the same code.
 """
 import json
+import re
 from dataclasses import asdict, dataclass, field
 
 from .guards import check_cypher, check_sql
@@ -165,9 +166,24 @@ def _answer(question: str, result: Result, llm) -> Result:
 
 
 def quote_is_real(quote: dict, chunks: list[dict]) -> bool:
+    """The words must stand in one passage of the cited contract. Where the model shortened a quote with "...",
+    every piece must be there, in the same order."""
     squash = lambda s: " ".join(str(s).lower().split())  # noqa: E731
-    wanted = squash(quote.get("text") or "")
-    return len(wanted) > 10 and any(c["contract_id"] == quote.get("contract_id") and wanted in squash(c["text"]) for c in chunks)
+    pieces = [p.strip() for p in re.split(r"\.{3,}|\u2026|(?:\. ){2,}\.", squash(quote.get("text") or "")) if p.strip()]
+    if not pieces or max(map(len, pieces)) <= 10:
+        return False
+    for chunk in chunks:
+        if chunk["contract_id"] != quote.get("contract_id"):
+            continue
+        text, at = squash(chunk["text"]), 0
+        for piece in pieces:
+            at = text.find(piece, at)
+            if at < 0:
+                break
+            at += len(piece)
+        else:
+            return True
+    return False
 
 
 def _ids(rows: list[dict]) -> list[str]:
