@@ -66,7 +66,8 @@ class GraphStore:
     def __init__(self, uri=None, user=None, password=None):
         from neo4j import GraphDatabase
         self.driver = GraphDatabase.driver(uri or os.environ["NEO4J_URI"],
-                                           auth=(user or os.getenv("NEO4J_USERNAME") or os.getenv("NEO4J_USER", "neo4j"), password or os.getenv("NEO4J_PASSWORD", "")))
+                                           auth=(user or os.getenv("NEO4J_USERNAME") or os.getenv("NEO4J_USER", "neo4j"), password or os.getenv("NEO4J_PASSWORD", "")),
+                                           notifications_min_severity="OFF")     # hints for query authors, not for users
 
     def close(self):
         self.driver.close()

@@ -116,6 +116,10 @@ def save_index(folder: Path, vectors: np.ndarray, chunks: list[dict]) -> None:
     (folder / "chunks.json").write_text(json.dumps(chunks, ensure_ascii=False), encoding="utf-8")
 
 
+def load_local(folder: Path) -> LocalIndex:
+    return LocalIndex(np.load(folder / "vectors.npy"), json.loads((folder / "chunks.json").read_text(encoding="utf-8")))
+
+
 def load_index(folder: Path):
     chunks = json.loads((folder / "chunks.json").read_text(encoding="utf-8"))
     if os.getenv("PINECONE_API_KEY"):

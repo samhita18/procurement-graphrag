@@ -6,3 +6,5 @@ sentence-transformers>=3.0
 numpy
 pandas
 python-dotenv
+reportlab
+pypdf

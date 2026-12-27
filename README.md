@@ -4,7 +4,17 @@ Buyers ask two kinds of questions about contracts. *"Which New York hosting agre
 
 **Result: no path is best at everything, and none is reliable alone.** The hybrid answers 17 of 30 questions fully right, SQL, graph and vector search 9 each. It wins because it covers both simple kinds. On questions that truly need facts *and* wording, it gets 2 of 10, no better than plain vector search.
 
-It rebuilds, on public data and with new code, the kind of system I worked on as an AI intern.
+The repo has two datasets behind one app:
+
+| | Real supplier contracts | SAP procurement data |
+|---|---|---|
+| What | 194 public contracts, facts and wording labelled by lawyers | 50 vendors, 200 materials, 150 contracts as PDFs, 25,000 purchase orders, a score per contract |
+| Source | real ([CUAD](https://www.atticusprojectai.org/cuad)) | **generated**, no real company is behind it |
+| Good for | measuring whether answers are right | the full graph: delivery performance, spend, who else supplies a material |
+
+It rebuilds, with new code and data, the system I worked on as an AI intern. The company's code and data are not here.
+
+![A vendor's profile and its part of the graph](docs/vendor_graph.png)
 
 ## How it works
 
@@ -66,9 +76,29 @@ Fully right answers, with `gpt-oss-120b` on Groq:
 | Label is debatable, counted as wrong anyway | text-06, text-09 |
 | Needs two hops (partners of Cisco, then *their* contracts); every path stopped after one | facts-08 |
 
-The first two are mistakes in my design, and each has a clear fix: treat an empty result as suspicious and check it again, and pass the facts that were matched along with the text. **I have not applied them**, because I found them on these 30 questions and testing on the same ones would prove nothing. They need new questions.
+The first two are mistakes in my design, and each has a clear fix: treat an empty result as suspicious and check it again, and pass the facts that were matched along with the text. **I have not applied them here**, because I found them on these 30 questions and testing on the same ones would prove nothing. They are built into the SAP side below, with new questions.
 
 **Quotes.** The model gave 34 quotes and 26 passed the check. The first version accepted only 10: it rejected any quote shortened with "...", even when every word was real. I fixed that after the run and rechecked the saved replies. It changes which quotes are shown, not a single score. Of 17 correct answers about wording, 12 have a confirmed quote; the other 5 had words changed or joined from different places.
+
+## The SAP procurement graph
+
+```
+(Vendor)-[:HAS_SAP_RECORD]->(SAPVendor)
+(Vendor)-[:HAS_CONTRACT]->(SupplyContract)-[:COVERS]->(Material)
+(Vendor)-[:FULFILLED]->(PurchaseOrder)-[:FOR_MATERIAL]->(Material)
+                       (PurchaseOrder)-[:UNDER_CONTRACT]->(SupplyContract)
+(RecommendationScore)-[:SCORED_FOR]->(SupplyContract), -[:SCORED_VENDOR]->(Vendor), -[:SCORED_MATERIAL]->(Material)
+```
+
+25,600 nodes and 75,800 relationships in Neo4j, the same facts in SQLite, and 744 passages read back from the 150 PDFs.
+
+- **Rates are worked out from the orders,** never stored, so "delivered on time" is always what the orders say. The contract only holds the *promised* rate.
+- **The wording follows known terms.** Each contract is written from a list of terms (penalty, liability cap, insurance, audit, notice, exclusivity, warranty) in one of three phrasings, so the right answer to every question is known.
+- **The hybrid here has the two fixes** described above: an empty result is checked once more, and the model is told which conditions the query already settled.
+- **26 new questions** (`eval/sap_questions.json`) test it, with the hybrid before and after the fixes side by side.
+- The score is a plain formula over each contract's own orders. No model is trained.
+
+**Not measured yet:** the 26 questions are ready but have not been run on the LLM. Until then, no accuracy is claimed for this side.
 
 ## Run it
 
@@ -79,19 +109,22 @@ pip install -r requirements.txt
 cp .env.example .env              # add your keys
 python scripts/build_data.py      # downloads the contracts (44 MB) and builds the register
 python scripts/load_stores.py     # fills SQLite, Neo4j and the vector index
+python scripts/build_sap.py       # generates the SAP data and PDFs, fills SQLite and Neo4j
 streamlit run app.py
 
-python eval/retrieval.py          # the table above
-python eval/compare.py            # the four paths on 30 questions
+python eval/retrieval.py          # the search table above
+python eval/compare.py            # the four paths on 30 questions, real contracts
+python eval/compare_sap.py        # the same on 26 questions, SAP data
 ```
 
-Tests: `pip install pytest && python -m pytest -q`. They need no keys. CI also starts a real Neo4j and checks that hand-written SQL and Cypher give the same answer as plain Python on all 10 fact questions.
+Tests: `pip install pytest && python -m pytest -q`. They need no keys. CI also starts a real Neo4j, loads both graphs, and checks that hand-written SQL and Cypher give the same answer as plain Python on all 20 fact questions.
 
 ## Limits
 
 - 30 questions show a pattern, not a precise score.
 - The facts come from the dataset's labels. A real system would first have to extract them from the contracts.
-- The contracts are old public filings from many companies, not one buyer's live contracts, and there are no purchase orders.
+- The real contracts are old public filings from many companies, not one buyer's live contracts.
+- The SAP data is generated. Its contracts are short and clearly worded, so expect better answers on it than on real ones.
 - This is a search tool, not legal advice.
 
 ## Data

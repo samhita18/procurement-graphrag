@@ -1,0 +1,377 @@
+[
+ {
+  "id": "facts-01",
+  "kind": "facts",
+  "question": "Which three vendors have the best on-time delivery rate?",
+  "answer_type": "vendors",
+  "gold": [
+   "V008",
+   "V019",
+   "V021"
+  ]
+ },
+ {
+  "id": "facts-02",
+  "kind": "facts",
+  "question": "What is the total value of all purchase orders for Electrical materials, in euros?",
+  "answer_type": "number",
+  "gold": 188596625.95
+ },
+ {
+  "id": "facts-03",
+  "kind": "facts",
+  "question": "Which active contracts end within the next 90 days?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA034",
+   "MSA054",
+   "MSA061",
+   "MSA117",
+   "MSA118",
+   "MSA120",
+   "MSA132",
+   "MSA137",
+   "MSA148"
+  ]
+ },
+ {
+  "id": "facts-04",
+  "kind": "facts",
+  "question": "Which critical materials used at the Hosur plant have no active contract?",
+  "answer_type": "materials",
+  "gold": [
+   "MAT0056",
+   "MAT0066",
+   "MAT0101",
+   "MAT0116",
+   "MAT0142",
+   "MAT0147",
+   "MAT0179",
+   "MAT0192",
+   "MAT0199"
+  ]
+ },
+ {
+  "id": "facts-05",
+  "kind": "facts",
+  "question": "Which vendors have an active contract for a critical material?",
+  "answer_type": "vendors",
+  "gold": [
+   "V003",
+   "V004",
+   "V008",
+   "V012",
+   "V017",
+   "V027",
+   "V029",
+   "V031",
+   "V032",
+   "V033",
+   "V042",
+   "V050"
+  ]
+ },
+ {
+  "id": "facts-06",
+  "kind": "facts",
+  "question": "Which German vendors have at least one contract scored as not recommended?",
+  "answer_type": "vendors",
+  "gold": [
+   "V010",
+   "V011",
+   "V041",
+   "V044",
+   "V049"
+  ]
+ },
+ {
+  "id": "facts-07",
+  "kind": "facts",
+  "question": "For which active contracts is the achieved on-time rate more than 20 percentage points below the promised one?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA007",
+   "MSA022",
+   "MSA052",
+   "MSA086",
+   "MSA122"
+  ]
+ },
+ {
+  "id": "facts-08",
+  "kind": "facts",
+  "question": "What percentage of the purchase orders for critical materials had a quality incident?",
+  "answer_type": "number",
+  "gold": 3.992953611274222
+ },
+ {
+  "id": "facts-09",
+  "kind": "facts",
+  "question": "Which materials have contracts with three or more different vendors?",
+  "answer_type": "materials",
+  "gold": [
+   "MAT0025",
+   "MAT0029",
+   "MAT0080",
+   "MAT0090",
+   "MAT0091",
+   "MAT0094",
+   "MAT0100",
+   "MAT0109",
+   "MAT0116",
+   "MAT0137",
+   "MAT0146",
+   "MAT0148"
+  ]
+ },
+ {
+  "id": "facts-10",
+  "kind": "facts",
+  "question": "Which other vendors have a contract for a material that Mossgarde S.r.l. also has a contract for?",
+  "answer_type": "vendors",
+  "gold": [
+   "V002",
+   "V005",
+   "V017",
+   "V042",
+   "V044",
+   "V050"
+  ]
+ },
+ {
+  "id": "text-01",
+  "kind": "text",
+  "question": "In the Tollivane K.K. contract for Degreaser C15, what percentage may the buyer deduct per week when a delivery is late?",
+  "answer_type": "number",
+  "gold": 0.5,
+  "contract_id": "MSA109",
+  "clause": "late_penalty"
+ },
+ {
+  "id": "text-02",
+  "kind": "text",
+  "question": "In the Pravantis GmbH contract for Ball bearing B43, how many million euros of liability cover must the supplier carry?",
+  "answer_type": "number",
+  "gold": 5,
+  "contract_id": "MSA125",
+  "clause": "insurance"
+ },
+ {
+  "id": "text-03",
+  "kind": "text",
+  "question": "In the Hexterra GmbH contract for Brass tube F58, how many days' notice are needed to end it without a reason?",
+  "answer_type": "number",
+  "gold": 90,
+  "contract_id": "MSA079",
+  "clause": "termination"
+ },
+ {
+  "id": "text-04",
+  "kind": "text",
+  "question": "In the Kolvetti S.r.l. contract for Circuit breaker A95, for how many months does the supplier guarantee the goods?",
+  "answer_type": "number",
+  "gold": 18,
+  "contract_id": "MSA096",
+  "clause": "warranty"
+ },
+ {
+  "id": "text-05",
+  "kind": "text",
+  "question": "Does the Ashcombra Pvt Ltd contract for Ball bearing G14 let the buyer inspect the supplier's sites or records?",
+  "answer_type": "yes_no",
+  "gold": true,
+  "contract_id": "MSA049",
+  "clause": "audit"
+ },
+ {
+  "id": "text-06",
+  "kind": "text",
+  "question": "Does the Ravensholt K.K. contract for Degreaser D43 tie the parties to each other as only supplier or buyer?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "MSA035",
+  "clause": "exclusivity"
+ },
+ {
+  "id": "text-07",
+  "kind": "text",
+  "question": "Does the Rookhaven K.K. contract for Coolant F22 limit how much a party can be made to pay?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "MSA142",
+  "clause": "liability_cap"
+ },
+ {
+  "id": "text-08",
+  "kind": "text",
+  "question": "Does the Silverquay Pvt Ltd contract for Ear defenders G45 let the buyer deduct money when a delivery is late?",
+  "answer_type": "yes_no",
+  "gold": false,
+  "contract_id": "MSA136",
+  "clause": "late_penalty"
+ },
+ {
+  "id": "both-01",
+  "kind": "both",
+  "question": "Which contracts for critical materials scored as not recommended let the buyer inspect the supplier's sites or records?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA004",
+   "MSA085",
+   "MSA120",
+   "MSA149"
+  ],
+  "clause": "audit",
+  "group": [
+   "MSA004",
+   "MSA085",
+   "MSA089",
+   "MSA097",
+   "MSA120",
+   "MSA144",
+   "MSA149"
+  ]
+ },
+ {
+  "id": "both-02",
+  "kind": "both",
+  "question": "Which active contracts for Mechanical materials give a warranty period on the goods?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA054",
+   "MSA070",
+   "MSA089",
+   "MSA104",
+   "MSA132",
+   "MSA138"
+  ],
+  "clause": "warranty",
+  "group": [
+   "MSA049",
+   "MSA054",
+   "MSA070",
+   "MSA089",
+   "MSA104",
+   "MSA132",
+   "MSA138"
+  ]
+ },
+ {
+  "id": "both-03",
+  "kind": "both",
+  "question": "Which active contracts for Safety materials tie the parties to each other as only supplier or buyer?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA092",
+   "MSA098",
+   "MSA119",
+   "MSA148"
+  ],
+  "clause": "exclusivity",
+  "group": [
+   "MSA033",
+   "MSA046",
+   "MSA092",
+   "MSA098",
+   "MSA119",
+   "MSA135",
+   "MSA148"
+  ]
+ },
+ {
+  "id": "both-04",
+  "kind": "both",
+  "question": "Which active contracts with vendors in India limit how much a party can be made to pay?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA042",
+   "MSA070",
+   "MSA103",
+   "MSA149"
+  ],
+  "clause": "liability_cap",
+  "group": [
+   "MSA038",
+   "MSA042",
+   "MSA049",
+   "MSA070",
+   "MSA103",
+   "MSA127",
+   "MSA149"
+  ]
+ },
+ {
+  "id": "both-05",
+  "kind": "both",
+  "question": "Which active contracts for Metals materials let a party end the contract without giving a reason?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA103",
+   "MSA127",
+   "MSA137"
+  ],
+  "clause": "termination",
+  "group": [
+   "MSA021",
+   "MSA037",
+   "MSA086",
+   "MSA103",
+   "MSA126",
+   "MSA127",
+   "MSA137"
+  ]
+ },
+ {
+  "id": "both-06",
+  "kind": "both",
+  "question": "Which active contracts for Electrical materials oblige the supplier to carry liability insurance?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA045",
+   "MSA114",
+   "MSA120"
+  ],
+  "clause": "insurance",
+  "group": [
+   "MSA038",
+   "MSA042",
+   "MSA045",
+   "MSA114",
+   "MSA120"
+  ]
+ },
+ {
+  "id": "both-07",
+  "kind": "both",
+  "question": "Which active contracts with vendors in the United States let the buyer deduct money when a delivery is late?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA060",
+   "MSA086"
+  ],
+  "clause": "late_penalty",
+  "group": [
+   "MSA060",
+   "MSA077",
+   "MSA086"
+  ]
+ },
+ {
+  "id": "both-08",
+  "kind": "both",
+  "question": "Which contracts for high-criticality materials that end in 2027 let the buyer deduct money when a delivery is late?",
+  "answer_type": "contracts",
+  "gold": [
+   "MSA007",
+   "MSA038"
+  ],
+  "clause": "late_penalty",
+  "group": [
+   "MSA007",
+   "MSA038",
+   "MSA046",
+   "MSA111",
+   "MSA129"
+  ]
+ }
+]

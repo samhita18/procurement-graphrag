@@ -25,6 +25,7 @@ class Result:
     path: str
     answer: str = ""
     contract_ids: list[str] | None = None
+    ids: dict[str, list[str]] = field(default_factory=dict)      # every kind of id in the answer, by column name
     number: float | None = None
     yes_no: bool | None = None
     abstained: bool = False
@@ -65,9 +66,24 @@ Return only JSON:
 - If the evidence does not settle the question, set enough_evidence to false."""
 
 
-def structured(path: str, question: str, llm, store) -> Result:
+@dataclass(frozen=True)
+class Domain:
+    """What changes from one dataset to another: the prompts, and which rows point at which contracts."""
+    sql: str
+    graph: str
+    plan: str
+    answer: str
+    keys: tuple = ("contract_id",)          # id columns an answer may consist of
+    contracts_of: object = None             # rows -> contract ids to search in
+    careful: bool = False                   # check an empty result again, and tell the model what the query already settled
+
+
+CONTRACTS = Domain(SQL_SYSTEM, GRAPH_SYSTEM, PLAN_SYSTEM, ANSWER_SYSTEM)
+
+
+def structured(path: str, question: str, llm, store, domain: Domain = CONTRACTS) -> Result:
     """sql and graph: the rows are the answer, so no second model call can change them."""
-    system, check = (SQL_SYSTEM, check_sql) if path == "sql" else (GRAPH_SYSTEM, check_cypher)
+    system, check = (domain.sql, check_sql) if path == "sql" else (domain.graph, check_cypher)
     result = Result(path)
     query, rows, reason, result.error = _run_query(system, question, llm, store, check)
     result.query, result.rows = query or "", rows
@@ -80,22 +96,41 @@ def structured(path: str, question: str, llm, store) -> Result:
         result.number = rows[0]["n"]
         result.answer = str(rows[0]["n"])
     else:
-        result.contract_ids = _ids(rows)
-        result.answer = f"{len(result.contract_ids)} contracts found." if result.contract_ids else "No matching contracts."
+        _take_rows(result, domain)
     return result
 
 
-def vector(question: str, llm, searcher) -> Result:
+def _take_rows(result: Result, domain: Domain) -> None:
+    """The database's own rows are the answer."""
+    rows = result.rows
+    result.contract_ids = _ids(rows)
+    for key in domain.keys:                                  # a dataset can also answer with vendors or materials
+        if found := sorted({str(r[key]) for r in rows if r.get(key)}):
+            result.ids[key] = found
+    kinds = {"contract_id": "contracts", "vendor_id": "vendors", "material_id": "materials"}
+    main = next((k for k in (rows[0] if rows else []) if k in domain.keys), "contract_id")
+    if result.ids.get(main):
+        result.answer = f"{len(result.ids[main])} {kinds[main]} found."
+    elif rows and domain is not CONTRACTS:
+        result.answer = f"{len(rows)} rows found."            # e.g. a total for each category
+    else:
+        result.answer = "No matching contracts."
+
+
+def vector(question: str, llm, searcher, domain: Domain = CONTRACTS) -> Result:
     result = Result("vector", chunks=searcher.search(question, TOP_K))
-    return _answer(question, result, llm)
+    return _answer(question, result, llm, domain)
 
 
-def hybrid(question: str, llm, store, searcher) -> Result:
+def hybrid(question: str, llm, store, searcher, domain: Domain = CONTRACTS) -> Result:
     result = Result("hybrid")
-    query, rows, plan, error = _run_query(PLAN_SYSTEM, question, llm, store, check_cypher, whole_reply=True)
+    query, rows, plan, error = _run_query(domain.plan, question, llm, store, check_cypher, whole_reply=True)
+    if domain.careful and query and not rows and not error:
+        again = f"{question}\n\nThis query ran but returned nothing.\nQuery: {query}\nIf a condition or a path in it is wrong, return a corrected one. If it is right, return it unchanged."
+        query, rows, plan, error = _run_query(domain.plan, again, llm, store, check_cypher, whole_reply=True)
     result.query, result.rows = query or "", rows
     looking_for = (plan or {}).get("text_search")
-    ids = _ids(rows) if query else None
+    ids = (domain.contracts_of or _ids)(rows) if query else None
     if error:
         ids, result.rows, looking_for = None, [], looking_for or question   # fall back to plain text search
     if query and not rows and not error:
@@ -111,11 +146,11 @@ def hybrid(question: str, llm, store, searcher) -> Result:
     elif rows and len(rows) == 1 and "n" in rows[0]:
         result.number, result.answer = rows[0]["n"], str(rows[0]["n"])
         return result
-    elif ids:
+    elif ids or any(r.get(k) for r in rows for k in domain.keys):
         # facts alone answer it: keep the database's list, as the graph path does
-        result.contract_ids, result.answer = ids, f"{len(ids)} contracts found."
+        _take_rows(result, domain)
         return result
-    return _answer(question, result, llm)
+    return _answer(question, result, llm, domain)
 
 
 def _run_query(system, question, llm, store, check, whole_reply=False):
@@ -138,17 +173,19 @@ def _run_query(system, question, llm, store, check, whole_reply=False):
     return query, [], reply if whole_reply else "", f"No working query after {ATTEMPTS} attempts: {error}"
 
 
-def _answer(question: str, result: Result, llm) -> Result:
+def _answer(question: str, result: Result, llm, domain: Domain = CONTRACTS) -> Result:
     if not result.rows and not result.chunks:
         result.abstained, result.answer = True, "Nothing relevant was found."
         return result
     parts = []
     if result.rows:
         parts.append("Facts from the register:\n" + json.dumps(result.rows[:40], ensure_ascii=False, default=str))
+    if domain.careful and result.rows and result.query:
+        parts.append("These facts came from the query below, so every condition in it is already met by them. Decide only what is left.\n" + result.query)
     if result.chunks:
         parts.append("Contract text:\n" + "\n\n".join(f"[{c['contract_id']}] {c['title']}\n{c['text']}" for c in result.chunks))
     try:
-        reply = llm.json(ANSWER_SYSTEM, f"Question: {question}\n\n" + "\n\n".join(parts))
+        reply = llm.json(domain.answer, f"Question: {question}\n\n" + "\n\n".join(parts))
     except ValueError as e:
         result.error = str(e)
         return result
@@ -161,6 +198,11 @@ def _answer(question: str, result: Result, llm) -> Result:
         result.number = reply["number"]
     if isinstance(reply.get("contract_ids"), list):
         result.contract_ids = sorted({str(i) for i in reply["contract_ids"]} & known)   # an ID it was never shown is dropped
+        result.ids["contract_id"] = result.contract_ids
+    for key in domain.keys[1:]:
+        shown = {str(r[key]) for r in result.rows if r.get(key)} | {str(c[key]) for c in result.chunks if c.get(key)}
+        if isinstance(reply.get(key + "s"), list):
+            result.ids[key] = sorted({str(i) for i in reply[key + "s"]} & shown)
     result.quotes = [q for q in reply.get("quotes") or [] if isinstance(q, dict) and quote_is_real(q, result.chunks)]
     return result
 
@@ -194,14 +236,14 @@ class Engine:
     """All four paths behind one call."""
     PATHS = ["sql", "graph", "vector", "hybrid"]
 
-    def __init__(self, llm, sql, graph, searcher):
-        self.llm, self.sql, self.graph, self.searcher = llm, sql, graph, searcher
+    def __init__(self, llm, sql, graph, searcher, domain: Domain = CONTRACTS):
+        self.llm, self.sql, self.graph, self.searcher, self.domain = llm, sql, graph, searcher, domain
 
     def ask(self, path: str, question: str) -> Result:
         if path == "sql":
-            return structured("sql", question, self.llm, self.sql)
+            return structured("sql", question, self.llm, self.sql, self.domain)
         if path == "graph":
-            return structured("graph", question, self.llm, self.graph)
+            return structured("graph", question, self.llm, self.graph, self.domain)
         if path == "vector":
-            return vector(question, self.llm, self.searcher)
-        return hybrid(question, self.llm, self.graph, self.searcher)
+            return vector(question, self.llm, self.searcher, self.domain)
+        return hybrid(question, self.llm, self.graph, self.searcher, self.domain)

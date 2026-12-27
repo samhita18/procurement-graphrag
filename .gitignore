@@ -5,6 +5,7 @@ __pycache__/
 data/raw/
 data/contracts/
 data/index/
+data/sap/
 data/*.sqlite
 eval/cache/
 results/*_partial.*
