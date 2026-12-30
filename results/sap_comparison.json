@@ -1,0 +1,3978 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "questions": 26,
+ "rows": [
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "V008",
+    "V019",
+    "V021"
+   ],
+   "answer": "3 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V008",
+     "V019",
+     "V021"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT v.vendor_id, v.name, 100.0 * SUM(p.on_time = 'Y') / COUNT(*) AS rate FROM vendors v JOIN purchase_orders p USING (vendor_id) GROUP BY v.vendor_id ORDER BY rate DESC LIMIT 3",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "V008",
+    "V019",
+    "V021"
+   ],
+   "answer": "3 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V008",
+     "V019",
+     "V021"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:FULFILLED]->(p:PurchaseOrder) WITH v, count(p) AS total, sum(CASE WHEN p.on_time = 'Y' THEN 1 ELSE 0 END) AS on_time_cnt RETURN v.vendor_id AS vendor_id, v.name AS name, 100.0 * on_time_cnt / total AS rate ORDER BY rate DESC LIMIT 3",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "V008",
+    "V019",
+    "V021"
+   ],
+   "answer": "The provided contracts only describe penalties for late deliveries and do not contain any data on actual on‑time delivery performance, so the best three vendors cannot be identified.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA064-0001",
+    "MSA059-0001",
+    "MSA121-0002",
+    "MSA011-0003",
+    "MSA144-0004",
+    "MSA092-0002",
+    "MSA086-0001",
+    "MSA015-0001"
+   ]
+  },
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "V008",
+    "V019",
+    "V021"
+   ],
+   "answer": "3 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V008",
+     "V019",
+     "V021"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:FULFILLED]->(p:PurchaseOrder) WITH v, count(p) AS total, sum(CASE WHEN p.on_time = 'Y' THEN 1 ELSE 0 END) AS on_time_cnt RETURN v.vendor_id AS vendor_id, v.name AS name, 100.0 * on_time_cnt / total AS on_time_rate ORDER BY on_time_rate DESC LIMIT 3",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-01",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "V008",
+    "V019",
+    "V021"
+   ],
+   "answer": "3 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V008",
+     "V019",
+     "V021"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:FULFILLED]->(p:PurchaseOrder) WITH v, count(p) AS total, sum(CASE WHEN p.on_time = 'Y' THEN 1 ELSE 0 END) AS on_time_cnt RETURN v.vendor_id AS vendor_id, v.name AS name, 100.0 * on_time_cnt / total AS on_time_rate ORDER BY on_time_rate DESC LIMIT 3",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": 188596625.95,
+   "answer": "188596625.95",
+   "ids": {},
+   "number": 188596625.95,
+   "yes_no": null,
+   "query": "SELECT SUM(p.total_value_eur) AS n FROM purchase_orders p JOIN materials m USING (material_id) WHERE m.category = 'Electrical' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": 188596625.95,
+   "answer": "188596625.94999948",
+   "ids": {},
+   "number": 188596625.94999948,
+   "yes_no": null,
+   "query": "MATCH (p:PurchaseOrder)-[:FOR_MATERIAL]->(m:Material {category:'Electrical'}) RETURN sum(p.total_value_eur) AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": 188596625.95,
+   "answer": "The evidence does not provide the monetary values of any purchase orders, so the total value cannot be determined.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA078-0002",
+    "MSA126-0002",
+    "MSA099-0001",
+    "MSA115-0003",
+    "MSA114-0004",
+    "MSA126-0001",
+    "MSA046-0003",
+    "MSA095-0000"
+   ]
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": 188596625.95,
+   "answer": "The total value of all purchase orders for Electrical materials is €188,596,625.95.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (p:PurchaseOrder)-[:FOR_MATERIAL]->(m:Material) WHERE m.category = 'Electrical' RETURN sum(p.total_value_eur) AS total_value_eur LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-02",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": 188596625.95,
+   "answer": "The total value of all purchase orders for Electrical materials is 188,596,625.95 euros.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (p:PurchaseOrder)-[:FOR_MATERIAL]->(m:Material) WHERE m.category = 'Electrical' RETURN sum(p.total_value_eur) AS total_value_eur LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "MSA034",
+    "MSA054",
+    "MSA061",
+    "MSA117",
+    "MSA118",
+    "MSA120",
+    "MSA132",
+    "MSA137",
+    "MSA148"
+   ],
+   "answer": "9 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA034",
+     "MSA054",
+     "MSA061",
+     "MSA117",
+     "MSA118",
+     "MSA120",
+     "MSA132",
+     "MSA137",
+     "MSA148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT contract_id, title FROM contracts WHERE status='Active' AND end_date BETWEEN date('2026-12-01') AND date('2026-12-01','+90 days') LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "MSA034",
+    "MSA054",
+    "MSA061",
+    "MSA117",
+    "MSA118",
+    "MSA120",
+    "MSA132",
+    "MSA137",
+    "MSA148"
+   ],
+   "answer": "9 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA034",
+     "MSA054",
+     "MSA061",
+     "MSA117",
+     "MSA118",
+     "MSA120",
+     "MSA132",
+     "MSA137",
+     "MSA148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract) WHERE c.status = 'Active' AND date(c.end_date) <= date('2027-03-01') RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "MSA034",
+    "MSA054",
+    "MSA061",
+    "MSA117",
+    "MSA118",
+    "MSA120",
+    "MSA132",
+    "MSA137",
+    "MSA148"
+   ],
+   "answer": "The provided texts do not include the current dates or expiry dates of the contracts, so it cannot be determined which active contracts end within the next 90 days.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA103-0002",
+    "MSA075-0001",
+    "MSA105-0002",
+    "MSA049-0001",
+    "MSA148-0001",
+    "MSA038-0001",
+    "MSA109-0001",
+    "MSA041-0003"
+   ]
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "MSA034",
+    "MSA054",
+    "MSA061",
+    "MSA117",
+    "MSA118",
+    "MSA120",
+    "MSA132",
+    "MSA137",
+    "MSA148"
+   ],
+   "answer": "9 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA034",
+     "MSA054",
+     "MSA061",
+     "MSA117",
+     "MSA118",
+     "MSA120",
+     "MSA132",
+     "MSA137",
+     "MSA148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract) WHERE c.status = 'Active' AND date(c.end_date) <= date('2026-12-01') + duration('P90D') RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-03",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA034",
+    "MSA054",
+    "MSA061",
+    "MSA117",
+    "MSA118",
+    "MSA120",
+    "MSA132",
+    "MSA137",
+    "MSA148"
+   ],
+   "answer": "9 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA034",
+     "MSA054",
+     "MSA061",
+     "MSA117",
+     "MSA118",
+     "MSA120",
+     "MSA132",
+     "MSA137",
+     "MSA148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract) WHERE c.status = 'Active' AND date(c.end_date) <= date('2026-12-01') + duration('P90D') RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "MAT0056",
+    "MAT0066",
+    "MAT0101",
+    "MAT0116",
+    "MAT0142",
+    "MAT0147",
+    "MAT0179",
+    "MAT0192",
+    "MAT0199"
+   ],
+   "answer": "9 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0056",
+     "MAT0066",
+     "MAT0101",
+     "MAT0116",
+     "MAT0142",
+     "MAT0147",
+     "MAT0179",
+     "MAT0192",
+     "MAT0199"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT m.material_id, m.name FROM materials m WHERE m.plant = 'Hosur' AND m.criticality = 'Critical' AND NOT EXISTS (SELECT 1 FROM contracts c WHERE c.material_id = m.material_id AND c.status = 'Active') LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "MAT0056",
+    "MAT0066",
+    "MAT0101",
+    "MAT0116",
+    "MAT0142",
+    "MAT0147",
+    "MAT0179",
+    "MAT0192",
+    "MAT0199"
+   ],
+   "answer": "9 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0056",
+     "MAT0066",
+     "MAT0101",
+     "MAT0116",
+     "MAT0142",
+     "MAT0147",
+     "MAT0179",
+     "MAT0192",
+     "MAT0199"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (m:Material {plant:'Hosur', criticality:'Critical'}) WHERE NOT EXISTS { MATCH (c:SupplyContract {status:'Active'})-[:COVERS]->(m) } RETURN m.material_id AS material_id, m.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "MAT0056",
+    "MAT0066",
+    "MAT0101",
+    "MAT0116",
+    "MAT0142",
+    "MAT0147",
+    "MAT0179",
+    "MAT0192",
+    "MAT0199"
+   ],
+   "answer": "The provided contracts do not identify which critical materials are used at the Hosur plant, nor indicate which of them lack an active contract.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA110-0002",
+    "MSA060-0004",
+    "MSA075-0000",
+    "MSA002-0003",
+    "MSA096-0000",
+    "MSA096-0003",
+    "MSA077-0001",
+    "MSA113-0001"
+   ]
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "MAT0056",
+    "MAT0066",
+    "MAT0101",
+    "MAT0116",
+    "MAT0142",
+    "MAT0147",
+    "MAT0179",
+    "MAT0192",
+    "MAT0199"
+   ],
+   "answer": "9 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0056",
+     "MAT0066",
+     "MAT0101",
+     "MAT0116",
+     "MAT0142",
+     "MAT0147",
+     "MAT0179",
+     "MAT0192",
+     "MAT0199"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (m:Material) WHERE m.plant = 'Hosur' AND m.criticality = 'Critical' AND NOT EXISTS { MATCH (c:SupplyContract)-[:COVERS]->(m) WHERE c.status = 'Active' } RETURN m.material_id AS material_id, m.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-04",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MAT0056",
+    "MAT0066",
+    "MAT0101",
+    "MAT0116",
+    "MAT0142",
+    "MAT0147",
+    "MAT0179",
+    "MAT0192",
+    "MAT0199"
+   ],
+   "answer": "9 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0056",
+     "MAT0066",
+     "MAT0101",
+     "MAT0116",
+     "MAT0142",
+     "MAT0147",
+     "MAT0179",
+     "MAT0192",
+     "MAT0199"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (m:Material) WHERE m.plant = 'Hosur' AND m.criticality = 'Critical' AND NOT EXISTS { MATCH (c:SupplyContract)-[:COVERS]->(m) WHERE c.status = 'Active' } RETURN m.material_id AS material_id, m.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "V003",
+    "V004",
+    "V008",
+    "V012",
+    "V017",
+    "V027",
+    "V029",
+    "V031",
+    "V032",
+    "V033",
+    "V042",
+    "V050"
+   ],
+   "answer": "12 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V003",
+     "V004",
+     "V008",
+     "V012",
+     "V017",
+     "V027",
+     "V029",
+     "V031",
+     "V032",
+     "V033",
+     "V042",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT DISTINCT v.vendor_id, v.name FROM vendors v JOIN contracts c ON v.vendor_id = c.vendor_id JOIN materials m ON c.material_id = m.material_id WHERE c.status = 'Active' AND m.criticality = 'Critical' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "V003",
+    "V004",
+    "V008",
+    "V012",
+    "V017",
+    "V027",
+    "V029",
+    "V031",
+    "V032",
+    "V033",
+    "V042",
+    "V050"
+   ],
+   "answer": "12 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V003",
+     "V004",
+     "V008",
+     "V012",
+     "V017",
+     "V027",
+     "V029",
+     "V031",
+     "V032",
+     "V033",
+     "V042",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {criticality:'Critical'}) RETURN v.vendor_id AS vendor_id, v.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "V003",
+    "V004",
+    "V008",
+    "V012",
+    "V017",
+    "V027",
+    "V029",
+    "V031",
+    "V032",
+    "V033",
+    "V042",
+    "V050"
+   ],
+   "answer": "The provided contracts do not indicate which materials are classified as critical, so it cannot be determined which vendors have an active contract for a critical material.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA034-0001",
+    "MSA116-0000",
+    "MSA067-0000",
+    "MSA128-0000",
+    "MSA110-0002",
+    "MSA098-0000",
+    "MSA047-0000",
+    "MSA021-0000"
+   ]
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "V003",
+    "V004",
+    "V008",
+    "V012",
+    "V017",
+    "V027",
+    "V029",
+    "V031",
+    "V032",
+    "V033",
+    "V042",
+    "V050"
+   ],
+   "answer": "12 vendors found.",
+   "ids": {
+    "contract_id": [
+     "MSA001",
+     "MSA012",
+     "MSA022",
+     "MSA037",
+     "MSA070",
+     "MSA089",
+     "MSA092",
+     "MSA119",
+     "MSA120",
+     "MSA126",
+     "MSA127",
+     "MSA149"
+    ],
+    "vendor_id": [
+     "V003",
+     "V004",
+     "V008",
+     "V012",
+     "V017",
+     "V027",
+     "V029",
+     "V031",
+     "V032",
+     "V033",
+     "V042",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {criticality:'Critical'}) RETURN v.vendor_id AS vendor_id, v.name AS name, c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-05",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "V003",
+    "V004",
+    "V008",
+    "V012",
+    "V017",
+    "V027",
+    "V029",
+    "V031",
+    "V032",
+    "V033",
+    "V042",
+    "V050"
+   ],
+   "answer": "12 vendors found.",
+   "ids": {
+    "contract_id": [
+     "MSA001",
+     "MSA012",
+     "MSA022",
+     "MSA037",
+     "MSA070",
+     "MSA089",
+     "MSA092",
+     "MSA119",
+     "MSA120",
+     "MSA126",
+     "MSA127",
+     "MSA149"
+    ],
+    "vendor_id": [
+     "V003",
+     "V004",
+     "V008",
+     "V012",
+     "V017",
+     "V027",
+     "V029",
+     "V031",
+     "V032",
+     "V033",
+     "V042",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {criticality:'Critical'}) RETURN v.vendor_id AS vendor_id, v.name AS name, c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "V010",
+    "V011",
+    "V041",
+    "V044",
+    "V049"
+   ],
+   "answer": "5 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V010",
+     "V011",
+     "V041",
+     "V044",
+     "V049"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT DISTINCT v.vendor_id, v.name FROM vendors v JOIN contracts c ON v.vendor_id=c.vendor_id JOIN scores s ON s.contract_id=c.contract_id WHERE v.country='Germany' AND s.label='Not recommended' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "V010",
+    "V011",
+    "V041",
+    "V044",
+    "V049"
+   ],
+   "answer": "5 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V010",
+     "V011",
+     "V041",
+     "V044",
+     "V049"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor {country: 'Germany'})-[:HAS_CONTRACT]->(c:SupplyContract)<-[:SCORED_FOR]-(r:RecommendationScore) WHERE r.label = 'Not recommended' RETURN v.vendor_id AS vendor_id, v.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "V010",
+    "V011",
+    "V041",
+    "V044",
+    "V049"
+   ],
+   "answer": "The provided contract texts do not include any scoring information, so it cannot be determined which German vendors have a contract scored as not recommended.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA067-0000",
+    "MSA117-0000",
+    "MSA015-0000",
+    "MSA083-0000",
+    "MSA023-0000",
+    "MSA128-0000",
+    "MSA017-0000",
+    "MSA098-0000"
+   ]
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "V010",
+    "V011",
+    "V041",
+    "V044",
+    "V049"
+   ],
+   "answer": "5 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V010",
+     "V011",
+     "V041",
+     "V044",
+     "V049"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor {country:'Germany'})-[:HAS_CONTRACT]->(c:SupplyContract)<-[:SCORED_FOR]-(r:RecommendationScore {label:'Not recommended'}) RETURN v.vendor_id AS vendor_id, v.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-06",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "V010",
+    "V011",
+    "V041",
+    "V044",
+    "V049"
+   ],
+   "answer": "5 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V010",
+     "V011",
+     "V041",
+     "V044",
+     "V049"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor {country:'Germany'})-[:HAS_CONTRACT]->(c:SupplyContract)<-[:SCORED_FOR]-(r:RecommendationScore {label:'Not recommended'}) RETURN v.vendor_id AS vendor_id, v.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "MSA007",
+    "MSA022",
+    "MSA052",
+    "MSA086",
+    "MSA122"
+   ],
+   "answer": "5 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA007",
+     "MSA022",
+     "MSA052",
+     "MSA086",
+     "MSA122"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT c.contract_id, c.title FROM contracts c JOIN purchase_orders p ON c.contract_id = p.contract_id WHERE c.status = 'Active' GROUP BY c.contract_id, c.title HAVING (c.sla_delivery_pct - (100.0 * SUM(p.on_time = 'Y') / COUNT(*))) > 20 LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "MSA007",
+    "MSA022",
+    "MSA052",
+    "MSA086",
+    "MSA122"
+   ],
+   "answer": "5 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA007",
+     "MSA022",
+     "MSA052",
+     "MSA086",
+     "MSA122"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status: 'Active'})<-[:UNDER_CONTRACT]-(p:PurchaseOrder) WITH c, count(p) AS total, sum(CASE WHEN p.on_time = 'Y' THEN 1 ELSE 0 END) AS on_time_cnt WITH c, total, on_time_cnt, 100.0 * on_time_cnt / total AS achieved_rate WHERE (c.sla_delivery_pct - achieved_rate) > 20 RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "MSA007",
+    "MSA022",
+    "MSA052",
+    "MSA086",
+    "MSA122"
+   ],
+   "answer": "The provided contract texts do not contain any information about promised or achieved on‑time delivery rates, so the question cannot be answered.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA042-0003",
+    "MSA096-0001",
+    "MSA094-0002",
+    "MSA093-0003",
+    "MSA081-0003",
+    "MSA045-0004",
+    "MSA014-0004",
+    "MSA067-0004"
+   ]
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "MSA007",
+    "MSA022",
+    "MSA052",
+    "MSA086",
+    "MSA122"
+   ],
+   "answer": "5 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA007",
+     "MSA022",
+     "MSA052",
+     "MSA086",
+     "MSA122"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})<-[:UNDER_CONTRACT]-(p:PurchaseOrder) WITH c, count(p) AS total, sum(CASE WHEN p.on_time = 'Y' THEN 1 ELSE 0 END) AS on_time_cnt WITH c, 100.0 * on_time_cnt / total AS achieved_rate WHERE achieved_rate < c.sla_delivery_pct - 20 RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-07",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA007",
+    "MSA022",
+    "MSA052",
+    "MSA086",
+    "MSA122"
+   ],
+   "answer": "5 contracts found.",
+   "ids": {
+    "contract_id": [
+     "MSA007",
+     "MSA022",
+     "MSA052",
+     "MSA086",
+     "MSA122"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})<-[:UNDER_CONTRACT]-(p:PurchaseOrder) WITH c, count(p) AS total, sum(CASE WHEN p.on_time = 'Y' THEN 1 ELSE 0 END) AS on_time_cnt WITH c, 100.0 * on_time_cnt / total AS achieved_rate WHERE achieved_rate < c.sla_delivery_pct - 20 RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": 3.992953611274222,
+   "answer": "3.992953611274222",
+   "ids": {},
+   "number": 3.992953611274222,
+   "yes_no": null,
+   "query": "SELECT 100.0 * SUM(p.quality_incident = 'Y') / COUNT(*) AS n FROM purchase_orders p JOIN materials m USING (material_id) WHERE m.criticality = 'Critical' LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": 3.992953611274222,
+   "answer": "3.992953611274222",
+   "ids": {},
+   "number": 3.992953611274222,
+   "yes_no": null,
+   "query": "MATCH (p:PurchaseOrder)-[:FOR_MATERIAL]->(m:Material) WHERE m.criticality = 'Critical' WITH count(p) AS total, sum(CASE WHEN p.quality_incident = 'Y' THEN 1 ELSE 0 END) AS bad RETURN 100.0 * bad / total AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": 3.992953611274222,
+   "answer": "The evidence does not provide data on purchase orders or quality incidents for critical materials, so the percentage cannot be determined.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA047-0003",
+    "MSA088-0004",
+    "MSA145-0001",
+    "MSA121-0002",
+    "MSA060-0002",
+    "MSA083-0003",
+    "MSA124-0002",
+    "MSA064-0001"
+   ]
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": 3.992953611274222,
+   "answer": "3.992953611274222",
+   "ids": {},
+   "number": 3.992953611274222,
+   "yes_no": null,
+   "query": "MATCH (m:Material {criticality:'Critical'})<-[:FOR_MATERIAL]-(p:PurchaseOrder) WITH count(p) AS total, sum(CASE WHEN p.quality_incident='Y' THEN 1 ELSE 0 END) AS bad RETURN 100.0*bad/total AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-08",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": 3.992953611274222,
+   "answer": "3.992953611274222",
+   "ids": {},
+   "number": 3.992953611274222,
+   "yes_no": null,
+   "query": "MATCH (m:Material {criticality:'Critical'})<-[:FOR_MATERIAL]-(p:PurchaseOrder) WITH count(p) AS total, sum(CASE WHEN p.quality_incident='Y' THEN 1 ELSE 0 END) AS bad RETURN 100.0*bad/total AS n LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "MAT0025",
+    "MAT0029",
+    "MAT0080",
+    "MAT0090",
+    "MAT0091",
+    "MAT0094",
+    "MAT0100",
+    "MAT0109",
+    "MAT0116",
+    "MAT0137",
+    "MAT0146",
+    "MAT0148"
+   ],
+   "answer": "12 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0025",
+     "MAT0029",
+     "MAT0080",
+     "MAT0090",
+     "MAT0091",
+     "MAT0094",
+     "MAT0100",
+     "MAT0109",
+     "MAT0116",
+     "MAT0137",
+     "MAT0146",
+     "MAT0148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT m.material_id, m.name FROM materials m JOIN contracts c USING (material_id) GROUP BY m.material_id, m.name HAVING COUNT(DISTINCT c.vendor_id) >= 3 LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "MAT0025",
+    "MAT0029",
+    "MAT0080",
+    "MAT0090",
+    "MAT0091",
+    "MAT0094",
+    "MAT0100",
+    "MAT0109",
+    "MAT0116",
+    "MAT0137",
+    "MAT0146",
+    "MAT0148"
+   ],
+   "answer": "12 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0025",
+     "MAT0029",
+     "MAT0080",
+     "MAT0090",
+     "MAT0091",
+     "MAT0094",
+     "MAT0100",
+     "MAT0109",
+     "MAT0116",
+     "MAT0137",
+     "MAT0146",
+     "MAT0148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract)-[:COVERS]->(m:Material) WITH m, count(DISTINCT v) AS vendorCount WHERE vendorCount >= 3 RETURN m.material_id AS material_id, m.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "wrong",
+   "gold": [
+    "MAT0025",
+    "MAT0029",
+    "MAT0080",
+    "MAT0090",
+    "MAT0091",
+    "MAT0094",
+    "MAT0100",
+    "MAT0109",
+    "MAT0116",
+    "MAT0137",
+    "MAT0146",
+    "MAT0148"
+   ],
+   "answer": "No material is covered by contracts with three or more different vendors in the provided evidence.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA116-0000",
+    "MSA067-0000",
+    "MSA098-0004",
+    "MSA050-0000",
+    "MSA004-0000",
+    "MSA122-0000",
+    "MSA037-0000",
+    "MSA128-0000"
+   ]
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "MAT0025",
+    "MAT0029",
+    "MAT0080",
+    "MAT0090",
+    "MAT0091",
+    "MAT0094",
+    "MAT0100",
+    "MAT0109",
+    "MAT0116",
+    "MAT0137",
+    "MAT0146",
+    "MAT0148"
+   ],
+   "answer": "12 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0025",
+     "MAT0029",
+     "MAT0080",
+     "MAT0090",
+     "MAT0091",
+     "MAT0094",
+     "MAT0100",
+     "MAT0109",
+     "MAT0116",
+     "MAT0137",
+     "MAT0146",
+     "MAT0148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (m:Material)<-[:COVERS]-(c:SupplyContract)<-[:HAS_CONTRACT]-(v:Vendor) WITH m, count(DISTINCT v) AS vendorCount WHERE vendorCount >= 3 RETURN m.material_id AS material_id, m.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-09",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MAT0025",
+    "MAT0029",
+    "MAT0080",
+    "MAT0090",
+    "MAT0091",
+    "MAT0094",
+    "MAT0100",
+    "MAT0109",
+    "MAT0116",
+    "MAT0137",
+    "MAT0146",
+    "MAT0148"
+   ],
+   "answer": "12 materials found.",
+   "ids": {
+    "material_id": [
+     "MAT0025",
+     "MAT0029",
+     "MAT0080",
+     "MAT0090",
+     "MAT0091",
+     "MAT0094",
+     "MAT0100",
+     "MAT0109",
+     "MAT0116",
+     "MAT0137",
+     "MAT0146",
+     "MAT0148"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (m:Material)<-[:COVERS]-(c:SupplyContract)<-[:HAS_CONTRACT]-(v:Vendor) WITH m, count(DISTINCT v) AS vendorCount WHERE vendorCount >= 3 RETURN m.material_id AS material_id, m.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "sql",
+   "outcome": "correct",
+   "gold": [
+    "V002",
+    "V005",
+    "V017",
+    "V042",
+    "V044",
+    "V050"
+   ],
+   "answer": "6 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V002",
+     "V005",
+     "V017",
+     "V042",
+     "V044",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "SELECT DISTINCT v.vendor_id, v.name FROM vendors v JOIN contracts c ON v.vendor_id=c.vendor_id WHERE c.material_id IN (SELECT material_id FROM contracts WHERE vendor_id=(SELECT vendor_id FROM vendors WHERE name='Mossgarde S.r.l.')) AND v.vendor_id<>(SELECT vendor_id FROM vendors WHERE name='Mossgarde S.r.l.') LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "graph",
+   "outcome": "correct",
+   "gold": [
+    "V002",
+    "V005",
+    "V017",
+    "V042",
+    "V044",
+    "V050"
+   ],
+   "answer": "6 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V002",
+     "V005",
+     "V017",
+     "V042",
+     "V044",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v1:Vendor {name: 'Mossgarde S.r.l.'})-[:HAS_CONTRACT]->(:SupplyContract)-[:COVERS]->(m:Material)<-[:COVERS]-(c2:SupplyContract)<-[:HAS_CONTRACT]-(v2:Vendor) WHERE v2 <> v1 RETURN v2.vendor_id AS vendor_id, v2.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "vector",
+   "outcome": "wrong",
+   "gold": [
+    "V002",
+    "V005",
+    "V017",
+    "V042",
+    "V044",
+    "V050"
+   ],
+   "answer": "No other vendors have a contract for any material that Mossgarde S.r.l. also contracts for.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA004-0000",
+    "MSA143-0000",
+    "MSA074-0000",
+    "MSA074-0001",
+    "MSA004-0002",
+    "MSA004-0001",
+    "MSA143-0004",
+    "MSA061-0000"
+   ]
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "V002",
+    "V005",
+    "V017",
+    "V042",
+    "V044",
+    "V050"
+   ],
+   "answer": "6 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V002",
+     "V005",
+     "V017",
+     "V042",
+     "V044",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v1:Vendor {name: 'Mossgarde S.r.l.'})-[:HAS_CONTRACT]->(c1:SupplyContract)-[:COVERS]->(m:Material)<-[:COVERS]-(c2:SupplyContract)<-[:HAS_CONTRACT]-(v2:Vendor) WHERE v2.vendor_id <> v1.vendor_id RETURN DISTINCT v2.vendor_id AS vendor_id, v2.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "facts-10",
+   "kind": "facts",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "V002",
+    "V005",
+    "V017",
+    "V042",
+    "V044",
+    "V050"
+   ],
+   "answer": "6 vendors found.",
+   "ids": {
+    "vendor_id": [
+     "V002",
+     "V005",
+     "V017",
+     "V042",
+     "V044",
+     "V050"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v1:Vendor {name: 'Mossgarde S.r.l.'})-[:HAS_CONTRACT]->(c1:SupplyContract)-[:COVERS]->(m:Material)<-[:COVERS]-(c2:SupplyContract)<-[:HAS_CONTRACT]-(v2:Vendor) WHERE v2.vendor_id <> v1.vendor_id RETURN DISTINCT v2.vendor_id AS vendor_id, v2.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": 0.5,
+   "answer": "The register cannot answer this. Contract penalty details are not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": 0.5,
+   "answer": "The register cannot answer this. Contract penalty details are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": 0.5,
+   "answer": "The buyer may deduct 0.5% of the order price per week for a late delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA109"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA109",
+     "text": "Should the Supplier miss an agreed delivery date, a reduction of 0.5% of the order price applies per week until the goods are received."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA109-0003",
+    "MSA030-0004",
+    "MSA109-0000",
+    "MSA109-0001",
+    "MSA091-0004",
+    "MSA109-0002",
+    "MSA109-0004",
+    "MSA033-0004"
+   ]
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": 0.5,
+   "answer": "The buyer may deduct 0.5% of the order price per week for a late delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA109"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA109",
+     "text": "Should the Supplier miss an agreed delivery date, a reduction of 0.5% of the order price applies per week until the goods are received."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA109-0003",
+    "MSA030-0004",
+    "MSA109-0000",
+    "MSA109-0001",
+    "MSA109-0002",
+    "MSA109-0004",
+    "MSA091-0004",
+    "MSA030-0000"
+   ]
+  },
+  {
+   "id": "text-01",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": 0.5,
+   "answer": "The buyer may deduct 0.5% of the order price per week for a late delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA109"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA109",
+     "text": "Should the Supplier miss an agreed delivery date, a reduction of 0.5% of the order price applies per week until the goods are received."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA109-0003",
+    "MSA030-0004",
+    "MSA109-0000",
+    "MSA109-0001",
+    "MSA109-0002",
+    "MSA109-0004",
+    "MSA091-0004",
+    "MSA030-0000"
+   ]
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": 5,
+   "answer": "The register cannot answer this. Liability cover amount is not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": 5,
+   "answer": "The register cannot answer this. Liability cover amount is not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": 5,
+   "answer": "The supplier must keep a liability policy with a minimum cover of EUR 5 million.",
+   "ids": {
+    "contract_id": [
+     "MSA125"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA125",
+     "text": "During the term the Supplier keeps in force a liability policy with a minimum cover of EUR 5 million"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA125-0000",
+    "MSA083-0002",
+    "MSA125-0002",
+    "MSA010-0003",
+    "MSA125-0003",
+    "MSA125-0004",
+    "MSA088-0001",
+    "MSA097-0002"
+   ]
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": 5,
+   "answer": "The supplier must carry a liability cover of EUR 5 million.",
+   "ids": {
+    "contract_id": [
+     "MSA125"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA125",
+     "text": "During the term the Supplier keeps in force a liability policy with a minimum cover of EUR 5 million"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA125-0000",
+    "MSA125-0002",
+    "MSA083-0002",
+    "MSA125-0003",
+    "MSA010-0003",
+    "MSA125-0004",
+    "MSA088-0001",
+    "MSA097-0002"
+   ]
+  },
+  {
+   "id": "text-02",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": 5,
+   "answer": "The supplier must carry a liability cover of EUR 5 million.",
+   "ids": {
+    "contract_id": [
+     "MSA125"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA125",
+     "text": "During the term the Supplier keeps in force a liability policy with a minimum cover of EUR 5 million"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA125-0000",
+    "MSA125-0002",
+    "MSA083-0002",
+    "MSA125-0003",
+    "MSA010-0003",
+    "MSA125-0004",
+    "MSA088-0001",
+    "MSA097-0002"
+   ]
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": 90,
+   "answer": "The register cannot answer this. Notice period is not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": 90,
+   "answer": "The register cannot answer this. The required notice period for ending the contract without reason is not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": 90,
+   "answer": "The contract requires a written notice of 90 days to terminate without cause.",
+   "ids": {
+    "contract_id": [
+     "MSA079"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA079",
+     "text": "No cause is needed to terminate: a written notice of 90 days by either side is sufficient."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA079-0003",
+    "MSA079-0002",
+    "MSA113-0001",
+    "MSA079-0000",
+    "MSA081-0003",
+    "MSA079-0001",
+    "MSA100-0001",
+    "MSA081-0004"
+   ]
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": 90,
+   "answer": "The contract requires a written notice of 90 days by either side to terminate without cause.",
+   "ids": {
+    "contract_id": [
+     "MSA079"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA079",
+     "text": "No cause is needed to terminate: a written notice of 90 days by either side is sufficient."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA079-0003",
+    "MSA079-0002",
+    "MSA113-0001",
+    "MSA079-0000",
+    "MSA100-0001",
+    "MSA081-0003",
+    "MSA081-0004",
+    "MSA079-0001"
+   ]
+  },
+  {
+   "id": "text-03",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": 90,
+   "answer": "The contract requires a written notice of 90 days by either side to terminate without cause.",
+   "ids": {
+    "contract_id": [
+     "MSA079"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA079",
+     "text": "No cause is needed to terminate: a written notice of 90 days by either side is sufficient."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA079-0003",
+    "MSA079-0002",
+    "MSA113-0001",
+    "MSA079-0000",
+    "MSA100-0001",
+    "MSA081-0003",
+    "MSA081-0004",
+    "MSA079-0001"
+   ]
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": 18,
+   "answer": "The register cannot answer this. Guarantee period is not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": 18,
+   "answer": "The register cannot answer this. Guarantee period is not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": 18,
+   "answer": "The supplier guarantees the goods for 18 months from delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA096"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA096",
+     "text": "defects in material and workmanship for 18 months from delivery"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA096-0003",
+    "MSA096-0002",
+    "MSA096-0000",
+    "MSA096-0001",
+    "MSA096-0004",
+    "MSA132-0003",
+    "MSA114-0000",
+    "MSA132-0000"
+   ]
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": 18,
+   "answer": "The supplier guarantees the goods for 18 months from delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA096"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA096",
+     "text": "defects in material and workmanship for 18 months from delivery"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA096-0003",
+    "MSA096-0002",
+    "MSA096-0000",
+    "MSA096-0001",
+    "MSA096-0004",
+    "MSA132-0003",
+    "MSA114-0000",
+    "MSA132-0000"
+   ]
+  },
+  {
+   "id": "text-04",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": 18,
+   "answer": "The supplier guarantees the goods for 18 months from delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA096"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA096",
+     "text": "defects in material and workmanship for 18 months from delivery"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA096-0003",
+    "MSA096-0002",
+    "MSA096-0000",
+    "MSA096-0001",
+    "MSA096-0004",
+    "MSA132-0003",
+    "MSA114-0000",
+    "MSA132-0000"
+   ]
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Contract inspection rights are not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": true,
+   "answer": "The register cannot answer this. Contract inspection rights are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the buyer may inspect the supplier's production sites and related records with ten working days' notice.",
+   "ids": {
+    "contract_id": [
+     "MSA049"
+    ]
+   },
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA049",
+     "text": "On ten working days' notice the Buyer may inspect the Supplier's production sites and the records that relate to the goods."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA049-0002",
+    "MSA049-0000",
+    "MSA049-0001",
+    "MSA049-0003",
+    "MSA036-0004",
+    "MSA036-0000",
+    "MSA049-0004",
+    "MSA036-0003"
+   ]
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the buyer may inspect the supplier's production sites and related records with ten working days' notice.",
+   "ids": {
+    "contract_id": [
+     "MSA049"
+    ]
+   },
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA049",
+     "text": "On ten working days' notice the Buyer may inspect the Supplier's production sites and the records that relate to the goods."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA049-0002",
+    "MSA049-0000",
+    "MSA049-0003",
+    "MSA049-0001",
+    "MSA036-0004",
+    "MSA036-0000",
+    "MSA036-0003",
+    "MSA049-0004"
+   ]
+  },
+  {
+   "id": "text-05",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": true,
+   "answer": "Yes, the buyer may inspect the supplier's production sites and related records with ten working days' notice.",
+   "ids": {
+    "contract_id": [
+     "MSA049"
+    ]
+   },
+   "number": null,
+   "yes_no": true,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA049",
+     "text": "On ten working days' notice the Buyer may inspect the Supplier's production sites and the records that relate to the goods."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA049-0002",
+    "MSA049-0000",
+    "MSA049-0003",
+    "MSA049-0001",
+    "MSA036-0004",
+    "MSA036-0000",
+    "MSA036-0003",
+    "MSA049-0004"
+   ]
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Contract wording details are not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Contract relationship details are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "No, the agreement does not bind the parties to an exclusive supplier‑buyer relationship.",
+   "ids": {},
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA035",
+     "text": "Nothing in this agreement obliges the Buyer to order exclusively from the Supplier."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA035-0000",
+    "MSA035-0003",
+    "MSA035-0004",
+    "MSA035-0001",
+    "MSA035-0002",
+    "MSA106-0000",
+    "MSA030-0000",
+    "MSA109-0000"
+   ]
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "No, the agreement does not bind the parties to an exclusive supplier‑buyer relationship.",
+   "ids": {},
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA035",
+     "text": "Nothing in this agreement obliges the Buyer to order exclusively from the Supplier."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA035-0000",
+    "MSA035-0003",
+    "MSA035-0004",
+    "MSA035-0001",
+    "MSA035-0002",
+    "MSA106-0000",
+    "MSA030-0000",
+    "MSA109-0000"
+   ]
+  },
+  {
+   "id": "text-06",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "No, the agreement does not bind the parties to an exclusive supplier‑buyer relationship.",
+   "ids": {},
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA035",
+     "text": "Nothing in this agreement obliges the Buyer to order exclusively from the Supplier."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA035-0000",
+    "MSA035-0003",
+    "MSA035-0004",
+    "MSA035-0001",
+    "MSA035-0002",
+    "MSA106-0000",
+    "MSA030-0000",
+    "MSA109-0000"
+   ]
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Contract wording details like payment limits are not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Contract terms like payment limits are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The Rookhaven K.K. contract for Coolant F22 does not contain a clause limiting the amount a party can be required to pay.",
+   "ids": {
+    "contract_id": [
+     "MSA142"
+    ],
+    "material_id": [
+     "MAT0167"
+    ]
+   },
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA142",
+     "text": "Prices are net of value added tax and include standard packaging..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA142-0000",
+    "MSA142-0003",
+    "MSA142-0002",
+    "MSA142-0001",
+    "MSA142-0004",
+    "MSA093-0004",
+    "MSA048-0002",
+    "MSA097-0002"
+   ]
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The Rookhaven K.K. contract for Coolant F22 does not contain a clause limiting the amount a party can be required to pay.",
+   "ids": {
+    "contract_id": [
+     "MSA142"
+    ],
+    "vendor_id": [],
+    "material_id": [
+     "MAT0167"
+    ]
+   },
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA142",
+     "text": "... Prices are net of value added tax and include standard packaging. Invoices are sent electronically ..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA093-0004",
+    "MSA048-0002",
+    "MSA097-0002",
+    "MSA142-0000",
+    "MSA142-0003",
+    "MSA142-0002",
+    "MSA093-0003",
+    "MSA142-0001"
+   ]
+  },
+  {
+   "id": "text-07",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The Rookhaven K.K. contract for Coolant F22 does not contain a clause limiting the amount a party can be required to pay.",
+   "ids": {
+    "contract_id": [
+     "MSA142"
+    ],
+    "vendor_id": [],
+    "material_id": [
+     "MAT0167"
+    ]
+   },
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA142",
+     "text": "... Prices are net of value added tax and include standard packaging. Invoices are sent electronically ..."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA093-0004",
+    "MSA048-0002",
+    "MSA097-0002",
+    "MSA142-0000",
+    "MSA142-0003",
+    "MSA142-0002",
+    "MSA093-0003",
+    "MSA142-0001"
+   ]
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Contract terms about penalties are not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": false,
+   "answer": "The register cannot answer this. Contract terms about penalties are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "vector",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The Silverquay Pvt Ltd contract does not give the Buyer a right to deduct money for late delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA136"
+    ]
+   },
+   "number": null,
+   "yes_no": false,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA136",
+     "text": "Delivery dates are planning dates. The Supplier will inform the Buyer promptly of any expected delay, and the parties will agree a new date."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA136-0000",
+    "MSA136-0001",
+    "MSA136-0002",
+    "MSA136-0004",
+    "MSA136-0003",
+    "MSA039-0004",
+    "MSA106-0003",
+    "MSA106-0000"
+   ]
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The contract does not allow the buyer to deduct money for late delivery; it requires parties to agree a new date instead.",
+   "ids": {
+    "contract_id": [
+     "MSA136"
+    ]
+   },
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (v:Vendor {name: 'Silverquay Pvt Ltd'})-[:HAS_CONTRACT]->(c:SupplyContract)-[:COVERS]->(m:Material {name: 'Ear defenders G45'}) RETURN c.contract_id AS contract_id, v.vendor_id AS vendor_id LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA136",
+     "text": "Delivery dates are planning dates. The Supplier will inform the Buyer promptly of any expected delay, and the parties will agree a new date."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA136-0000",
+    "MSA136-0001",
+    "MSA136-0002",
+    "MSA136-0003",
+    "MSA136-0004"
+   ]
+  },
+  {
+   "id": "text-08",
+   "kind": "text",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": false,
+   "answer": "The contract does not give the Buyer a right to deduct money for late delivery; it only requires the Supplier to inform the Buyer of any delay and agree a new date.",
+   "ids": {
+    "contract_id": [
+     "MSA136"
+    ],
+    "vendor_id": [
+     "V022"
+    ]
+   },
+   "number": null,
+   "yes_no": false,
+   "query": "MATCH (v:Vendor {name: 'Silverquay Pvt Ltd'})-[:HAS_CONTRACT]->(c:SupplyContract)-[:COVERS]->(m:Material {name: 'Ear defenders G45'}) RETURN c.contract_id AS contract_id, v.vendor_id AS vendor_id LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA136",
+     "text": "Delivery dates are planning dates. The Supplier will inform the Buyer promptly of any expected delay, and the parties will agree a new date."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA136-0000",
+    "MSA136-0001",
+    "MSA136-0002",
+    "MSA136-0003",
+    "MSA136-0004"
+   ]
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA004",
+    "MSA085",
+    "MSA120",
+    "MSA149"
+   ],
+   "answer": "The register cannot answer this. Inspection details are not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA004",
+    "MSA085",
+    "MSA120",
+    "MSA149"
+   ],
+   "answer": "The register cannot answer this. Inspection details are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "MSA004",
+    "MSA085",
+    "MSA120",
+    "MSA149"
+   ],
+   "answer": "The provided texts do not include any information about material criticality scores or recommendation status, so it cannot be determined which contracts meet the criteria.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA004-0001",
+    "MSA015-0001",
+    "MSA085-0002",
+    "MSA143-0001",
+    "MSA142-0003",
+    "MSA127-0002",
+    "MSA014-0003",
+    "MSA099-0003"
+   ]
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "abstained",
+   "gold": [
+    "MSA004",
+    "MSA085",
+    "MSA120",
+    "MSA149"
+   ],
+   "answer": "The provided evidence does not include any information about scores or recommendations for critical materials, so it cannot determine which contracts scored as not recommended and allowed buyer inspection of sites or records.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract)-[:COVERS]->(m:Material) WHERE m.criticality='Critical' WITH c MATCH (s:RecommendationScore)-[:SCORED_FOR]->(c) WHERE s.label='Not recommended' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA004-0001",
+    "MSA004-0000",
+    "MSA004-0003",
+    "MSA085-0002",
+    "MSA085-0004",
+    "MSA085-0001",
+    "MSA089-0000",
+    "MSA089-0002",
+    "MSA089-0001",
+    "MSA097-0001",
+    "MSA097-0000",
+    "MSA097-0002",
+    "MSA120-0001",
+    "MSA120-0002",
+    "MSA120-0000",
+    "MSA144-0001",
+    "MSA144-0002",
+    "MSA144-0000",
+    "MSA149-0001",
+    "MSA149-0003",
+    "MSA149-0002"
+   ]
+  },
+  {
+   "id": "both-01",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA004",
+    "MSA085",
+    "MSA120",
+    "MSA149"
+   ],
+   "answer": "Contracts MSA004, MSA085, MSA120 and MSA149 include clauses allowing the Buyer to inspect the Supplier’s sites or records.",
+   "ids": {
+    "contract_id": [
+     "MSA004",
+     "MSA085",
+     "MSA120",
+     "MSA149"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract)-[:COVERS]->(m:Material) WHERE m.criticality='Critical' WITH c MATCH (s:RecommendationScore)-[:SCORED_FOR]->(c) WHERE s.label='Not recommended' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA004",
+     "text": "On ten working days' notice the Buyer may inspect the Supplier's production sites and the records that relate to the goods."
+    },
+    {
+     "contract_id": "MSA085",
+     "text": "The Buyer, or an auditor it appoints, is entitled to examine the Supplier's books, quality files and premises once per calendar year."
+    },
+    {
+     "contract_id": "MSA120",
+     "text": "Records and facilities connected with this agreement shall be open to review by the Buyer during normal business hours."
+    },
+    {
+     "contract_id": "MSA149",
+     "text": "Records and facilities connected with this agreement shall be open to review by the Buyer during normal business hours."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA004-0001",
+    "MSA004-0000",
+    "MSA004-0003",
+    "MSA085-0002",
+    "MSA085-0004",
+    "MSA085-0001",
+    "MSA089-0000",
+    "MSA089-0002",
+    "MSA089-0001",
+    "MSA097-0001",
+    "MSA097-0000",
+    "MSA097-0002",
+    "MSA120-0001",
+    "MSA120-0002",
+    "MSA120-0000",
+    "MSA144-0001",
+    "MSA144-0002",
+    "MSA144-0000",
+    "MSA149-0001",
+    "MSA149-0003",
+    "MSA149-0002"
+   ]
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA054",
+    "MSA070",
+    "MSA089",
+    "MSA104",
+    "MSA132",
+    "MSA138"
+   ],
+   "answer": "The register cannot answer this. Warranty period is not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA054",
+    "MSA070",
+    "MSA089",
+    "MSA104",
+    "MSA132",
+    "MSA138"
+   ],
+   "answer": "The register cannot answer this. Warranty period is not stored in the graph data",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "wrong",
+   "gold": [
+    "MSA054",
+    "MSA070",
+    "MSA089",
+    "MSA104",
+    "MSA132",
+    "MSA138"
+   ],
+   "answer": "The active contracts that cover Mechanical materials and specify a warranty period are MSA112, MSA077, MSA068, MSA146, MSA088, MSA084, and MSA074.",
+   "ids": {
+    "contract_id": [
+     "MSA068",
+     "MSA074",
+     "MSA077",
+     "MSA084",
+     "MSA088",
+     "MSA112",
+     "MSA146"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA112",
+     "text": "The Supplier warrants that the goods are free of defects in material and workmanship for 12 months from delivery."
+    },
+    {
+     "contract_id": "MSA077",
+     "text": "The Supplier warrants that the goods are free of defects in material and workmanship for 24 months from delivery."
+    },
+    {
+     "contract_id": "MSA068",
+     "text": "The Supplier warrants that the goods are free of defects in material and workmanship for 36 months from delivery."
+    },
+    {
+     "contract_id": "MSA146",
+     "text": "A guarantee period of 36 months, starting on the day of acceptance, applies to all goods."
+    },
+    {
+     "contract_id": "MSA088",
+     "text": "A guarantee period of 12 months, starting on the day of acceptance, applies to all goods."
+    },
+    {
+     "contract_id": "MSA084",
+     "text": "The Supplier warrants that the goods are free of defects in material and workmanship for 18 months from delivery."
+    },
+    {
+     "contract_id": "MSA074",
+     "text": "A guarantee period of 24 months, starting on the day of acceptance, applies to all goods."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA112-0004",
+    "MSA128-0000",
+    "MSA077-0004",
+    "MSA068-0004",
+    "MSA146-0003",
+    "MSA088-0004",
+    "MSA084-0002",
+    "MSA074-0003"
+   ]
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "wrong",
+   "gold": [
+    "MSA054",
+    "MSA070",
+    "MSA089",
+    "MSA104",
+    "MSA132",
+    "MSA138"
+   ],
+   "answer": "Active contracts for Mechanical materials that include a warranty period are MSA070, MSA089, MSA104, MSA132, and MSA138.",
+   "ids": {
+    "contract_id": [
+     "MSA070",
+     "MSA089",
+     "MSA104",
+     "MSA132",
+     "MSA138"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {category:'Mechanical'}) RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA070",
+     "text": "Goods that prove faulty within 36 months of receipt will be repaired or replaced at the Supplier's expense."
+    },
+    {
+     "contract_id": "MSA089",
+     "text": "Goods that prove faulty within 18 months of receipt will be repaired or replaced at the Supplier's expense."
+    },
+    {
+     "contract_id": "MSA104",
+     "text": "A guarantee period of 36 months, starting on the day of acceptance, applies to all goods."
+    },
+    {
+     "contract_id": "MSA132",
+     "text": "Goods that prove faulty within 12 months of receipt will be repaired or replaced at the Supplier's expense."
+    },
+    {
+     "contract_id": "MSA138",
+     "text": "The Supplier warrants that the goods are free of defects in material and workmanship for 24 months from delivery."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA049-0000",
+    "MSA049-0003",
+    "MSA049-0001",
+    "MSA054-0001",
+    "MSA054-0000",
+    "MSA054-0004",
+    "MSA070-0000",
+    "MSA070-0001",
+    "MSA070-0002",
+    "MSA089-0000",
+    "MSA089-0001",
+    "MSA089-0004",
+    "MSA104-0000",
+    "MSA104-0002",
+    "MSA104-0001",
+    "MSA132-0003",
+    "MSA132-0000",
+    "MSA132-0002",
+    "MSA138-0004",
+    "MSA138-0000",
+    "MSA138-0001"
+   ]
+  },
+  {
+   "id": "both-02",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA054",
+    "MSA070",
+    "MSA089",
+    "MSA104",
+    "MSA132",
+    "MSA138"
+   ],
+   "answer": "All active Mechanical contracts provide a warranty period: MSA054 (18 months), MSA070 (36 months), MSA089 (18 months), MSA104 (36 months), MSA132 (12 months), MSA138 (24 months).",
+   "ids": {
+    "contract_id": [
+     "MSA054",
+     "MSA070",
+     "MSA089",
+     "MSA104",
+     "MSA132",
+     "MSA138"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {category:'Mechanical'}) RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA054",
+     "text": "A guarantee period of 18 months, starting on the day of acceptance, applies to all goods."
+    },
+    {
+     "contract_id": "MSA070",
+     "text": "Goods that prove faulty within 36 months of receipt will be repaired or replaced at the Supplier's expense."
+    },
+    {
+     "contract_id": "MSA089",
+     "text": "Goods that prove faulty within 18 months of receipt will be repaired or replaced at the Supplier's expense."
+    },
+    {
+     "contract_id": "MSA104",
+     "text": "A guarantee period of 36 months, starting on the day of acceptance, applies to all goods."
+    },
+    {
+     "contract_id": "MSA132",
+     "text": "Goods that prove faulty within 12 months of receipt will be repaired or replaced at the Supplier's expense."
+    },
+    {
+     "contract_id": "MSA138",
+     "text": "The Supplier warrants that the goods are free of defects in material and workmanship for 24 months from delivery."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA049-0000",
+    "MSA049-0003",
+    "MSA049-0001",
+    "MSA054-0001",
+    "MSA054-0000",
+    "MSA054-0004",
+    "MSA070-0000",
+    "MSA070-0001",
+    "MSA070-0002",
+    "MSA089-0000",
+    "MSA089-0001",
+    "MSA089-0004",
+    "MSA104-0000",
+    "MSA104-0002",
+    "MSA104-0001",
+    "MSA132-0003",
+    "MSA132-0000",
+    "MSA132-0002",
+    "MSA138-0004",
+    "MSA138-0000",
+    "MSA138-0001"
+   ]
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA092",
+    "MSA098",
+    "MSA119",
+    "MSA148"
+   ],
+   "answer": "The register cannot answer this. Exclusivity information is not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA092",
+    "MSA098",
+    "MSA119",
+    "MSA148"
+   ],
+   "answer": "The register cannot answer this. The graph lacks explicit buyer nodes or relationship details to determine contracts that tie parties as only supplier or buyer.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "wrong",
+   "gold": [
+    "MSA092",
+    "MSA098",
+    "MSA119",
+    "MSA148"
+   ],
+   "answer": "No active safety material contracts tie the parties as only supplier or only buyer.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA098-0000",
+    "MSA047-0000",
+    "MSA098-0004",
+    "MSA015-0002",
+    "MSA009-0001",
+    "MSA139-0003",
+    "MSA070-0003",
+    "MSA104-0003"
+   ]
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "wrong",
+   "gold": [
+    "MSA092",
+    "MSA098",
+    "MSA119",
+    "MSA148"
+   ],
+   "answer": "No contracts match those facts.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {category:'Safety'})<-[:HAS_CONTRACT]-(v:Vendor) RETURN c.contract_id AS contract_id, c.title AS title, v.vendor_id AS vendor_id, v.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-03",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "wrong",
+   "gold": [
+    "MSA092",
+    "MSA098",
+    "MSA119",
+    "MSA148"
+   ],
+   "answer": "No contracts match those facts.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {category:'Safety'})<-[:HAS_CONTRACT]-(v:Vendor) RETURN c.contract_id AS contract_id, c.title AS title, v.vendor_id AS vendor_id, v.name AS name LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA042",
+    "MSA070",
+    "MSA103",
+    "MSA149"
+   ],
+   "answer": "The register cannot answer this. The database does not store contract terms about payment limits",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA042",
+    "MSA070",
+    "MSA103",
+    "MSA149"
+   ],
+   "answer": "The register cannot answer this. The graph does not store contract payment limit terms, so the question cannot be answered",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "wrong",
+   "gold": [
+    "MSA042",
+    "MSA070",
+    "MSA103",
+    "MSA149"
+   ],
+   "answer": "No active contracts with Indian vendors contain a clause limiting payment amounts.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA096-0001",
+    "MSA128-0002",
+    "MSA063-0001",
+    "MSA123-0004",
+    "MSA080-0000",
+    "MSA028-0003",
+    "MSA088-0001",
+    "MSA044-0004"
+   ]
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "MSA042",
+    "MSA070",
+    "MSA103",
+    "MSA149"
+   ],
+   "answer": "The active Indian contracts that contain a monetary limit on liability are MSA042, MSA070, MSA103 and MSA149.",
+   "ids": {
+    "contract_id": [
+     "MSA042",
+     "MSA070",
+     "MSA103",
+     "MSA149"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract) WHERE v.country = 'India' AND c.status = 'Active' RETURN c.contract_id AS contract_id, v.vendor_id AS vendor_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA042",
+     "text": "Except for wilful misconduct, the total liability of either party in a contract year shall not exceed 150% of the fees paid in that year."
+    },
+    {
+     "contract_id": "MSA070",
+     "text": "The aggregate responsibility of each party for all claims, on whatever legal ground, is limited to 100% of the annual contract value."
+    },
+    {
+     "contract_id": "MSA103",
+     "text": "Neither party can be held to pay more than 50% of the amounts invoiced during the twelve months before the event giving rise to the claim."
+    },
+    {
+     "contract_id": "MSA149",
+     "text": "Neither party can be held to pay more than 150% of the amounts invoiced during the twelve months before the event giving rise to the claim."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA038-0003",
+    "MSA038-0002",
+    "MSA038-0001",
+    "MSA042-0002",
+    "MSA042-0003",
+    "MSA042-0001",
+    "MSA049-0000",
+    "MSA049-0001",
+    "MSA049-0003",
+    "MSA070-0003",
+    "MSA070-0000",
+    "MSA070-0002",
+    "MSA103-0003",
+    "MSA103-0002",
+    "MSA103-0001",
+    "MSA127-0002",
+    "MSA127-0003",
+    "MSA127-0001",
+    "MSA149-0002",
+    "MSA149-0000",
+    "MSA149-0001"
+   ]
+  },
+  {
+   "id": "both-04",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA042",
+    "MSA070",
+    "MSA103",
+    "MSA149"
+   ],
+   "answer": "The active Indian contracts that limit how much a party can be made to pay are MSA042, MSA070, MSA103 and MSA149.",
+   "ids": {
+    "contract_id": [
+     "MSA042",
+     "MSA070",
+     "MSA103",
+     "MSA149"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract) WHERE v.country = 'India' AND c.status = 'Active' RETURN c.contract_id AS contract_id, v.vendor_id AS vendor_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA042",
+     "text": "Except for wilful misconduct, the total liability of either party in a contract year shall not exceed 150% of the fees paid in that year."
+    },
+    {
+     "contract_id": "MSA070",
+     "text": "The aggregate responsibility of each party for all claims, on whatever legal ground, is limited to 100% of the annual contract value."
+    },
+    {
+     "contract_id": "MSA103",
+     "text": "Neither party can be held to pay more than 50% of the amounts invoiced during the twelve months before the event giving rise to the claim."
+    },
+    {
+     "contract_id": "MSA149",
+     "text": "Neither party can be held to pay more than 150% of the amounts invoiced during the twelve months before the event giving rise to the claim."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA038-0003",
+    "MSA038-0002",
+    "MSA038-0001",
+    "MSA042-0002",
+    "MSA042-0003",
+    "MSA042-0001",
+    "MSA049-0000",
+    "MSA049-0001",
+    "MSA049-0003",
+    "MSA070-0003",
+    "MSA070-0000",
+    "MSA070-0002",
+    "MSA103-0003",
+    "MSA103-0002",
+    "MSA103-0001",
+    "MSA127-0002",
+    "MSA127-0003",
+    "MSA127-0001",
+    "MSA149-0002",
+    "MSA149-0000",
+    "MSA149-0001"
+   ]
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA103",
+    "MSA127",
+    "MSA137"
+   ],
+   "answer": "The register cannot answer this. Contract termination clauses are not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA103",
+    "MSA127",
+    "MSA137"
+   ],
+   "answer": "The register cannot answer this. Contract termination clauses are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "wrong",
+   "gold": [
+    "MSA103",
+    "MSA127",
+    "MSA137"
+   ],
+   "answer": "MSA014 is an active contract for a Metals material that allows either party to end it at any time without giving a reason.",
+   "ids": {
+    "contract_id": [
+     "MSA014"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA014",
+     "text": "Either party may end this agreement at any time, without giving a reason, by 60 days' written notice."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA103-0002",
+    "MSA085-0003",
+    "MSA014-0000",
+    "MSA009-0000",
+    "MSA020-0001",
+    "MSA050-0001",
+    "MSA026-0003",
+    "MSA141-0001"
+   ]
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "wrong",
+   "gold": [
+    "MSA103",
+    "MSA127",
+    "MSA137"
+   ],
+   "answer": "The active metal-material contracts that allow termination without cause are MSA103, MSA100, MSA137, and MSA085.",
+   "ids": {
+    "contract_id": [
+     "MSA085",
+     "MSA100",
+     "MSA103",
+     "MSA137"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA103",
+     "text": "Either party may end this agreement at any time, without giving a reason, by 90 days' written notice."
+    },
+    {
+     "contract_id": "MSA100",
+     "text": "No cause is needed to terminate: a written notice of 60 days by either side is sufficient."
+    },
+    {
+     "contract_id": "MSA137",
+     "text": "No cause is needed to terminate: a written notice of 30 days by either side is sufficient."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA103-0002",
+    "MSA041-0003",
+    "MSA100-0001",
+    "MSA137-0001",
+    "MSA059-0003",
+    "MSA085-0003",
+    "MSA119-0001",
+    "MSA004-0002"
+   ]
+  },
+  {
+   "id": "both-05",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "wrong",
+   "gold": [
+    "MSA103",
+    "MSA127",
+    "MSA137"
+   ],
+   "answer": "The active metal-material contracts that allow termination without cause are MSA103, MSA100, MSA137, and MSA085.",
+   "ids": {
+    "contract_id": [
+     "MSA085",
+     "MSA100",
+     "MSA103",
+     "MSA137"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA103",
+     "text": "Either party may end this agreement at any time, without giving a reason, by 90 days' written notice."
+    },
+    {
+     "contract_id": "MSA100",
+     "text": "No cause is needed to terminate: a written notice of 60 days by either side is sufficient."
+    },
+    {
+     "contract_id": "MSA137",
+     "text": "No cause is needed to terminate: a written notice of 30 days by either side is sufficient."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA103-0002",
+    "MSA041-0003",
+    "MSA100-0001",
+    "MSA137-0001",
+    "MSA059-0003",
+    "MSA085-0003",
+    "MSA119-0001",
+    "MSA004-0002"
+   ]
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA045",
+    "MSA114",
+    "MSA120"
+   ],
+   "answer": "The register cannot answer this. Liability insurance requirement is not stored in the database",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA045",
+    "MSA114",
+    "MSA120"
+   ],
+   "answer": "The register cannot answer this. Liability insurance terms are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "wrong",
+   "gold": [
+    "MSA045",
+    "MSA114",
+    "MSA120"
+   ],
+   "answer": "The active contracts MSA096, MSA045 and MSA114 for electrical materials require the supplier to maintain liability insurance.",
+   "ids": {
+    "contract_id": [
+     "MSA045",
+     "MSA096",
+     "MSA114"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [
+    {
+     "contract_id": "MSA045",
+     "text": "Risk and cover The Supplier shall maintain public and product liability insurance of at least EUR 2 million per occurrence and provide a certificate on"
+    },
+    {
+     "contract_id": "MSA114",
+     "text": "Risk and cover During the term the Supplier keeps in force a liability policy with a minimum cover of EUR 1 million, issued by a recognised insurer."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA096-0001",
+    "MSA045-0003",
+    "MSA034-0001",
+    "MSA030-0000",
+    "MSA126-0001",
+    "MSA084-0002",
+    "MSA114-0001",
+    "MSA106-0001"
+   ]
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "correct",
+   "gold": [
+    "MSA045",
+    "MSA114",
+    "MSA120"
+   ],
+   "answer": "The active contracts MSA045, MSA114 and MSA120 for electrical materials require the supplier to maintain liability insurance.",
+   "ids": {
+    "contract_id": [
+     "MSA045",
+     "MSA114",
+     "MSA120"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {category:'Electrical'}) RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA045",
+     "text": "The Supplier shall maintain public and product liability insurance of at least EUR 2 million per occurrence and provide a certificate on request."
+    },
+    {
+     "contract_id": "MSA114",
+     "text": "During the term the Supplier keeps in force a liability policy with a minimum cover of EUR 1 million, issued by a recognised insurer."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA038-0003",
+    "MSA038-0002",
+    "MSA038-0001",
+    "MSA042-0002",
+    "MSA042-0004",
+    "MSA042-0003",
+    "MSA045-0004",
+    "MSA045-0003",
+    "MSA045-0000",
+    "MSA114-0001",
+    "MSA114-0002",
+    "MSA114-0003",
+    "MSA120-0001",
+    "MSA120-0002",
+    "MSA120-0003"
+   ]
+  },
+  {
+   "id": "both-06",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA045",
+    "MSA114",
+    "MSA120"
+   ],
+   "answer": "The active contracts for Electrical materials that require the supplier to carry liability insurance are MSA045, MSA114 and MSA120.",
+   "ids": {
+    "contract_id": [
+     "MSA045",
+     "MSA114",
+     "MSA120"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract {status:'Active'})-[:COVERS]->(m:Material {category:'Electrical'}) RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA045",
+     "text": "The Supplier shall maintain public and product liability insurance of at least EUR 2 million per occurrence and provide a certificate on request."
+    },
+    {
+     "contract_id": "MSA114",
+     "text": "During the term the Supplier keeps in force a liability policy with a minimum cover of EUR 1 million, issued by a recognised insurer."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA038-0003",
+    "MSA038-0002",
+    "MSA038-0001",
+    "MSA042-0002",
+    "MSA042-0004",
+    "MSA042-0003",
+    "MSA045-0004",
+    "MSA045-0003",
+    "MSA045-0000",
+    "MSA114-0001",
+    "MSA114-0002",
+    "MSA114-0003",
+    "MSA120-0001",
+    "MSA120-0002",
+    "MSA120-0003"
+   ]
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA060",
+    "MSA086"
+   ],
+   "answer": "The register cannot answer this. The database does not store contract clauses about deductions for late delivery",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA060",
+    "MSA086"
+   ],
+   "answer": "The register cannot answer this. Late‑delivery penalty terms are not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "MSA060",
+    "MSA086"
+   ],
+   "answer": "The evidence does not indicate which contracts are with vendors located in the United States, so it cannot determine the active contracts that allow the buyer to deduct money for late delivery.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA044-0003",
+    "MSA027-0002",
+    "MSA068-0003",
+    "MSA030-0004",
+    "MSA144-0004",
+    "MSA134-0003",
+    "MSA058-0001",
+    "MSA146-0002"
+   ]
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "wrong",
+   "gold": [
+    "MSA060",
+    "MSA086"
+   ],
+   "answer": "The active contract MSA086 with Quillaby Inc. in the United States allows the buyer to deduct 0.5% of the order price per week of a late delivery.",
+   "ids": {
+    "contract_id": [
+     "MSA086"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract) WHERE v.country = 'United States' AND c.status = 'Active' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA086",
+     "text": "Should the Supplier miss an agreed delivery date, a reduction of 0.5% of the order price applies per week until the goods are received."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA060-0003",
+    "MSA060-0002",
+    "MSA060-0001",
+    "MSA077-0002",
+    "MSA077-0004",
+    "MSA077-0003",
+    "MSA086-0001",
+    "MSA086-0002",
+    "MSA086-0000"
+   ]
+  },
+  {
+   "id": "both-07",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA060",
+    "MSA086"
+   ],
+   "answer": "MSA060 and MSA086 contain clauses allowing the Buyer to deduct or receive a credit for late deliveries.",
+   "ids": {
+    "contract_id": [
+     "MSA060",
+     "MSA086"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (v:Vendor)-[:HAS_CONTRACT]->(c:SupplyContract) WHERE v.country = 'United States' AND c.status = 'Active' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA060",
+     "text": "If a delivery arrives after the confirmed date, the Supplier shall credit the Buyer 0.5% of the value of the delayed order for each full week of delay, up to a maximum of ten"
+    },
+    {
+     "contract_id": "MSA086",
+     "text": "Should the Supplier miss an agreed delivery date, a reduction of 0.5% of the order price applies per week until the goods are received"
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA060-0003",
+    "MSA060-0002",
+    "MSA060-0001",
+    "MSA077-0002",
+    "MSA077-0004",
+    "MSA077-0003",
+    "MSA086-0001",
+    "MSA086-0002",
+    "MSA086-0000"
+   ]
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "sql",
+   "outcome": "abstained",
+   "gold": [
+    "MSA007",
+    "MSA038"
+   ],
+   "answer": "The register cannot answer this. The database does not store contract wording about late‑delivery deductions",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "graph",
+   "outcome": "abstained",
+   "gold": [
+    "MSA007",
+    "MSA038"
+   ],
+   "answer": "The register cannot answer this. The contract wording about deductions for late delivery is not stored in the graph",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": []
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "vector",
+   "outcome": "abstained",
+   "gold": [
+    "MSA007",
+    "MSA038"
+   ],
+   "answer": "The provided evidence does not indicate any contracts that both end in 2027 and involve high‑criticality materials with a clause allowing the buyer to deduct money for late delivery.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA001-0002",
+    "MSA058-0001",
+    "MSA121-0000",
+    "MSA074-0002",
+    "MSA134-0003",
+    "MSA027-0002",
+    "MSA146-0002",
+    "MSA106-0003"
+   ]
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "hybrid before",
+   "outcome": "abstained",
+   "gold": [
+    "MSA007",
+    "MSA038"
+   ],
+   "answer": "The evidence does not indicate which materials are high‑criticality, so it cannot determine which contracts meeting all criteria allow the buyer to deduct money for late delivery.",
+   "ids": {},
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract)-[:COVERS]->(m:Material) WHERE c.end_date STARTS WITH '2027' AND m.criticality = 'High' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [],
+   "error": "",
+   "chunks": [
+    "MSA007-0000",
+    "MSA007-0002",
+    "MSA007-0003",
+    "MSA038-0001",
+    "MSA038-0003",
+    "MSA038-0000",
+    "MSA046-0003",
+    "MSA046-0002",
+    "MSA046-0004",
+    "MSA111-0002",
+    "MSA111-0004",
+    "MSA111-0003",
+    "MSA129-0001",
+    "MSA129-0000",
+    "MSA129-0002"
+   ]
+  },
+  {
+   "id": "both-08",
+   "kind": "both",
+   "path": "hybrid",
+   "outcome": "correct",
+   "gold": [
+    "MSA007",
+    "MSA038"
+   ],
+   "answer": "Contracts MSA007 and MSA038 allow the buyer to deduct a percentage of the price for late deliveries.",
+   "ids": {
+    "contract_id": [
+     "MSA007",
+     "MSA038"
+    ]
+   },
+   "number": null,
+   "yes_no": null,
+   "query": "MATCH (c:SupplyContract)-[:COVERS]->(m:Material) WHERE c.end_date STARTS WITH '2027' AND m.criticality = 'High' RETURN c.contract_id AS contract_id, c.title AS title LIMIT 200",
+   "quotes": [
+    {
+     "contract_id": "MSA007",
+     "text": "For every completed week by which a shipment is overdue, the Buyer may deduct 1% of the price of the goods concerned from the invoice."
+    },
+    {
+     "contract_id": "MSA038",
+     "text": "Should the Supplier miss an agreed delivery date, a reduction of 0.5% of the order price applies per week until the goods are received."
+    }
+   ],
+   "error": "",
+   "chunks": [
+    "MSA007-0000",
+    "MSA007-0002",
+    "MSA007-0003",
+    "MSA038-0001",
+    "MSA038-0003",
+    "MSA038-0000",
+    "MSA046-0003",
+    "MSA046-0002",
+    "MSA046-0004",
+    "MSA111-0002",
+    "MSA111-0004",
+    "MSA111-0003",
+    "MSA129-0001",
+    "MSA129-0000",
+    "MSA129-0002"
+   ]
+  }
+ ]
+}

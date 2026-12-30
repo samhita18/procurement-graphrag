@@ -216,3 +216,24 @@ def test_scoring():
     assert compare_sap.score(number, {**base, "number": 200.9}) == "correct" and compare_sap.score(number, {**base, "number": 202}) == "wrong"
     assert compare_sap.score(vendors, {**base, "ids": {"vendor_id": ["V001"]}}) == "correct"
     assert compare_sap.score(vendors, {**base, "ids": {"vendor_id": ["V001", "V002"]}}) == "wrong"
+
+
+@pytest.mark.parametrize("answer, figure", [
+    ("The buyer may deduct 0.5% of the order price per week for a late delivery.", 0.5),
+    ("The supplier must carry a liability cover of EUR 5 million.", 5),
+    ("The total value of all purchase orders for Electrical materials is \u20ac188,596,625.95.", 188596625.95),
+    ("For Degreaser C15 (MSA109) the notice is 90 days.", 90),
+    ("The notice is 30 days, or 90 days after the first year.", None),
+    ("The contract does not say.", None),
+])
+def test_a_figure_is_read_from_the_sentence_only_when_there_is_one(answer, figure):
+    assert compare_sap.only_figure(answer) == figure
+
+
+def test_an_empty_number_field_does_not_hide_a_right_or_wrong_answer():
+    question = {"answer_type": "number", "gold": 90}
+    reply = {"error": "", "abstained": False, "number": None, "answer": "A written notice of 90 days is needed."}
+    assert compare_sap.score(question, reply) == "correct"
+    assert compare_sap.score(question, {**reply, "answer": "A written notice of 60 days is needed."}) == "wrong"
+    assert compare_sap.score(question, {**reply, "number": 60}) == "wrong", "the field wins when it is filled"
+    assert compare_sap.score(question, {**reply, "abstained": True}) == "abstained"

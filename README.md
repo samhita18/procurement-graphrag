@@ -98,7 +98,22 @@ The first two are mistakes in my design, and each has a clear fix: treat an empt
 - **26 new questions** (`eval/sap_questions.json`) test it, with the hybrid before and after the fixes side by side.
 - The score is a plain formula over each contract's own orders. No model is trained.
 
-**Not measured yet:** the 26 questions are ready but have not been run on the LLM. Until then, no accuracy is claimed for this side.
+### Results on the SAP questions
+
+Fully right answers on the 26 new questions, same model:
+
+| Path | Facts | Text | Both | All | Wrong | Declined to answer |
+|---|---|---|---|---|---|---|
+| SQL | 10/10 | 0/8 | 0/8 | 10/26 | 0 | 16 |
+| Graph | 10/10 | 0/8 | 0/8 | 10/26 | 0 | 16 |
+| Vector | 0/10 | 8/8 | 0/8 | 8/26 | 7 | 11 |
+| Hybrid, before the fixes | 10/10 | 8/8 | 2/8 | 20/26 | 4 | 2 |
+| **Hybrid, after the fixes** | 10/10 | 8/8 | **6/8** | **24/26** | 2 | 0 |
+
+- **One fix did the work.** Telling the model which conditions the query had already settled took "both" questions from 2 to 6 of 8. Checking an empty result a second time changed nothing: it was needed once (both-03), and the model repeated the same wrong query.
+- **The two it still gets wrong.** In both-03 the query joins vendors to materials directly, a link the graph does not have, so it finds nothing and answers "no contracts match". In both-05 the model wrote no query at all, so the search ran over every contract and picked up two that do not belong and missed one that does.
+- **This data is easier than real contracts.** Each clause has only three phrasings and the contracts are short. Do not compare 24/26 with the 17/30 above; compare the rows inside each table.
+- **I corrected the scorer after the run.** On questions like "what percentage may the buyer deduct?" the model answered "0.5% per week" but left the separate number field empty, because my prompt asks for it only on "how many" questions. The scorer marked those wrong. It now reads the figure from the sentence when there is exactly one. This changed 14 of 130 scores, in the vector and both hybrid rows, all from wrong to right. Under the old scoring the hybrid had 15 before the fixes and 19 after, so the gain of 4 is the same.
 
 ## Run it
 

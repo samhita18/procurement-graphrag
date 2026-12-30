@@ -5,6 +5,7 @@ Replies are cached: if Groq's free daily limit is reached, run the same command 
 """
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -18,6 +19,12 @@ PATHS = ["sql", "graph", "vector", "hybrid before", "hybrid"]
 COLUMN = {"contracts": "contract_id", "vendors": "vendor_id", "materials": "material_id"}
 
 
+def only_figure(answer: str) -> float | None:
+    """The figure in a sentence, if there is exactly one. Digits inside a name (Degreaser C15, MSA109) do not count."""
+    found = {float(n.replace(",", "")) for n in re.findall(r"(?<![\w.,-])\d[\d,]*(?:\.\d+)?(?![\d-])", answer)}
+    return found.pop() if len(found) == 1 else None
+
+
 def score(question: dict, result: dict) -> str:
     if result["error"]:
         return "error"
@@ -25,7 +32,8 @@ def score(question: dict, result: dict) -> str:
         return "abstained"
     gold, kind = question["gold"], question["answer_type"]
     if kind == "number":
-        said = result["number"]
+        # the prompt asks for the number field only on "how many" questions, so a right sentence can come with an empty field
+        said = result["number"] if result["number"] is not None else only_figure(result.get("answer") or "")
         return "correct" if isinstance(said, (int, float)) and abs(said - gold) <= 0.005 * abs(gold) else "wrong"
     if kind == "yes_no":
         return "correct" if result["yes_no"] is gold else "wrong"
